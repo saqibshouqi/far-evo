@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import ast
 import json
+import re
 import sqlite3
 import time
 from collections.abc import Iterable
@@ -64,11 +65,14 @@ class Kaggle:
         root = (
             self.root.as_posix()
         )  # forward slashes, so the path is safe inside a string literal on Windows
-        return (
-            text.replace("/kaggle/input", f"{root}/input")
-            .replace("/kaggle/working", f"{root}/working")
-            .replace("/tmp/", f"{root}/tmp/")
-        )
+        targets = {
+            "/kaggle/input": f"{root}/input",
+            "/kaggle/working": f"{root}/working",
+            "/tmp/": f"{root}/tmp/",
+        }
+        # One pass over the text: the folder the test runs in can itself lie under /tmp/ (on Linux it does),
+        # and a path that has just been rewritten must not be rewritten again.
+        return re.sub("|".join(map(re.escape, targets)), lambda m: targets[m.group(0)], text)
 
     def shell(self, command: list[str], check: bool = True, env: Any = None) -> int:
         self.commands.append(command)

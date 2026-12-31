@@ -29,6 +29,7 @@ and how they were checked.
 | `kaggle/build_bundle.py` | packs this repository's layout (`testbed/` instead of the first study's `backend/`) under the folder name `evo/` that the notebooks look for; the secret checks and the manifest are as before |
 | `tests/test_bundle_cli.py`, `tests/test_second_actor_notebook.py` | the bundle layout and file names of this repository |
 | `tests/test_demo.py`, `tests/test_v1_regression.py`, `tests/test_adversary.py` | a docstring, a path in a docstring, one blank line |
+| `tests/test_measure_notebook.py` | the stand-in for Kaggle's folders rewrites its paths in one pass, so the tests also run where the temporary folder lies under `/tmp/` (as on Linux), where nine of them failed before; nothing the tests check has changed |
 | `pyproject.toml`, `uv.lock` | named `far-evo`; the first study's package is the local folder `testbed/`; its web and database dependencies are gone. The versions of every other package are those of the original lock file |
 | `testbed/src/far/services/forking.py` | the two functions that read the first study's database (`load_fork`, `_planned_fault`) and the import they need are removed; every function FAR-Evo calls is unchanged |
 | `docs/reference/task-catalog.md` | the rows and sections of the household-task environment (not shipped) removed; the 15 versions listed equal the lock file |

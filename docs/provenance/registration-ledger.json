@@ -900,8 +900,8 @@
    "area": "tests",
    "original": "evo/tests",
    "release": "tests",
-   "identical": 38,
-   "edited": 5,
+   "identical": 37,
+   "edited": 6,
    "added": 2,
    "not_shipped": 2
   },
@@ -3315,8 +3315,9 @@
    "release_path": "tests/test_measure_notebook.py",
    "original_path": "evo/tests/test_measure_notebook.py",
    "original_sha256": "7b686d76c6c7795258477ea1c2080dc1e3b57014e478363dd624070c5f77e323",
-   "release_sha256": "7b686d76c6c7795258477ea1c2080dc1e3b57014e478363dd624070c5f77e323",
-   "status": "identical"
+   "release_sha256": "578c30f7998453d7815691b2b2c041d1e677eae3c0bef0136db8222eb9ae474f",
+   "status": "edited",
+   "what_changed": "the stand-in for Kaggle's folders rewrites its paths in one pass, so the tests also run where the temporary folder lies under /tmp/ (Linux)"
   },
   {
    "release_path": "tests/test_measured.py",

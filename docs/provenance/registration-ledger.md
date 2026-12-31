@@ -101,7 +101,7 @@ registered text is the start of the original. *not shipped*: the file is too lar
 |---|---|---|---|---|---|
 | the package `farevo` | `evo/src/farevo` | 49 | 0 | 0 | 0 |
 | the first study's package (subset) | `backend/src/far` | 69 | 1 | 0 | 87 |
-| tests | `evo/tests` | 38 | 5 | 2 | 2 |
+| tests | `evo/tests` | 37 | 6 | 2 | 2 |
 | scripts | `evo/scripts` | 9 | 4 | 5 | 3 |
 | Kaggle notebooks and builders | `evo/kaggle` | 2 | 4 | 1 | 0 |
 | demo data | `evo/demo-data` | 5 | 1 | 0 | 0 |
@@ -149,6 +149,7 @@ package is a subset; `testbed/MANIFEST.sha256` lists all of its files with the o
 | `tests/test_adversary.py` | one blank line (import order) |
 | `tests/test_bundle_cli.py` | the bundle layout and the file names of this repository |
 | `tests/test_demo.py` | one docstring |
+| `tests/test_measure_notebook.py` | the stand-in for Kaggle's folders rewrites its paths in one pass, so the tests also run where the temporary folder lies under /tmp/ (Linux) |
 | `tests/test_second_actor_notebook.py` | the bundle layout and the file names of this repository |
 | `tests/test_v1_regression.py` | one docstring |
 | `uv.lock` | the first study's package is the local folder testbed/ and its three web and database dependencies are gone; the versions of every other package are unchanged |

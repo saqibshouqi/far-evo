@@ -1,0 +1,47 @@
+[Wed 30 Dec 06:32:40] freeze file data/v2/freeze/freeze.json sha256 45a34502bc271e443c7a28decc192142cef0d33847698399c0a801085db61bf3; sealed models sha256 f644a0be7707685d4defb5a3e4c6f41d8c7e1e33d20570a0534255b69325094b; frozen data checks out
+[Wed 30 Dec 06:32:42] fresh store copied: 522ec4c3627a666d6491a4421744a089c9acecb6e30db58bdc82ad70e5412e30
+[Wed 30 Dec 06:32:42] START .venv/Scripts/farevo.exe steps --store data/fresh-snapshot1/fresh.sqlite --out data/fresh-snapshot1/steps.csv
+  19 of 183 runs
+  37 of 183 runs
+  55 of 183 runs
+  74 of 183 runs
+  92 of 183 runs
+  110 of 183 runs
+  129 of 183 runs
+  147 of 183 runs
+  165 of 183 runs
+  183 of 183 runs
+Wrote data\fresh-snapshot1\steps.csv: 2287 rows (1679 own) from 77 clean and 106 planted runs; 106 mistake steps; 8.6 s
+[Wed 30 Dec 06:32:54] END ok
+[Wed 30 Dec 06:32:54] START .venv/Scripts/farevo.exe outcomes --store data/fresh-snapshot1/fresh.sqlite --out data/fresh-snapshot1/outcomes.csv
+Wrote data\fresh-snapshot1\outcomes.csv: 3876 resume samples from 84 failed runs and 77 clean runs; 1.3 s
+[Wed 30 Dec 06:32:59] END ok
+[Wed 30 Dec 06:32:59] START .venv/Scripts/farevo.exe reread-aware --store data/fresh-snapshot1/fresh.sqlite --links-from data/v2/reread-links.json --out data/fresh-snapshot1/reread-aware.csv
+  19 of 183 runs
+  37 of 183 runs
+  55 of 183 runs
+  74 of 183 runs
+  92 of 183 runs
+  110 of 183 runs
+  129 of 183 runs
+  147 of 183 runs
+  165 of 183 runs
+  183 of 183 runs
+Wrote data\fresh-snapshot1\reread-aware.csv: 2287 steps, 722 with a changed memory, 290 with an unexplained one (links of reread-links.json); 5.6 s
+[Wed 30 Dec 06:33:07] END ok
+[Wed 30 Dec 06:33:07] START .venv/Scripts/farevo.exe risk-apply --train-steps data/final/steps.csv --steps data/fresh-snapshot1/steps.csv --out data/fresh-snapshot1/risk --models-file data/v2/riskmodel/risk-models.pkl --models-sha256 f644a0be7707685d4defb5a3e4c6f41d8c7e1e33d20570a0534255b69325094b
+6288 recorded step rows, 2287 fresh step rows; 105 fresh planted mistakes on 9 tasks
+loaded 3 sealed model(s) from risk-models.pkl (hash checked); nothing is refitted
+  note: inventory_reorder did not appear in the data the models were fitted on
+evaluating (1000 bootstrap draws) ...
+wrote data\fresh-snapshot1\risk
+[Wed 30 Dec 06:34:24] END ok
+[Wed 30 Dec 06:34:25] START .venv/Scripts/farevo.exe confirm --freeze data/v2/freeze/freeze.json --freeze-sha256 45a34502bc271e443c7a28decc192142cef0d33847698399c0a801085db61bf3 --steps data/fresh-snapshot1/steps.csv --scores data/fresh-snapshot1/risk/risk-scores.csv --outcomes data/fresh-snapshot1/outcomes.csv --aware data/fresh-snapshot1/reread-aware.csv --risk-results data/fresh-snapshot1/risk/risk-results.json --out results/v2/confirm-snapshot1
+sealed risk model f644a0be7707685d applied to this step table
+9 fresh tasks, 64 planted failures (61 with restarts, from 23 parent runs)
+bootstrapping 1000 draws, runs one by one and then in whole parent families
+H1 consistent with: worst-case failure, frozen policy minus strongest simple strategy -0.0135 (95% interval -0.0431 to +0.0026); the estimate is below zero but the interval includes zero
+Wrote results\v2\confirm-snapshot1\confirm-results.json
+Wrote results\v2\confirm-snapshot1\confirm-report.md
+[Wed 30 Dec 06:34:43] END ok
+[Wed 30 Dec 06:34:43] done: see results/v2/confirm-snapshot1/confirm-report.md

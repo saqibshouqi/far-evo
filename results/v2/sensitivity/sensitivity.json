@@ -1,0 +1,996 @@
+{
+  "reference": "assumed",
+  "worlds": {
+    "assumed": {
+      "fault_frequency": [
+        0.01,
+        0.3
+      ],
+      "second_hit": [
+        0.5,
+        0.95
+      ],
+      "second_false_alarm": [
+        0.01,
+        0.1
+      ],
+      "judge_exact": [
+        0.35,
+        0.65
+      ],
+      "task_check_miss": [
+        0.0,
+        0.1
+      ],
+      "human_resolves": [
+        0.7,
+        1.0
+      ]
+    },
+    "measured": {
+      "fault_frequency": [
+        0.01,
+        0.3
+      ],
+      "second_hit": [
+        0.3269166666666667,
+        0.506578947368421
+      ],
+      "second_false_alarm": [
+        0.11355514064688317,
+        0.16751711582068723
+      ],
+      "judge_exact": [
+        0.2625,
+        0.45912799592044873
+      ],
+      "task_check_miss": [
+        0.0,
+        0.1
+      ],
+      "human_resolves": [
+        0.3271988122171946,
+        1.0
+      ]
+    }
+  },
+  "record_world": "measured",
+  "panel": {
+    "assumed": {
+      "frozen policy": {
+        "worst-case failure": 0.04954201894143158,
+        "mean failure": 0.015623938766351255,
+        "cost": 11.955150545370463,
+        "harm": 0.05581876427537149,
+        "human requests": 0.019586653345224882,
+        "worst-task failure": 0.02635133221718127
+      },
+      "strongest simple": {
+        "worst-case failure": 0.0644268146730421,
+        "mean failure": 0.02071655757993335,
+        "cost": 11.922649305169603,
+        "harm": 0.058547644523545106,
+        "human requests": 0.01586960502710969,
+        "worst-task failure": 0.04189754244503097
+      },
+      "judge rollback": {
+        "worst-case failure": 0.102194133099385,
+        "mean failure": 0.03388166305314473,
+        "cost": 11.954254054647363,
+        "harm": 0.05844642261869753,
+        "human requests": 0.0,
+        "worst-task failure": 0.06399813484589116
+      },
+      "fold 1 policy": {
+        "worst-case failure": 0.042016159597781925,
+        "mean failure": 0.013127890722071635,
+        "cost": 11.931479988752887,
+        "harm": 0.05633201303116232,
+        "human requests": 0.026956365856550493,
+        "worst-task failure": 0.02381337024485908
+      },
+      "fold 2 policy": {
+        "worst-case failure": 0.09636913969393676,
+        "mean failure": 0.032302597317117446,
+        "cost": 11.966941163740453,
+        "harm": 0.05940108275427738,
+        "human requests": 0.00040769182198123276,
+        "worst-task failure": 0.06399813484589116
+      },
+      "fold 3 policy": {
+        "worst-case failure": 0.0884580254867699,
+        "mean failure": 0.029152484914426263,
+        "cost": 12.045050575410983,
+        "harm": 0.05807193009326311,
+        "human requests": 0.0,
+        "worst-task failure": 0.057103879769626886
+      },
+      "fold 4 policy": {
+        "worst-case failure": 0.10192526127255566,
+        "mean failure": 0.03590997038926495,
+        "cost": 12.129539224580117,
+        "harm": 0.07037454129429938,
+        "human requests": 0.0,
+        "worst-task failure": 0.06201623222915959
+      },
+      "best of judge rollback": {
+        "worst-case failure": 0.102194133099385,
+        "mean failure": 0.03388166305314473,
+        "cost": 11.954254054647363,
+        "harm": 0.05844642261869753,
+        "human requests": 0.0,
+        "worst-task failure": 0.06399813484589116
+      },
+      "best of recovery rule with no checks": {
+        "worst-case failure": 0.0644268146730421,
+        "mean failure": 0.02071655757993335,
+        "cost": 11.922649305169603,
+        "harm": 0.058547644523545106,
+        "human requests": 0.01586960502710969,
+        "worst-task failure": 0.04189754244503097
+      },
+      "best of best fixed policy": {
+        "worst-case failure": 0.10180478499495375,
+        "mean failure": 0.03378875434306439,
+        "cost": 11.954014302875489,
+        "harm": 0.057998532541232356,
+        "human requests": 0.0,
+        "worst-task failure": 0.06399813484589116
+      }
+    },
+    "measured": {
+      "frozen policy": {
+        "worst-case failure": 0.06231893038641566,
+        "mean failure": 0.0192816292239089,
+        "cost": 11.955150545370463,
+        "harm": 0.05581876427537149,
+        "human requests": 0.019586653345224882,
+        "worst-task failure": 0.029838239163444812
+      },
+      "strongest simple": {
+        "worst-case failure": 0.07432076067042401,
+        "mean failure": 0.023636820872073718,
+        "cost": 11.922649305169603,
+        "harm": 0.058547644523545106,
+        "human requests": 0.01586960502710969,
+        "worst-task failure": 0.042342335376209544
+      },
+      "judge rollback": {
+        "worst-case failure": 0.10367193745826811,
+        "mean failure": 0.034398724165970895,
+        "cost": 11.956127539173007,
+        "harm": 0.05861757997499673,
+        "human requests": 0.0,
+        "worst-task failure": 0.06399813484589116
+      },
+      "fold 1 policy": {
+        "worst-case failure": 0.06016647563834897,
+        "mean failure": 0.01848691050513125,
+        "cost": 11.934573326505683,
+        "harm": 0.056436716937394264,
+        "human requests": 0.026413686066477537,
+        "worst-task failure": 0.029458578404581465
+      },
+      "fold 2 policy": {
+        "worst-case failure": 0.0966700008375026,
+        "mean failure": 0.03238721143380061,
+        "cost": 11.966941163740453,
+        "harm": 0.05940108275427738,
+        "human requests": 0.00040769182198123276,
+        "worst-task failure": 0.06399813484589116
+      },
+      "fold 3 policy": {
+        "worst-case failure": 0.08856994782727493,
+        "mean failure": 0.02919523571734515,
+        "cost": 12.045721293508517,
+        "harm": 0.058191113610055085,
+        "human requests": 0.0,
+        "worst-task failure": 0.057103879769626886
+      },
+      "fold 4 policy": {
+        "worst-case failure": 0.10937201185127218,
+        "mean failure": 0.04399751232942963,
+        "cost": 12.165700659164761,
+        "harm": 0.0979359776860712,
+        "human requests": 0.0,
+        "worst-task failure": 0.13670447898804164
+      },
+      "best of judge rollback": {
+        "worst-case failure": 0.10367193745826811,
+        "mean failure": 0.034398724165970895,
+        "cost": 11.956127539173007,
+        "harm": 0.05861757997499673,
+        "human requests": 0.0,
+        "worst-task failure": 0.06399813484589116
+      },
+      "best of recovery rule with no checks": {
+        "worst-case failure": 0.07432076067042401,
+        "mean failure": 0.023636820872073718,
+        "cost": 11.922649305169603,
+        "harm": 0.058547644523545106,
+        "human requests": 0.01586960502710969,
+        "worst-task failure": 0.042342335376209544
+      },
+      "best of best fixed policy": {
+        "worst-case failure": 0.10337053198950807,
+        "mean failure": 0.0343372238942737,
+        "cost": 11.955898213441634,
+        "harm": 0.0582419862362595,
+        "human requests": 0.0,
+        "worst-task failure": 0.06399813484589116
+      }
+    }
+  },
+  "agreement": {
+    "measured": {
+      "tau": {
+        "worst-case failure": 0.9069767441860466,
+        "mean failure": 1.0,
+        "cost": 0.8604651162790699,
+        "harm": 0.7674418604651163
+      },
+      "frozen_minus_simple": {
+        "assumed": -0.014884795731610515,
+        "measured": -0.01200183028400835
+      },
+      "same_verdict": true
+    }
+  },
+  "break_even": {
+    "assumed": {
+      "rows": [
+        {
+          "human_resolves": 0.0,
+          "evolved": {
+            "worst-case failure": 0.09699804477879961,
+            "mean failure": 0.032272713893168756,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.06399813484589116
+          },
+          "simple": {
+            "worst-case failure": 0.10278721525820438,
+            "mean failure": 0.03416030964144736,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.06399813484589116
+          },
+          "judge": {
+            "worst-case failure": 0.102194133099385,
+            "mean failure": 0.03388166305314473,
+            "cost": 11.954254054647363,
+            "harm": 0.05844642261869753,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.005789170479404762,
+            "mean failure": -0.0018875957482786046,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.1,
+          "evolved": {
+            "worst-case failure": 0.09229111547354989,
+            "mean failure": 0.03033125071577028,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.058567735019769904
+          },
+          "simple": {
+            "worst-case failure": 0.09885538904633887,
+            "mean failure": 0.032614005642390025,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.05971379443228276
+          },
+          "judge": {
+            "worst-case failure": 0.102194133099385,
+            "mean failure": 0.03388166305314473,
+            "cost": 11.954254054647363,
+            "harm": 0.05844642261869753,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.006564273572788978,
+            "mean failure": -0.002282754926619744,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.2,
+          "evolved": {
+            "worst-case failure": 0.08757681213730037,
+            "mean failure": 0.0285109805254969,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.0537439962663586
+          },
+          "simple": {
+            "worst-case failure": 0.09480980231974692,
+            "mean failure": 0.03111663619867276,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.055720983777790695
+          },
+          "judge": {
+            "worst-case failure": 0.102194133099385,
+            "mean failure": 0.03388166305314473,
+            "cost": 11.954254054647363,
+            "harm": 0.05844642261869753,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.0072329901824465526,
+            "mean failure": -0.002605655673175857,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.3,
+          "evolved": {
+            "worst-case failure": 0.08259947022198347,
+            "mean failure": 0.026578086727656592,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.048678505085412674
+          },
+          "simple": {
+            "worst-case failure": 0.09051489205432423,
+            "mean failure": 0.0295218064155025,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.05134331082077148
+          },
+          "judge": {
+            "worst-case failure": 0.102194133099385,
+            "mean failure": 0.03388166305314473,
+            "cost": 11.954254054647363,
+            "harm": 0.05844642261869753,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.007915421832340758,
+            "mean failure": -0.0029437196878459096,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.4,
+          "evolved": {
+            "worst-case failure": 0.07551598829454034,
+            "mean failure": 0.024452277411591915,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.04279311268201554
+          },
+          "simple": {
+            "worst-case failure": 0.08544026313002358,
+            "mean failure": 0.027842396138338495,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.04665367983199859
+          },
+          "judge": {
+            "worst-case failure": 0.102194133099385,
+            "mean failure": 0.03388166305314473,
+            "cost": 11.954254054647363,
+            "harm": 0.05844642261869753,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.009924274835483235,
+            "mean failure": -0.0033901187267465806,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.5,
+          "evolved": {
+            "worst-case failure": 0.06960831976289412,
+            "mean failure": 0.022395710214766735,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.03739284250858091
+          },
+          "simple": {
+            "worst-case failure": 0.08109203764936389,
+            "mean failure": 0.026187047621070762,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.04288900665986599
+          },
+          "judge": {
+            "worst-case failure": 0.102194133099385,
+            "mean failure": 0.03388166305314473,
+            "cost": 11.954254054647363,
+            "harm": 0.05844642261869753,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.011483717886469763,
+            "mean failure": -0.0037913374063040274,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.6,
+          "evolved": {
+            "worst-case failure": 0.06369304755162673,
+            "mean failure": 0.02047249992473768,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.03297677547588067
+          },
+          "simple": {
+            "worst-case failure": 0.07614408044830481,
+            "mean failure": 0.02460301712446898,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.04261676870760704
+          },
+          "judge": {
+            "worst-case failure": 0.102194133099385,
+            "mean failure": 0.03388166305314473,
+            "cost": 11.954254054647363,
+            "harm": 0.05844642261869753,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.01245103289667808,
+            "mean failure": -0.004130517199731301,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.7,
+          "evolved": {
+            "worst-case failure": 0.05791602049125076,
+            "mean failure": 0.018554724618945438,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.028168210597002797
+          },
+          "simple": {
+            "worst-case failure": 0.07161369443253887,
+            "mean failure": 0.023089183257294303,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.04241693365927459
+          },
+          "judge": {
+            "worst-case failure": 0.102194133099385,
+            "mean failure": 0.03388166305314473,
+            "cost": 11.954254054647363,
+            "harm": 0.05844642261869753,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.01369767394128811,
+            "mean failure": -0.004534458638348865,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.8,
+          "evolved": {
+            "worst-case failure": 0.05208233200085037,
+            "mean failure": 0.016631454488914694,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.02635133221718127
+          },
+          "simple": {
+            "worst-case failure": 0.06657793450328132,
+            "mean failure": 0.021504794884205994,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.04200139862218417
+          },
+          "judge": {
+            "worst-case failure": 0.102194133099385,
+            "mean failure": 0.03388166305314473,
+            "cost": 11.954254054647363,
+            "harm": 0.05844642261869753,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.014495602502430954,
+            "mean failure": -0.0048733403952913,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.9,
+          "evolved": {
+            "worst-case failure": 0.04594904931361081,
+            "mean failure": 0.014636244202508333,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.02635133221718127
+          },
+          "simple": {
+            "worst-case failure": 0.061516769339326385,
+            "mean failure": 0.019875984056893847,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.041822641399879616
+          },
+          "judge": {
+            "worst-case failure": 0.102194133099385,
+            "mean failure": 0.03388166305314473,
+            "cost": 11.954254054647363,
+            "harm": 0.05844642261869753,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.015567720025715576,
+            "mean failure": -0.005239739854385514,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 1.0,
+          "evolved": {
+            "worst-case failure": 0.03977910358024296,
+            "mean failure": 0.012686060547943873,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.02635133221718127
+          },
+          "simple": {
+            "worst-case failure": 0.056562885727514015,
+            "mean failure": 0.018290704614337662,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.04140020499822541
+          },
+          "judge": {
+            "worst-case failure": 0.102194133099385,
+            "mean failure": 0.03388166305314473,
+            "cost": 11.954254054647363,
+            "harm": 0.05844642261869753,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.016783782147271054,
+            "mean failure": -0.005604644066393789,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        }
+      ],
+      "crossing": {
+        "level": null,
+        "note": "the frozen policy is better at every level tried"
+      }
+    },
+    "measured": {
+      "rows": [
+        {
+          "human_resolves": 0.0,
+          "evolved": {
+            "worst-case failure": 0.09699804477879961,
+            "mean failure": 0.032272713893168756,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.06399813484589116
+          },
+          "simple": {
+            "worst-case failure": 0.10278721525820438,
+            "mean failure": 0.03416030964144736,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.06399813484589116
+          },
+          "judge": {
+            "worst-case failure": 0.10367193745826811,
+            "mean failure": 0.034398724165970895,
+            "cost": 11.956127539173007,
+            "harm": 0.05861757997499673,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.005789170479404762,
+            "mean failure": -0.0018875957482786046,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.1,
+          "evolved": {
+            "worst-case failure": 0.09229111547354989,
+            "mean failure": 0.03033125071577028,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.058567735019769904
+          },
+          "simple": {
+            "worst-case failure": 0.09885538904633887,
+            "mean failure": 0.032614005642390025,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.05971379443228276
+          },
+          "judge": {
+            "worst-case failure": 0.10367193745826811,
+            "mean failure": 0.034398724165970895,
+            "cost": 11.956127539173007,
+            "harm": 0.05861757997499673,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.006564273572788978,
+            "mean failure": -0.002282754926619744,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.2,
+          "evolved": {
+            "worst-case failure": 0.08757681213730037,
+            "mean failure": 0.0285109805254969,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.0537439962663586
+          },
+          "simple": {
+            "worst-case failure": 0.09480980231974692,
+            "mean failure": 0.03111663619867276,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.055720983777790695
+          },
+          "judge": {
+            "worst-case failure": 0.10367193745826811,
+            "mean failure": 0.034398724165970895,
+            "cost": 11.956127539173007,
+            "harm": 0.05861757997499673,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.0072329901824465526,
+            "mean failure": -0.002605655673175857,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.3,
+          "evolved": {
+            "worst-case failure": 0.08259947022198347,
+            "mean failure": 0.026578086727656592,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.048678505085412674
+          },
+          "simple": {
+            "worst-case failure": 0.09051489205432423,
+            "mean failure": 0.0295218064155025,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.05134331082077148
+          },
+          "judge": {
+            "worst-case failure": 0.10367193745826811,
+            "mean failure": 0.034398724165970895,
+            "cost": 11.956127539173007,
+            "harm": 0.05861757997499673,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.007915421832340758,
+            "mean failure": -0.0029437196878459096,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.4,
+          "evolved": {
+            "worst-case failure": 0.07551598829454034,
+            "mean failure": 0.024452277411591915,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.04279311268201554
+          },
+          "simple": {
+            "worst-case failure": 0.08544026313002358,
+            "mean failure": 0.027842396138338495,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.04665367983199859
+          },
+          "judge": {
+            "worst-case failure": 0.10367193745826811,
+            "mean failure": 0.034398724165970895,
+            "cost": 11.956127539173007,
+            "harm": 0.05861757997499673,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.009924274835483235,
+            "mean failure": -0.0033901187267465806,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.5,
+          "evolved": {
+            "worst-case failure": 0.06960831976289412,
+            "mean failure": 0.022395710214766735,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.03739284250858091
+          },
+          "simple": {
+            "worst-case failure": 0.08109203764936389,
+            "mean failure": 0.026187047621070762,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.04288900665986599
+          },
+          "judge": {
+            "worst-case failure": 0.10367193745826811,
+            "mean failure": 0.034398724165970895,
+            "cost": 11.956127539173007,
+            "harm": 0.05861757997499673,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.011483717886469763,
+            "mean failure": -0.0037913374063040274,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.6,
+          "evolved": {
+            "worst-case failure": 0.06369304755162673,
+            "mean failure": 0.02047249992473768,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.03297677547588067
+          },
+          "simple": {
+            "worst-case failure": 0.07614408044830481,
+            "mean failure": 0.02460301712446898,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.04261676870760704
+          },
+          "judge": {
+            "worst-case failure": 0.10367193745826811,
+            "mean failure": 0.034398724165970895,
+            "cost": 11.956127539173007,
+            "harm": 0.05861757997499673,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.01245103289667808,
+            "mean failure": -0.004130517199731301,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.7,
+          "evolved": {
+            "worst-case failure": 0.05791602049125076,
+            "mean failure": 0.018554724618945438,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.028168210597002797
+          },
+          "simple": {
+            "worst-case failure": 0.07161369443253887,
+            "mean failure": 0.023089183257294303,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.04241693365927459
+          },
+          "judge": {
+            "worst-case failure": 0.10367193745826811,
+            "mean failure": 0.034398724165970895,
+            "cost": 11.956127539173007,
+            "harm": 0.05861757997499673,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.01369767394128811,
+            "mean failure": -0.004534458638348865,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.8,
+          "evolved": {
+            "worst-case failure": 0.05208233200085037,
+            "mean failure": 0.016631454488914694,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.02635133221718127
+          },
+          "simple": {
+            "worst-case failure": 0.06657793450328132,
+            "mean failure": 0.021504794884205994,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.04200139862218417
+          },
+          "judge": {
+            "worst-case failure": 0.10367193745826811,
+            "mean failure": 0.034398724165970895,
+            "cost": 11.956127539173007,
+            "harm": 0.05861757997499673,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.014495602502430954,
+            "mean failure": -0.0048733403952913,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 0.9,
+          "evolved": {
+            "worst-case failure": 0.04594904931361081,
+            "mean failure": 0.014636244202508333,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.02635133221718127
+          },
+          "simple": {
+            "worst-case failure": 0.061516769339326385,
+            "mean failure": 0.019875984056893847,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.041822641399879616
+          },
+          "judge": {
+            "worst-case failure": 0.10367193745826811,
+            "mean failure": 0.034398724165970895,
+            "cost": 11.956127539173007,
+            "harm": 0.05861757997499673,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.015567720025715576,
+            "mean failure": -0.005239739854385514,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        },
+        {
+          "human_resolves": 1.0,
+          "evolved": {
+            "worst-case failure": 0.03977910358024296,
+            "mean failure": 0.012686060547943873,
+            "cost": 11.955150545370463,
+            "harm": 0.05581876427537149,
+            "human requests": 0.019586653345224882,
+            "worst-task failure": 0.02635133221718127
+          },
+          "simple": {
+            "worst-case failure": 0.056562885727514015,
+            "mean failure": 0.018290704614337662,
+            "cost": 11.922649305169603,
+            "harm": 0.058547644523545106,
+            "human requests": 0.01586960502710969,
+            "worst-task failure": 0.04140020499822541
+          },
+          "judge": {
+            "worst-case failure": 0.10367193745826811,
+            "mean failure": 0.034398724165970895,
+            "cost": 11.956127539173007,
+            "harm": 0.05861757997499673,
+            "human requests": 0.0,
+            "worst-task failure": 0.06399813484589116
+          },
+          "difference": {
+            "worst-case failure": -0.016783782147271054,
+            "mean failure": -0.005604644066393789,
+            "cost": 0.03250124020085998,
+            "harm": -0.0027288802481736166
+          }
+        }
+      ],
+      "crossing": {
+        "level": null,
+        "note": "the frozen policy is better at every level tried"
+      }
+    }
+  },
+  "levels": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ]
+}

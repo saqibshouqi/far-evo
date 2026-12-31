@@ -1,0 +1,3573 @@
+{
+ "about": "How the files of this repository relate to the files of the study they were taken from, and to the hashes registered before each analysis. SHA-256 of the raw bytes. 'At release' means 30 Dec 2026.",
+ "registration_files": [
+  {
+   "id": "R1",
+   "original_name": "registration-hashes-2026-12-26.txt",
+   "sha256": "db011fa500db2ee67cc082b55f5873c431912cb8df35a4268d4a4f72e0a0134d",
+   "written_utc": "2026-12-26 02:29:53",
+   "fixed": "decision records 0026 to 0029, the freeze record, the measured world, the sealed risk models and the confirmation script, before any fresh run was opened",
+   "status": "superseded by R2"
+  },
+  {
+   "id": "R2",
+   "original_name": "registration-hashes-2026-12-27.txt",
+   "sha256": "b7e75537e9e89e53f22130fb48ce849aa92eddd41fe5c54ec6016d54a58591f6",
+   "written_utc": "2026-12-27 05:22:55",
+   "fixed": "as R1, with the confirmation script's replication step and three helper scripts added; the recorded-runs database",
+   "status": "sent unchanged to a third party on 30 Dec 2026 at about 06:30, before the first analysis"
+  },
+  {
+   "id": "R3",
+   "original_name": "registration-hashes-second-actor-2026-12-27.txt",
+   "sha256": "65dfbbbcdba4b3fc7d64e56d8ea5e2cf52eec9346d9f7bd50bd78ffeecdfcbbe",
+   "written_utc": "2026-12-27 17:01:51",
+   "fixed": "decision record 0030 (second actor) with Amendment 1, the second-actor notebook and its builder, before any second-actor run",
+   "status": "superseded by R6"
+  },
+  {
+   "id": "R4",
+   "original_name": "registration-hashes-second-actor-2026-12-28.txt",
+   "sha256": "ada7b8646c4b38cfd979551eb27fb6caa88c0f6ac822e8f61092bf3fe46589c1",
+   "written_utc": "2026-12-28 02:43:07",
+   "fixed": "decision record 0030 with Amendment 2 (round 2 of the trial), the round-2 notebook and the files that apply the registered rule",
+   "status": "superseded by R6"
+  },
+  {
+   "id": "R5",
+   "original_name": "registration-hashes-second-actor-2026-12-28-round2.txt",
+   "sha256": "d005ae03c7e699791791409b284ea4e9de2f565a2996fa2e1dafe98cd4a67e11",
+   "written_utc": "2026-12-28 06:36:31",
+   "fixed": "decision record 0030 with Amendment 3 (the second actor is chosen), the three scripts of the single analysis and their test, before any collection run",
+   "status": "superseded by R6"
+  },
+  {
+   "id": "R6",
+   "original_name": "registration-hashes-second-actor-2026-12-29.txt",
+   "sha256": "87b9d1e17d38af91528d59097020b4778233d03844f3dcc5c24ac98c5b10a32a",
+   "written_utc": "2026-12-29 11:57:28",
+   "fixed": "decision record 0030 with Amendment 4 and the sessions log, before the single analysis of the second actor was run",
+   "status": "sent unchanged to a third party on 30 Dec 2026 at about 06:30, before the second-actor analysis"
+  }
+ ],
+ "registered_files": [
+  {
+   "original_path": "docs/decisions/0026-far-evo-simulator-and-policy-search.md",
+   "release_path": "docs/decisions/0026-far-evo-simulator-and-policy-search.md",
+   "registered_sha256": "ca8e11d11d7b3de30689e9452b82621598291863a160fecca946673847eeb3fa",
+   "registration_files": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "",
+   "original_sha256_at_release": "ca8e11d11d7b3de30689e9452b82621598291863a160fecca946673847eeb3fa",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 36273,
+   "release_sha256": "fddc332c556aea27600fc9348c9a45ba1b98d2233150094c03daa883ad2f6e38",
+   "status": "edited"
+  },
+  {
+   "original_path": "docs/decisions/0027-far-evo-fresh-sealed-confirmation-data.md",
+   "release_path": "docs/decisions/0027-far-evo-fresh-sealed-confirmation-data.md",
+   "registered_sha256": "ae8fd9efa6740379c4c46f027a337e075aad2143b145261713cf85e72f8ebdd0",
+   "registration_files": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "",
+   "original_sha256_at_release": "cb0cd39e0dfa4329b8ca3c7aeda80558853a5db6467b69a07415e43efeaaf993",
+   "original_equals_registered": false,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 12394,
+   "release_sha256": "a91c796e264854dec209a69d90883fde3b1e6faef66d5f71f1bb611e5754c97f",
+   "status": "edited"
+  },
+  {
+   "original_path": "docs/decisions/0028-far-evo-v2-protocol.md",
+   "release_path": "docs/decisions/0028-far-evo-v2-protocol.md",
+   "registered_sha256": "654fd822c1b3a58731f80c5b506f57f3467cb6a7c8ba63b0f1e89156f06f51e3",
+   "registration_files": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "",
+   "original_sha256_at_release": "e065ffc468254df65443a59c10928c970e7fec6e070f809ef50bb57650b183eb",
+   "original_equals_registered": false,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 63750,
+   "release_sha256": "49d7b8a20df17458c94c4a6b0fa964ea6b5e40012f33d6dfa92f4ddd1b1b2fc2",
+   "status": "edited"
+  },
+  {
+   "original_path": "docs/decisions/0029-far-evo-measurements.md",
+   "release_path": "docs/decisions/0029-far-evo-measurements.md",
+   "registered_sha256": "7172fa465c026e88c2486c0a100def501579cccaa38c4fb63acf5dc209560456",
+   "registration_files": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "",
+   "original_sha256_at_release": "7172fa465c026e88c2486c0a100def501579cccaa38c4fb63acf5dc209560456",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 17789,
+   "release_sha256": "3a6a4626815c68978c5a22641e7f22facf976fbb5cfaac29186a70ed5fe14bdc",
+   "status": "edited"
+  },
+  {
+   "original_path": "docs/decisions/0030-far-evo-second-actor.md",
+   "release_path": "docs/decisions/0030-far-evo-second-actor.md",
+   "registered_sha256": "39403af949de963f24d574dd7e2bd16685462d88d7c7aa9bce5a2676938c5521",
+   "registration_files": [
+    "R3"
+   ],
+   "note": "(with Amendment 1)",
+   "original_sha256_at_release": "1d9744162624cec5ff3dd54dc591296b0d032d0cbd288eabc0e7ddc0311fdedd",
+   "original_equals_registered": false,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 17846,
+   "release_sha256": "9d29d81f64ed540263e74b3481e5a3d5559af790088618de9aaa3b0824637d06",
+   "status": "edited"
+  },
+  {
+   "original_path": "docs/decisions/0030-far-evo-second-actor.md",
+   "release_path": "docs/decisions/0030-far-evo-second-actor.md",
+   "registered_sha256": "ad44c97bdb1136c2c924dab7495a8cafc28ed3efd3f43f1b3abc702f41735081",
+   "registration_files": [
+    "R4"
+   ],
+   "note": "(with Amendments 1 and 2)",
+   "original_sha256_at_release": "1d9744162624cec5ff3dd54dc591296b0d032d0cbd288eabc0e7ddc0311fdedd",
+   "original_equals_registered": false,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 25030,
+   "release_sha256": "9d29d81f64ed540263e74b3481e5a3d5559af790088618de9aaa3b0824637d06",
+   "status": "edited"
+  },
+  {
+   "original_path": "docs/decisions/0030-far-evo-second-actor.md",
+   "release_path": "docs/decisions/0030-far-evo-second-actor.md",
+   "registered_sha256": "a94fd8b14a485d1bbe59e646ba2a74a1c3b3ac05b26a68eaaed920213cc4f26d",
+   "registration_files": [
+    "R5"
+   ],
+   "note": "(with Amendments 1, 2 and 3)",
+   "original_sha256_at_release": "1d9744162624cec5ff3dd54dc591296b0d032d0cbd288eabc0e7ddc0311fdedd",
+   "original_equals_registered": false,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 33548,
+   "release_sha256": "9d29d81f64ed540263e74b3481e5a3d5559af790088618de9aaa3b0824637d06",
+   "status": "edited"
+  },
+  {
+   "original_path": "docs/decisions/0030-far-evo-second-actor.md",
+   "release_path": "docs/decisions/0030-far-evo-second-actor.md",
+   "registered_sha256": "9978b7a02a47a2285c965236686eeafd937a9abede7690018a4b550da2c74c5e",
+   "registration_files": [
+    "R6"
+   ],
+   "note": "(with Amendments 1, 2, 3 and 4)",
+   "original_sha256_at_release": "1d9744162624cec5ff3dd54dc591296b0d032d0cbd288eabc0e7ddc0311fdedd",
+   "original_equals_registered": false,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 36148,
+   "release_sha256": "9d29d81f64ed540263e74b3481e5a3d5559af790088618de9aaa3b0824637d06",
+   "status": "edited"
+  },
+  {
+   "original_path": "evo/data/farevo-frozen.sqlite",
+   "release_path": "data/farevo-frozen.sqlite",
+   "registered_sha256": "addc693738ce30d90f56f9d6e096d10b8dac4437ec8422094bbcb6af504366c2",
+   "registration_files": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "",
+   "original_sha256_at_release": "addc693738ce30d90f56f9d6e096d10b8dac4437ec8422094bbcb6af504366c2",
+   "original_equals_registered": true,
+   "release_sha256": null,
+   "status": "not shipped"
+  },
+  {
+   "original_path": "evo/data/v2/freeze/freeze.json",
+   "release_path": "data/v2/freeze/freeze.json",
+   "registered_sha256": "988110d122145586f61a85198b59e9ae6899dd59027d223c005d3d586bf6fd11",
+   "registration_files": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "",
+   "original_sha256_at_release": "988110d122145586f61a85198b59e9ae6899dd59027d223c005d3d586bf6fd11",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 30748,
+   "release_sha256": "988110d122145586f61a85198b59e9ae6899dd59027d223c005d3d586bf6fd11",
+   "status": "identical"
+  },
+  {
+   "original_path": "evo/data/v2/riskmodel/risk-model.json",
+   "release_path": "data/v2/riskmodel/risk-model.json",
+   "registered_sha256": "b0bbde308376521cee7ef12dcb2ee93c9b211fbac7174b5be7e33e2c8b3e9c62",
+   "registration_files": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "",
+   "original_sha256_at_release": "b0bbde308376521cee7ef12dcb2ee93c9b211fbac7174b5be7e33e2c8b3e9c62",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 1606,
+   "release_sha256": "b0bbde308376521cee7ef12dcb2ee93c9b211fbac7174b5be7e33e2c8b3e9c62",
+   "status": "identical"
+  },
+  {
+   "original_path": "evo/data/v2/riskmodel/risk-models.pkl",
+   "release_path": "data/v2/riskmodel/risk-models.pkl",
+   "registered_sha256": "f644a0be7707685d4defb5a3e4c6f41d8c7e1e33d20570a0534255b69325094b",
+   "registration_files": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "",
+   "original_sha256_at_release": "f644a0be7707685d4defb5a3e4c6f41d8c7e1e33d20570a0534255b69325094b",
+   "original_equals_registered": true,
+   "release_sha256": "f644a0be7707685d4defb5a3e4c6f41d8c7e1e33d20570a0534255b69325094b",
+   "status": "identical"
+  },
+  {
+   "original_path": "evo/data/v2/second-actor-sessions-log.md",
+   "release_path": "data/v2/second-actor-sessions-log.md",
+   "registered_sha256": "0dca49638406fdfbb1332774391b5fa120c831347241274e85231b654dfaaaf8",
+   "registration_files": [
+    "R6"
+   ],
+   "note": "(counts of S1 and S2, level 2 only; appended to after level 3)",
+   "original_sha256_at_release": "c4c3317219fbf8bf0cbc31fc7cfb6ac4f8abd9578d51823fd5f90bd4268be4d5",
+   "original_equals_registered": false,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 8468,
+   "release_sha256": "5aa4539ad1cd5ddae3fa07ff01a07f971258a855601ebc42eaf5fc6a862f6d4d",
+   "status": "edited"
+  },
+  {
+   "original_path": "evo/dist/kaggle-upload/7-second-actor/farevo-bundle-3.zip",
+   "release_path": null,
+   "registered_sha256": "6359e01065bc54cab03c12b266a8220a1a655f3ef6c15aff300fb14c6336da3d",
+   "registration_files": [
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "(the code bundle the Qwen chain runs)",
+   "original_sha256_at_release": "6359e01065bc54cab03c12b266a8220a1a655f3ef6c15aff300fb14c6336da3d",
+   "original_equals_registered": true,
+   "release_sha256": null,
+   "status": "not shipped"
+  },
+  {
+   "original_path": "evo/kaggle/farevo_second_actor.ipynb",
+   "release_path": "kaggle/farevo_second_actor.ipynb",
+   "registered_sha256": "c0c6afbf257771ff7f39a901bee0766021900b7303cf2f628d103b0235f62f1c",
+   "registration_files": [
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "",
+   "original_sha256_at_release": "c0c6afbf257771ff7f39a901bee0766021900b7303cf2f628d103b0235f62f1c",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 12338,
+   "release_sha256": "00a5cf7108df8c6f799ba738e472ffd08445df75174804977cebab7f01e69e22",
+   "status": "edited"
+  },
+  {
+   "original_path": "evo/kaggle/farevo_second_actor_round2.ipynb",
+   "release_path": "kaggle/farevo_second_actor_round2.ipynb",
+   "registered_sha256": "f797f8c6deafaa51fabf3ea3d28d676dc5b4a09826be7036014b4ee7c4add110",
+   "registration_files": [
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "(round 2 of the trial: new)",
+   "original_sha256_at_release": "f797f8c6deafaa51fabf3ea3d28d676dc5b4a09826be7036014b4ee7c4add110",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 11846,
+   "release_sha256": "04ee74d8c408aaf8dc6270e03e8b8769d9456c050fdf3d165019514a1b4b3374",
+   "status": "edited"
+  },
+  {
+   "original_path": "evo/kaggle/make_second_actor_notebook.py",
+   "release_path": "kaggle/make_second_actor_notebook.py",
+   "registered_sha256": "1f853d65efcb1052852057b0b41a1325ce2f9b5e0b791a955013dc901f679640",
+   "registration_files": [
+    "R3"
+   ],
+   "note": "",
+   "original_sha256_at_release": "733ec1d000422999baf8f870fd673663d4ad42c2f55d94deaa6fc399814edb64",
+   "original_equals_registered": false,
+   "registered_text_is_prefix_of_original": false,
+   "prefix_bytes": null,
+   "release_sha256": "32b4d0aa558dcc4e5d3e66761dc6c917efdbdef369b58e06f0f3ff16caee4a12",
+   "status": "edited"
+  },
+  {
+   "original_path": "evo/kaggle/make_second_actor_notebook.py",
+   "release_path": "kaggle/make_second_actor_notebook.py",
+   "registered_sha256": "733ec1d000422999baf8f870fd673663d4ad42c2f55d94deaa6fc399814edb64",
+   "registration_files": [
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "(now builds both notebooks)",
+   "original_sha256_at_release": "733ec1d000422999baf8f870fd673663d4ad42c2f55d94deaa6fc399814edb64",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 13555,
+   "release_sha256": "32b4d0aa558dcc4e5d3e66761dc6c917efdbdef369b58e06f0f3ff16caee4a12",
+   "status": "edited"
+  },
+  {
+   "original_path": "evo/results/v2/measured/measured-world.json",
+   "release_path": "results/v2/measured/measured-world.json",
+   "registered_sha256": "873bb827c21f4e35f5a19de79e814707dc829e26cf6158ad79af5feb36e4992e",
+   "registration_files": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "",
+   "original_sha256_at_release": "873bb827c21f4e35f5a19de79e814707dc829e26cf6158ad79af5feb36e4992e",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 386,
+   "release_sha256": "873bb827c21f4e35f5a19de79e814707dc829e26cf6158ad79af5feb36e4992e",
+   "status": "identical"
+  },
+  {
+   "original_path": "evo/results/v2/second-actor/x6b-qwen-recorded.json",
+   "release_path": "results/v2/second-actor/x6b-qwen-recorded.json",
+   "registered_sha256": "bd3e8248b3fe2963bd561089575790660f19e71911a126b6947585d1e3d7e2a0",
+   "registration_files": [
+    "R5",
+    "R6"
+   ],
+   "note": "(X6(b) on the recorded Qwen runs: new)",
+   "original_sha256_at_release": "bd3e8248b3fe2963bd561089575790660f19e71911a126b6947585d1e3d7e2a0",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 1003,
+   "release_sha256": "bd3e8248b3fe2963bd561089575790660f19e71911a126b6947585d1e3d7e2a0",
+   "status": "identical"
+  },
+  {
+   "original_path": "evo/scripts/confirm_fresh.sh",
+   "release_path": "scripts/confirm_fresh.sh",
+   "registered_sha256": "520a11d62e125c1a7bc88679c5d5cb3609100071c50a7bd37ad1552dc421a1a0",
+   "registration_files": [
+    "R1"
+   ],
+   "note": "",
+   "original_sha256_at_release": "f835c4712f654035e1e9ca754732fdcba9c3f3475acf9c46ce811b4424cc654f",
+   "original_equals_registered": false,
+   "registered_text_is_prefix_of_original": false,
+   "prefix_bytes": null,
+   "release_sha256": "389da7f838c783a7aa986c91adad7326bfbc854d5e891971984282382efe7048",
+   "status": "edited"
+  },
+  {
+   "original_path": "evo/scripts/confirm_fresh.sh",
+   "release_path": "scripts/confirm_fresh.sh",
+   "registered_sha256": "f835c4712f654035e1e9ca754732fdcba9c3f3475acf9c46ce811b4424cc654f",
+   "registration_files": [
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "",
+   "original_sha256_at_release": "f835c4712f654035e1e9ca754732fdcba9c3f3475acf9c46ce811b4424cc654f",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 5966,
+   "release_sha256": "389da7f838c783a7aa986c91adad7326bfbc854d5e891971984282382efe7048",
+   "status": "edited"
+  },
+  {
+   "original_path": "evo/scripts/fresh_counts.py",
+   "release_path": "scripts/fresh_counts.py",
+   "registered_sha256": "686ec60b0d0a3cfd2246d3bcc3d9c01e40c89c51731c399284f860ca6c3444fe",
+   "registration_files": [
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "",
+   "original_sha256_at_release": "686ec60b0d0a3cfd2246d3bcc3d9c01e40c89c51731c399284f860ca6c3444fe",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 6403,
+   "release_sha256": "686ec60b0d0a3cfd2246d3bcc3d9c01e40c89c51731c399284f860ca6c3444fe",
+   "status": "identical"
+  },
+  {
+   "original_path": "evo/scripts/natural_failure_check.py",
+   "release_path": "scripts/natural_failure_check.py",
+   "registered_sha256": "27c1b8544d41a47183dcd89b8951891c302a1beea4fa803b330ed3af1def4129",
+   "registration_files": [
+    "R5",
+    "R6"
+   ],
+   "note": "(X6: new)",
+   "original_sha256_at_release": "27c1b8544d41a47183dcd89b8951891c302a1beea4fa803b330ed3af1def4129",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 6264,
+   "release_sha256": "27c1b8544d41a47183dcd89b8951891c302a1beea4fa803b330ed3af1def4129",
+   "status": "identical"
+  },
+  {
+   "original_path": "evo/scripts/replication_filter.py",
+   "release_path": "scripts/replication_filter.py",
+   "registered_sha256": "80c9b9d7d7b219449bdbd8eb14b5cb30a5abeba03798bc0962c9992a8318097d",
+   "registration_files": [
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "",
+   "original_sha256_at_release": "80c9b9d7d7b219449bdbd8eb14b5cb30a5abeba03798bc0962c9992a8318097d",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 5866,
+   "release_sha256": "80c9b9d7d7b219449bdbd8eb14b5cb30a5abeba03798bc0962c9992a8318097d",
+   "status": "identical"
+  },
+  {
+   "original_path": "evo/scripts/second_actor_confirm.sh",
+   "release_path": "scripts/second_actor_confirm.sh",
+   "registered_sha256": "a1ff3eff656b17cfd324e4cb0ecd96afa2c60e4a611b177d2b733855bf6bbce2",
+   "registration_files": [
+    "R5",
+    "R6"
+   ],
+   "note": "(the single analysis: new)",
+   "original_sha256_at_release": "a1ff3eff656b17cfd324e4cb0ecd96afa2c60e4a611b177d2b733855bf6bbce2",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 7667,
+   "release_sha256": "0dee57f39ee12f74cd599433451b1a91d9c67e1a164758446b91496066f45af3",
+   "status": "edited"
+  },
+  {
+   "original_path": "evo/scripts/second_actor_counts.py",
+   "release_path": "scripts/second_actor_counts.py",
+   "registered_sha256": "5274ff9e6eb5a14f1a9d7144c3f01bd9e68e39765330d7c67c5dbfbcb502314c",
+   "registration_files": [
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "(the amended rule: other families first, the fallback last)",
+   "original_sha256_at_release": "5274ff9e6eb5a14f1a9d7144c3f01bd9e68e39765330d7c67c5dbfbcb502314c",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 20718,
+   "release_sha256": "5274ff9e6eb5a14f1a9d7144c3f01bd9e68e39765330d7c67c5dbfbcb502314c",
+   "status": "identical"
+  },
+  {
+   "original_path": "evo/scripts/second_actor_report.py",
+   "release_path": "scripts/second_actor_report.py",
+   "registered_sha256": "db672db74887946bb230f9756f8b54b621b560951960674ac2d5bd6184092e12",
+   "registration_files": [
+    "R5",
+    "R6"
+   ],
+   "note": "(X1 to X6: new)",
+   "original_sha256_at_release": "db672db74887946bb230f9756f8b54b621b560951960674ac2d5bd6184092e12",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 21422,
+   "release_sha256": "db672db74887946bb230f9756f8b54b621b560951960674ac2d5bd6184092e12",
+   "status": "identical"
+  },
+  {
+   "original_path": "evo/scripts/snapshot_cut.py",
+   "release_path": "scripts/snapshot_cut.py",
+   "registered_sha256": "64871e4811dc8445fbd8875c87b11873c2d27b95954d1c34878a827573d395a8",
+   "registration_files": [
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "",
+   "original_sha256_at_release": "64871e4811dc8445fbd8875c87b11873c2d27b95954d1c34878a827573d395a8",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 2285,
+   "release_sha256": "64871e4811dc8445fbd8875c87b11873c2d27b95954d1c34878a827573d395a8",
+   "status": "identical"
+  },
+  {
+   "original_path": "evo/tests/test_second_actor_analysis.py",
+   "release_path": "tests/test_second_actor_analysis.py",
+   "registered_sha256": "4da7364568308bf24b7b346591afe31341376e2ea51fc13803fba880147acb81",
+   "registration_files": [
+    "R5",
+    "R6"
+   ],
+   "note": "(new)",
+   "original_sha256_at_release": "4da7364568308bf24b7b346591afe31341376e2ea51fc13803fba880147acb81",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 17324,
+   "release_sha256": "4da7364568308bf24b7b346591afe31341376e2ea51fc13803fba880147acb81",
+   "status": "identical"
+  },
+  {
+   "original_path": "evo/tests/test_second_actor_notebook.py",
+   "release_path": "tests/test_second_actor_notebook.py",
+   "registered_sha256": "0702daa690a8b7e7dface6638f91fd860924854ebc77e764fc67cfa10d58314c",
+   "registration_files": [
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "",
+   "original_sha256_at_release": "0702daa690a8b7e7dface6638f91fd860924854ebc77e764fc67cfa10d58314c",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 13394,
+   "release_sha256": "56bd2cf3c2e9dab69d7531743be708a15b2e5fbf22a1a19192e2b54bc5955cef",
+   "status": "edited"
+  },
+  {
+   "original_path": "evo/tests/test_second_actor_scripts.py",
+   "release_path": "tests/test_second_actor_scripts.py",
+   "registered_sha256": "a7d9f2fe2aa4562ede2e05120b699f970266f56293668741a9c6ddbaa7fff379",
+   "registration_files": [
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "note": "",
+   "original_sha256_at_release": "a7d9f2fe2aa4562ede2e05120b699f970266f56293668741a9c6ddbaa7fff379",
+   "original_equals_registered": true,
+   "registered_text_is_prefix_of_original": true,
+   "prefix_bytes": 10044,
+   "release_sha256": "a7d9f2fe2aa4562ede2e05120b699f970266f56293668741a9c6ddbaa7fff379",
+   "status": "identical"
+  },
+  {
+   "description": "S1 output zip",
+   "registered_sha256": "cbdf8f0d430441548e717f098e7d8fb6527f8faf999aba2bc598160b5eb51e9a",
+   "registration_files": [
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "S1 output, farevo.sqlite  (50,122,752 bytes)",
+   "registered_sha256": "61fa6c4ee727e092b4ac0b224708cb921504e72b088ae2e25d05f0df24c0375d",
+   "registration_files": [
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "S1 output, vllm.log  (1,360,276 bytes)",
+   "registered_sha256": "39122745e111cc846a4faeedd5e9cc05357827535429be8851412200b969afd1",
+   "registration_files": [
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "S2 output zip",
+   "registered_sha256": "3f9568766bdceea2a2cfef6024e04942de8baa9d60a6633787ca603138c07237",
+   "registration_files": [
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "S2 output, farevo.sqlite  (90,464,256 bytes)",
+   "registered_sha256": "d12b968a09cb44d27ca354f8184748f094d7f73db7220323f6cd68bcb95e1cbc",
+   "registration_files": [
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "S2 output, vllm.log  (1,289,236 bytes)",
+   "registered_sha256": "bfa22ee7ff7f29cb0ce6a6598b87f53ad721e63accc37a7e51fc9052838fbba6",
+   "registration_files": [
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-1 output zip",
+   "registered_sha256": "2f299818f218d47481404cb02b71ff5f12e731de6f0e55697049585bbef1f454",
+   "registration_files": [
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-1 output, trial-granite-8b.sqlite  (4,239,360 bytes)",
+   "registered_sha256": "7f5b6e14355c4c3fb8808ac20a1b869283d58114046cf8c84d5a788ff7e0dbe8",
+   "registration_files": [
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-1 output, trial-r1-llama-8b.sqlite  (1,343,488 bytes)",
+   "registered_sha256": "974cc59274093c26b8b7621e536b2a91c364033349e3722ff1bf953a075a9f45",
+   "registration_files": [
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-1 output, vllm-granite-8b.log  (152,186 bytes)",
+   "registered_sha256": "ac7c84ecd9507b9605b862dbfe9ee6590be20f0bab4d1ff71a969556adbcb701",
+   "registration_files": [
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-1 output, vllm-olmo3-7b-think.log  (9,839 bytes)",
+   "registered_sha256": "3a3119f453a9ee3522c4e3fcc29c24f8a52178d4b3add722bd8600f0f8de0632",
+   "registration_files": [
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-1 output, vllm-r1-llama-8b.log  (113,550 bytes)",
+   "registered_sha256": "b80f102dfabdf9cbd756c8478bc52c0696f7eade7ed77956f394c5d02c902600",
+   "registration_files": [
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-2 output zip",
+   "registered_sha256": "487398a767e4d883fc8c92ad05a516446f2a41f0e3ebff3ce20c48e0b6bb9524",
+   "registration_files": [
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-2 output, serve-olmo3-7b-think-r2.json  (179 bytes)",
+   "registered_sha256": "ebc6d28919262e83060f9de9368fe17c8855deddae295cb9e35765855927f5c7",
+   "registration_files": [
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-2 output, serve-qwen3-14b-awq.json  (92 bytes)",
+   "registered_sha256": "cdf46762110e387750b7178cc57aff4c37cd7a844bfd7d681a99963d34cb5528",
+   "registration_files": [
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-2 output, serve-r1-llama-8b-raw.json  (163 bytes)",
+   "registered_sha256": "cdddbec586c6755f2a5f3a11faffac36cd1b5cb3ce0a20573bb22d398fc9712e",
+   "registration_files": [
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-2 output, trial-olmo3-7b-think-r2.sqlite  (98,304 bytes)",
+   "registered_sha256": "eaba64fac63ce80eb2a228a271cc8ac0447e6d8d93f1b6090702024a9a224cdd",
+   "registration_files": [
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-2 output, trial-qwen3-14b-awq.sqlite  (3,313,664 bytes)",
+   "registered_sha256": "a6cf7f80117a789ccf129835b59d16b65f0d0dc0fc46996aee68ccf17484b9fe",
+   "registration_files": [
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-2 output, trial-r1-llama-8b-raw.sqlite  (2,011,136 bytes)",
+   "registered_sha256": "c02a8ba90ef8e6f5a1d87bdea85bf80cf9a4c3c7e7bbee9b597a4c8dddf115b6",
+   "registration_files": [
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-2 output, vllm-glm4-9b-1.log  (4,295 bytes)",
+   "registered_sha256": "d653b79175a9e0f193d3a082e612a965681c585dcff0adb3e1cffcb3230e37d6",
+   "registration_files": [
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-2 output, vllm-olmo3-7b-think-r2-1.log  (638,998 bytes)",
+   "registered_sha256": "f279ae9d458c9fef31e6524cb960a40770ca5fe136b3e44919896bf2a1905269",
+   "registration_files": [
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-2 output, vllm-qwen3-14b-awq-1.log  (206,890 bytes)",
+   "registered_sha256": "73675b6d95d0a7f8cda77d81f9c595db87d68c8e8ab4df27ee63d3681e7e1fd3",
+   "registration_files": [
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  },
+  {
+   "description": "round-2 output, vllm-r1-llama-8b-raw-1.log  (918,572 bytes)",
+   "registered_sha256": "cb63f8a661f99bc9e504ef5303ab60a3979ff8ef11c69ddfbb50753c9e66516c",
+   "registration_files": [
+    "R5",
+    "R6"
+   ],
+   "status": "not shipped (output of a Kaggle session)"
+  }
+ ],
+ "other_registered_values": [
+  {
+   "registration_file": "R1",
+   "what": "freeze record hash (the sha256 field inside freeze.json)",
+   "sha256": "45a34502bc271e443c7a28decc192142cef0d33847698399c0a801085db61bf3"
+  },
+  {
+   "registration_file": "R1",
+   "what": "fresh-run database after session C",
+   "sha256": "a5a059ffa1e677c234867ef7899eafbcc2b3dd51ebe4f5e7e7f4d9707f123ae8"
+  },
+  {
+   "registration_file": "R2",
+   "what": "freeze record hash (the sha256 field inside freeze.json)",
+   "sha256": "45a34502bc271e443c7a28decc192142cef0d33847698399c0a801085db61bf3"
+  },
+  {
+   "registration_file": "R2",
+   "what": "fresh-run database after session E",
+   "sha256": "939ebf57dd33c7a6ff355bf345100eab711d7d70f392cb39a30c1b108f2e722f"
+  },
+  {
+   "registration_file": "R3",
+   "what": "freeze record hash (the sha256 field inside freeze.json)",
+   "sha256": "45a34502bc271e443c7a28decc192142cef0d33847698399c0a801085db61bf3"
+  },
+  {
+   "registration_file": "R3",
+   "what": "fresh-run database after session F",
+   "sha256": "522ec4c3627a666d6491a4421744a089c9acecb6e30db58bdc82ad70e5412e30"
+  },
+  {
+   "registration_file": "R4",
+   "what": "freeze record hash (the sha256 field inside freeze.json)",
+   "sha256": "45a34502bc271e443c7a28decc192142cef0d33847698399c0a801085db61bf3"
+  },
+  {
+   "registration_file": "R4",
+   "what": "fresh-run database after session F",
+   "sha256": "522ec4c3627a666d6491a4421744a089c9acecb6e30db58bdc82ad70e5412e30"
+  },
+  {
+   "registration_file": "R5",
+   "what": "freeze record hash (the sha256 field inside freeze.json)",
+   "sha256": "45a34502bc271e443c7a28decc192142cef0d33847698399c0a801085db61bf3"
+  },
+  {
+   "registration_file": "R5",
+   "what": "fresh-run database after session F",
+   "sha256": "522ec4c3627a666d6491a4421744a089c9acecb6e30db58bdc82ad70e5412e30"
+  },
+  {
+   "registration_file": "R6",
+   "what": "freeze record hash (the sha256 field inside freeze.json)",
+   "sha256": "45a34502bc271e443c7a28decc192142cef0d33847698399c0a801085db61bf3"
+  },
+  {
+   "registration_file": "R6",
+   "what": "fresh-run database after session F",
+   "sha256": "522ec4c3627a666d6491a4421744a089c9acecb6e30db58bdc82ad70e5412e30"
+  }
+ ],
+ "areas": [
+  {
+   "area": "the package `farevo`",
+   "original": "evo/src/farevo",
+   "release": "src/farevo",
+   "identical": 49,
+   "edited": 0,
+   "added": 0,
+   "not_shipped": 0
+  },
+  {
+   "area": "the first study's package (subset)",
+   "original": "backend/src/far",
+   "release": "testbed/src/far",
+   "identical": 69,
+   "edited": 1,
+   "added": 0,
+   "not_shipped": 87
+  },
+  {
+   "area": "tests",
+   "original": "evo/tests",
+   "release": "tests",
+   "identical": 38,
+   "edited": 5,
+   "added": 2,
+   "not_shipped": 2
+  },
+  {
+   "area": "scripts",
+   "original": "evo/scripts",
+   "release": "scripts",
+   "identical": 9,
+   "edited": 4,
+   "added": 5,
+   "not_shipped": 3
+  },
+  {
+   "area": "Kaggle notebooks and builders",
+   "original": "evo/kaggle",
+   "release": "kaggle",
+   "identical": 2,
+   "edited": 4,
+   "added": 1,
+   "not_shipped": 0
+  },
+  {
+   "area": "demo data",
+   "original": "evo/demo-data",
+   "release": "demo-data",
+   "identical": 5,
+   "edited": 1,
+   "added": 0,
+   "not_shipped": 0
+  },
+  {
+   "area": "derived tables and small records",
+   "original": "evo/data",
+   "release": "data",
+   "identical": 55,
+   "edited": 10,
+   "added": 2,
+   "not_shipped": 2652
+  },
+  {
+   "area": "results",
+   "original": "evo/results",
+   "release": "results",
+   "identical": 65,
+   "edited": 0,
+   "added": 1,
+   "not_shipped": 9
+  },
+  {
+   "area": "decision records, task lock and catalogue, project files",
+   "original": "docs/, evo/pyproject.toml, evo/uv.lock",
+   "release": "docs/decisions, docs/reference, pyproject.toml, uv.lock",
+   "identical": 1,
+   "edited": 10,
+   "added": 0,
+   "not_shipped": 0
+  }
+ ],
+ "files": [
+  {
+   "release_path": ".editorconfig",
+   "status": "added"
+  },
+  {
+   "release_path": ".gitattributes",
+   "status": "added"
+  },
+  {
+   "release_path": ".github/workflows/ci.yml",
+   "status": "added"
+  },
+  {
+   "release_path": ".gitignore",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/__init__.py",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/__main__.py",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/assets/app.js",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/assets/style.css",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/charts.py",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/facts.py",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/index.html",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/page.py",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/preview/answers-dark.png",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/preview/answers.png",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/preview/find-the-step.png",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/preview/fresh-runs.png",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/preview/present-mode.png",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/preview/search.png",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/README.md",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/svg.py",
+   "status": "added"
+  },
+  {
+   "release_path": "dashboard/theme.py",
+   "status": "added"
+  },
+  {
+   "release_path": "data/final/isotonic/risk-report.md",
+   "original_path": "evo/data/final/isotonic/risk-report.md",
+   "original_sha256": "23e520965ca3928e37cb82bfcc1032230bf77f1c4b7878609a937a2b90502180",
+   "release_sha256": "23e520965ca3928e37cb82bfcc1032230bf77f1c4b7878609a937a2b90502180",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/final/isotonic/risk-results.json",
+   "original_path": "evo/data/final/isotonic/risk-results.json",
+   "original_sha256": "656513b6235892d21b2dd0f29167e719a0fa1fde7af678e5a8ee0305097bc454",
+   "release_sha256": "656513b6235892d21b2dd0f29167e719a0fa1fde7af678e5a8ee0305097bc454",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/final/isotonic/risk-scores.csv",
+   "original_path": "evo/data/final/isotonic/risk-scores.csv",
+   "original_sha256": "ff4604bcd334a3bdd6426a0e92e1540422fc279065e53f1768bfc7b5957c0134",
+   "release_sha256": "ff4604bcd334a3bdd6426a0e92e1540422fc279065e53f1768bfc7b5957c0134",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/final/loto/risk-report.md",
+   "original_path": "evo/data/final/loto/risk-report.md",
+   "original_sha256": "fe3e4044962bdef492731e4e4b6b800268bc2a756ad3976efcd3c303f7ee6477",
+   "release_sha256": "fe3e4044962bdef492731e4e4b6b800268bc2a756ad3976efcd3c303f7ee6477",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/final/loto/risk-results.json",
+   "original_path": "evo/data/final/loto/risk-results.json",
+   "original_sha256": "f331cd4ed28e6d5594d04a4015b3553062f64a17b00f687e77e53b85efd411a0",
+   "release_sha256": "f331cd4ed28e6d5594d04a4015b3553062f64a17b00f687e77e53b85efd411a0",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/final/loto/risk-scores.csv",
+   "original_path": "evo/data/final/loto/risk-scores.csv",
+   "original_sha256": "80855879192201e55ca04d11120d478efb15f74e9fd3a175ee55ae771f209394",
+   "release_sha256": "80855879192201e55ca04d11120d478efb15f74e9fd3a175ee55ae771f209394",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/final/outcomes.csv",
+   "original_path": "evo/data/final/outcomes.csv",
+   "original_sha256": "f8dd15a3a3b9e04af944f57dbc23f7655bf3ce1737f7c961c0b69ea9ac1150e7",
+   "release_sha256": "f8dd15a3a3b9e04af944f57dbc23f7655bf3ce1737f7c961c0b69ea9ac1150e7",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/final/outcomes.json",
+   "original_path": "evo/data/final/outcomes.json",
+   "original_sha256": "1cb600e11b9b7ce0f174c9729c47c7692113ee37cad30dd8ef44012914229d3b",
+   "release_sha256": "1cb600e11b9b7ce0f174c9729c47c7692113ee37cad30dd8ef44012914229d3b",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/final/primary/risk-report.md",
+   "original_path": "evo/data/final/primary/risk-report.md",
+   "original_sha256": "bbbb2bbfe60df6e5aa97631d87c9b805408b2a2086ade5e90fdca637a6cc0fbb",
+   "release_sha256": "bbbb2bbfe60df6e5aa97631d87c9b805408b2a2086ade5e90fdca637a6cc0fbb",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/final/primary/risk-results.json",
+   "original_path": "evo/data/final/primary/risk-results.json",
+   "original_sha256": "6c8d4ee48392737449dda934257d41ebf8696de84b718fa78bcffe3884b44e31",
+   "release_sha256": "6c8d4ee48392737449dda934257d41ebf8696de84b718fa78bcffe3884b44e31",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/final/primary/risk-scores.csv",
+   "original_path": "evo/data/final/primary/risk-scores.csv",
+   "original_sha256": "7038584eb517cf2fde85c44a113274c881692d41659fb81ed08b3d0839a84868",
+   "release_sha256": "7038584eb517cf2fde85c44a113274c881692d41659fb81ed08b3d0839a84868",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/final/seed2/risk-report.md",
+   "original_path": "evo/data/final/seed2/risk-report.md",
+   "original_sha256": "b24f106b9bed491b8468154f0f6e2e1449afcbdefb2746b1d8e78da60c7355c6",
+   "release_sha256": "b24f106b9bed491b8468154f0f6e2e1449afcbdefb2746b1d8e78da60c7355c6",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/final/seed2/risk-results.json",
+   "original_path": "evo/data/final/seed2/risk-results.json",
+   "original_sha256": "df9c0a58e705d1db47452e66090ad941f0704ee0fe3075f909e84ce9cfe324b9",
+   "release_sha256": "df9c0a58e705d1db47452e66090ad941f0704ee0fe3075f909e84ce9cfe324b9",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/final/seed2/risk-scores.csv",
+   "original_path": "evo/data/final/seed2/risk-scores.csv",
+   "original_sha256": "c6daf08de26de8ab6e8fb7de2740a2afd4e9197aabc9293e12f2d3cc312539ad",
+   "release_sha256": "c6daf08de26de8ab6e8fb7de2740a2afd4e9197aabc9293e12f2d3cc312539ad",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/final/steps.csv",
+   "original_path": "evo/data/final/steps.csv",
+   "original_sha256": "4ce90b349e6e6286143fd070a7a340627369631486bc1b0d43ec3c4ab7f3650e",
+   "release_sha256": "4ce90b349e6e6286143fd070a7a340627369631486bc1b0d43ec3c4ab7f3650e",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/final/steps.json",
+   "original_path": "evo/data/final/steps.json",
+   "original_sha256": "0dfc81f90a26f4592d09cef0cae2e7a24cf51a053be102008d36cd81b29d9fed",
+   "release_sha256": "0dfc81f90a26f4592d09cef0cae2e7a24cf51a053be102008d36cd81b29d9fed",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/fresh-snapshot1/confirm.log",
+   "original_path": "evo/data/fresh-snapshot1/confirm.log",
+   "original_sha256": "38957617e1e174128232b1fceb519603f34ae62873458f0c161f3070ded8fca1",
+   "release_sha256": "38957617e1e174128232b1fceb519603f34ae62873458f0c161f3070ded8fca1",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/fresh-snapshot1/outcomes.csv",
+   "original_path": "evo/data/fresh-snapshot1/outcomes.csv",
+   "original_sha256": "2bfe54a90e43c054426d4bf508d0bc475e295b36e201f3554cd46fe1b2bdfccc",
+   "release_sha256": "2bfe54a90e43c054426d4bf508d0bc475e295b36e201f3554cd46fe1b2bdfccc",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/fresh-snapshot1/outcomes.json",
+   "original_path": "evo/data/fresh-snapshot1/outcomes.json",
+   "original_sha256": "aa397cc95a7dbcb1d5abdf1a764af8cb9630c7cbb17b570c9a9d975375c6f603",
+   "release_sha256": "aa397cc95a7dbcb1d5abdf1a764af8cb9630c7cbb17b570c9a9d975375c6f603",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/fresh-snapshot1/reread-aware.csv",
+   "original_path": "evo/data/fresh-snapshot1/reread-aware.csv",
+   "original_sha256": "7dccfce45b29ed9fa0dd62aa48b67c88d1562eb1bc3f7d19217f618b05403455",
+   "release_sha256": "7dccfce45b29ed9fa0dd62aa48b67c88d1562eb1bc3f7d19217f618b05403455",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/fresh-snapshot1/risk/risk-report.md",
+   "original_path": "evo/data/fresh-snapshot1/risk/risk-report.md",
+   "original_sha256": "e78f482d8fd17504e3d2516f82de1912f0c8273ecfa149d7737e2c28909a3c96",
+   "release_sha256": "e78f482d8fd17504e3d2516f82de1912f0c8273ecfa149d7737e2c28909a3c96",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/fresh-snapshot1/risk/risk-results.json",
+   "original_path": "evo/data/fresh-snapshot1/risk/risk-results.json",
+   "original_sha256": "ff1e434807cb3f31899c27ac7c298f293ae76ea3781b8db98c8c512ebddec3a3",
+   "release_sha256": "ff1e434807cb3f31899c27ac7c298f293ae76ea3781b8db98c8c512ebddec3a3",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/fresh-snapshot1/risk/risk-scores.csv",
+   "original_path": "evo/data/fresh-snapshot1/risk/risk-scores.csv",
+   "original_sha256": "c086aba2b7dc4806ae8519f82a69043f46825ef5b62938c23b2af5505a287a67",
+   "release_sha256": "c086aba2b7dc4806ae8519f82a69043f46825ef5b62938c23b2af5505a287a67",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/fresh-snapshot1/steps.csv",
+   "original_path": "evo/data/fresh-snapshot1/steps.csv",
+   "original_sha256": "345a10bc320154b20350f2769942629dfce233f65dca23424af2f89e3bd76470",
+   "release_sha256": "345a10bc320154b20350f2769942629dfce233f65dca23424af2f89e3bd76470",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/fresh-snapshot1/steps.json",
+   "original_path": "evo/data/fresh-snapshot1/steps.json",
+   "original_sha256": "f34342bbc4137aa9d74540f5314a9d194eacd33a4491b82aa4d753ec2a2cb97f",
+   "release_sha256": "f34342bbc4137aa9d74540f5314a9d194eacd33a4491b82aa4d753ec2a2cb97f",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/phase3/campaign.json",
+   "original_path": "evo/data/phase3/campaign.json",
+   "original_sha256": "89ba103823ef343e871744c2e827ef1da05d40c86f7c89f2a4403c652ca5b64e",
+   "release_sha256": "98d3bb7f14475ccf571b1ed89fc1b7ca5c39ddc60d15bb850d5c3d91913b6d4a",
+   "status": "edited",
+   "what_changed": "folder names of the machine the search ran on replaced by repository-relative paths; every hash field untouched"
+  },
+  {
+   "release_path": "data/phase3/tuning/tuning-f1.json",
+   "original_path": "evo/data/phase3/tuning/tuning-f1.json",
+   "original_sha256": "4b8ab0ac5849bacc93150fca4e3a133baf5b0016d23e56be0cf45ce7a7e22c0f",
+   "release_sha256": "4b8ab0ac5849bacc93150fca4e3a133baf5b0016d23e56be0cf45ce7a7e22c0f",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/phase3/tuning/tuning-f2.json",
+   "original_path": "evo/data/phase3/tuning/tuning-f2.json",
+   "original_sha256": "66abf6ffee4994a46c2baa255006eca6b01fd5c91d84f128a09c2ca2e39e0ce1",
+   "release_sha256": "66abf6ffee4994a46c2baa255006eca6b01fd5c91d84f128a09c2ca2e39e0ce1",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/phase3/tuning/tuning-f3.json",
+   "original_path": "evo/data/phase3/tuning/tuning-f3.json",
+   "original_sha256": "4ce13103a36ef1015b919b3930c5e7c90d4757aea636d7f2d4e4240e98ed44cd",
+   "release_sha256": "4ce13103a36ef1015b919b3930c5e7c90d4757aea636d7f2d4e4240e98ed44cd",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/phase3/tuning/tuning-f4.json",
+   "original_path": "evo/data/phase3/tuning/tuning-f4.json",
+   "original_sha256": "aa2ca38cab6c6d10cb29cb0b42105a056c8895b41923eb4a7a863f0f61359fbe",
+   "release_sha256": "aa2ca38cab6c6d10cb29cb0b42105a056c8895b41923eb4a7a863f0f61359fbe",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/README.md",
+   "status": "added"
+  },
+  {
+   "release_path": "data/second-actor/outcomes.csv",
+   "original_path": "evo/data/second-actor/outcomes.csv",
+   "original_sha256": "c7f583053a81a1e85aa413dd5c74505a194ac729ef72ba0aad40a1ce1b6097cb",
+   "release_sha256": "c7f583053a81a1e85aa413dd5c74505a194ac729ef72ba0aad40a1ce1b6097cb",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/second-actor/outcomes.json",
+   "original_path": "evo/data/second-actor/outcomes.json",
+   "original_sha256": "2ab12f8683dcef3a8124f972b9b1010f1214db25ba7c01c193970c1e9afe6767",
+   "release_sha256": "2ab12f8683dcef3a8124f972b9b1010f1214db25ba7c01c193970c1e9afe6767",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/second-actor/reread-aware.csv",
+   "original_path": "evo/data/second-actor/reread-aware.csv",
+   "original_sha256": "e68f14cd6939946b08e7acb8e6a4072851c696d35ad2f8c504727418440ce430",
+   "release_sha256": "e68f14cd6939946b08e7acb8e6a4072851c696d35ad2f8c504727418440ce430",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/second-actor/risk/risk-report.md",
+   "original_path": "evo/data/second-actor/risk/risk-report.md",
+   "original_sha256": "788a0bd4393296800e998e4dd2c34144bbba34224679731614ede6e1c48175df",
+   "release_sha256": "788a0bd4393296800e998e4dd2c34144bbba34224679731614ede6e1c48175df",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/second-actor/risk/risk-results.json",
+   "original_path": "evo/data/second-actor/risk/risk-results.json",
+   "original_sha256": "ab3dd950e96bf65f9c0be74b44ad63fe5ffe7949c63c9f40032dcef1e99e4358",
+   "release_sha256": "ab3dd950e96bf65f9c0be74b44ad63fe5ffe7949c63c9f40032dcef1e99e4358",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/second-actor/risk/risk-scores.csv",
+   "original_path": "evo/data/second-actor/risk/risk-scores.csv",
+   "original_sha256": "51786460e1922f290a55ec8d9895282f0818d188b34a83f7c4f2f05a713d3281",
+   "release_sha256": "51786460e1922f290a55ec8d9895282f0818d188b34a83f7c4f2f05a713d3281",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/second-actor/second-actor.log",
+   "original_path": "evo/data/second-actor/second-actor.log",
+   "original_sha256": "fcf5df0adb9f5001c770fba9a12a9403bf7a1d66b39b8e9abad0947c3cbc6961",
+   "release_sha256": "fcf5df0adb9f5001c770fba9a12a9403bf7a1d66b39b8e9abad0947c3cbc6961",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/second-actor/steps.csv",
+   "original_path": "evo/data/second-actor/steps.csv",
+   "original_sha256": "ce9a94dd89c711ccd54d143152231c4f7e4ebaebf1c4f45a4d222511781db538",
+   "release_sha256": "ce9a94dd89c711ccd54d143152231c4f7e4ebaebf1c4f45a4d222511781db538",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/second-actor/steps.json",
+   "original_path": "evo/data/second-actor/steps.json",
+   "original_sha256": "4a8b7a77f7daa2ec5cd3fda646cb11f4c035e6b70d569978a3cd5aba497fa1dc",
+   "release_sha256": "4a8b7a77f7daa2ec5cd3fda646cb11f4c035e6b70d569978a3cd5aba497fa1dc",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/STORES.md",
+   "status": "added"
+  },
+  {
+   "release_path": "data/v2/campaign1/campaign.json",
+   "original_path": "evo/data/v2/campaign1/campaign.json",
+   "original_sha256": "da48027283b15d5a2f75e66b3b0573e523edbbe7d896c90629a16112d5337b1b",
+   "release_sha256": "5e0023d2859dbcf0daf7262f334b33da0539950ec5387d8ec599ab8fd2f44973",
+   "status": "edited",
+   "what_changed": "folder names of the machine the search ran on replaced by repository-relative paths; every hash field untouched"
+  },
+  {
+   "release_path": "data/v2/campaign2/campaign.json",
+   "original_path": "evo/data/v2/campaign2/campaign.json",
+   "original_sha256": "9fac4a48eb9c04e842e7bc16f1719c0d5f40be7b2dba884d132d90c406bbe8ad",
+   "release_sha256": "ea35dd95340f7735fee8e4bc2c415232836976b87f544092b74d3cfd49319c16",
+   "status": "edited",
+   "what_changed": "folder names of the machine the search ran on replaced by repository-relative paths; every hash field untouched"
+  },
+  {
+   "release_path": "data/v2/campaign2-plan-before-final.json",
+   "original_path": "evo/data/v2/campaign2-plan-before-final.json",
+   "original_sha256": "be136505f1f84f5048f86287b5969b3130bc980ec5ced43d7c3dafb71f06f8c1",
+   "release_sha256": "af2c116afcba10abeb5555675b89569349ba4923b0fe227f4acccc44067c2746",
+   "status": "edited",
+   "what_changed": "folder names of the machine the search ran on replaced by repository-relative paths; every hash field untouched"
+  },
+  {
+   "release_path": "data/v2/campaign2-stopped-qua-aware-v2/campaign.json",
+   "original_path": "evo/data/v2/campaign2-stopped-qua-aware-v2/campaign.json",
+   "original_sha256": "720c6750dc9b608dea0064a445ed6b4b2990621aa7840ceca436c459e063834f",
+   "release_sha256": "a1a49003682c63aafd322ae170b90cbdcb1124c3b51c43430def9a7c622a9925",
+   "status": "edited",
+   "what_changed": "folder names of the machine the search ran on replaced by repository-relative paths; every hash field untouched"
+  },
+  {
+   "release_path": "data/v2/campaign3/campaign.json",
+   "original_path": "evo/data/v2/campaign3/campaign.json",
+   "original_sha256": "5d68ed730937ebca40082c354b964f34ec565fbb02ea8cc1ca14b402d098cad7",
+   "release_sha256": "d1024ae573c6b00b1bef0a560422dc1b3cd7bbb79c8b7df56966171b6298f3db",
+   "status": "edited",
+   "what_changed": "folder names of the machine the search ran on replaced by repository-relative paths; every hash field untouched"
+  },
+  {
+   "release_path": "data/v2/campaign4/campaign.json",
+   "original_path": "evo/data/v2/campaign4/campaign.json",
+   "original_sha256": "1802dd9b34876acb93548bb262598c28eeb453dd2da98582c250587dcf22ecec",
+   "release_sha256": "2b6e9251216c84bc878f7c86c6de87a909a7e9c052cfe46ae0c76388ff2a76f0",
+   "status": "edited",
+   "what_changed": "folder names of the machine the search ran on replaced by repository-relative paths; every hash field untouched"
+  },
+  {
+   "release_path": "data/v2/campaign5/campaign.json",
+   "original_path": "evo/data/v2/campaign5/campaign.json",
+   "original_sha256": "512055b6ec5b0d0b4c8c86f1f3ba5c8e921eb55f06cf90708491f1468fe04cb8",
+   "release_sha256": "77ac9d5921ca632690c6bc36c9bd6e58bc87370b01982e0ba960e7cc41a274d4",
+   "status": "edited",
+   "what_changed": "folder names of the machine the search ran on replaced by repository-relative paths; every hash field untouched"
+  },
+  {
+   "release_path": "data/v2/crossfit/risk-crossfit.json",
+   "original_path": "evo/data/v2/crossfit/risk-crossfit.json",
+   "original_sha256": "e091af11b1bf31996e83698207706a42ba4ad9980d89960b88512d78edbdf8ff",
+   "release_sha256": "e091af11b1bf31996e83698207706a42ba4ad9980d89960b88512d78edbdf8ff",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/v2/crossfit/risk-report.md",
+   "original_path": "evo/data/v2/crossfit/risk-report.md",
+   "original_sha256": "19e56510b0748ec6eda44222b458a2edafcb18d1dec00e89420bb9346b8e3f90",
+   "release_sha256": "19e56510b0748ec6eda44222b458a2edafcb18d1dec00e89420bb9346b8e3f90",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/v2/crossfit/risk-results.json",
+   "original_path": "evo/data/v2/crossfit/risk-results.json",
+   "original_sha256": "01cf8e3717ba58824c455e1274e4665a6b693ec266104e183f2b78a9259d6ca7",
+   "release_sha256": "01cf8e3717ba58824c455e1274e4665a6b693ec266104e183f2b78a9259d6ca7",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/v2/crossfit/risk-scores-search.csv",
+   "original_path": "evo/data/v2/crossfit/risk-scores-search.csv",
+   "original_sha256": "daae76318695b0cd7d2bf8ae0618484e8b61520346ad6fbbd0e1aa7f6a2b5dbc",
+   "release_sha256": "daae76318695b0cd7d2bf8ae0618484e8b61520346ad6fbbd0e1aa7f6a2b5dbc",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/v2/crossfit/risk-scores.csv",
+   "original_path": "evo/data/v2/crossfit/risk-scores.csv",
+   "original_sha256": "f2a396091647b069613f3e486f9b2fab851f7fd14ba96ce1b064300c4260fa14",
+   "release_sha256": "f2a396091647b069613f3e486f9b2fab851f7fd14ba96ce1b064300c4260fa14",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/v2/freeze/freeze.json",
+   "original_path": "evo/data/v2/freeze/freeze.json",
+   "original_sha256": "988110d122145586f61a85198b59e9ae6899dd59027d223c005d3d586bf6fd11",
+   "release_sha256": "988110d122145586f61a85198b59e9ae6899dd59027d223c005d3d586bf6fd11",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/v2/fresh-sessions-log.md",
+   "original_path": "evo/data/v2/fresh-sessions-log.md",
+   "original_sha256": "97626185fa84017cdd372cf80fa79ff5c84c6063c365bd8632466cf68bfc9951",
+   "release_sha256": "df0dd1f15f22471bff7b69d1c7b52cc3d6be420aa5c1f51c0e31654b54995092",
+   "status": "edited",
+   "what_changed": "wording (people, accounts, time zone) and paths; every count untouched"
+  },
+  {
+   "release_path": "data/v2/measured/hint-Qwen_Qwen3-8B.jsonl",
+   "original_path": "evo/data/v2/measured/hint-Qwen_Qwen3-8B.jsonl",
+   "original_sha256": "07b04f20e5e1f2277660ace338ecb2839dda5c583000d707f334dc8e121f2686",
+   "release_sha256": "07b04f20e5e1f2277660ace338ecb2839dda5c583000d707f334dc8e121f2686",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/v2/measured/judge-ibm-granite_granite-3.3-8b-instruct.jsonl",
+   "original_path": "evo/data/v2/measured/judge-ibm-granite_granite-3.3-8b-instruct.jsonl",
+   "original_sha256": "fd281725922012c8cccd93b6155bd6141529673e95e460261896703a5fb464d4",
+   "release_sha256": "fd281725922012c8cccd93b6155bd6141529673e95e460261896703a5fb464d4",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/v2/measured/judge-Qwen_Qwen3-8B.jsonl",
+   "original_path": "evo/data/v2/measured/judge-Qwen_Qwen3-8B.jsonl",
+   "original_sha256": "b39ee5f71d208925c28b5886cebe6a05b4526615834689f715e07b1a876950e5",
+   "release_sha256": "b39ee5f71d208925c28b5886cebe6a05b4526615834689f715e07b1a876950e5",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/v2/measured/settings-1798176989.json",
+   "original_path": "evo/data/v2/measured/settings-1798176989.json",
+   "original_sha256": "e1127eda05dd072aa5add99afd56ca39c60c85d3db78ce67a6b6ca7032481385",
+   "release_sha256": "e1127eda05dd072aa5add99afd56ca39c60c85d3db78ce67a6b6ca7032481385",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/v2/measured/verify-ibm-granite_granite-3.3-8b-instruct.jsonl",
+   "original_path": "evo/data/v2/measured/verify-ibm-granite_granite-3.3-8b-instruct.jsonl",
+   "original_sha256": "36aa5748c134986b0dc47b316c5c5b45aeb95cef8c874d5a01c64288d3444714",
+   "release_sha256": "36aa5748c134986b0dc47b316c5c5b45aeb95cef8c874d5a01c64288d3444714",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/v2/reread-aware.csv",
+   "original_path": "evo/data/v2/reread-aware.csv",
+   "original_sha256": "4d4aa6bebafb7684ad96f221ba333d9c1a09f13a64bd4f587471a18ba40a266b",
+   "release_sha256": "4d4aa6bebafb7684ad96f221ba333d9c1a09f13a64bd4f587471a18ba40a266b",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/v2/reread-links.json",
+   "original_path": "evo/data/v2/reread-links.json",
+   "original_sha256": "2a9d5cb14c8bad221408e456609ac0e01bed110219047bace8f6a9e93fce7bfc",
+   "release_sha256": "2a9d5cb14c8bad221408e456609ac0e01bed110219047bace8f6a9e93fce7bfc",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/v2/riskmodel/risk-model.json",
+   "original_path": "evo/data/v2/riskmodel/risk-model.json",
+   "original_sha256": "b0bbde308376521cee7ef12dcb2ee93c9b211fbac7174b5be7e33e2c8b3e9c62",
+   "release_sha256": "b0bbde308376521cee7ef12dcb2ee93c9b211fbac7174b5be7e33e2c8b3e9c62",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/v2/riskmodel/risk-models.pkl",
+   "original_path": "evo/data/v2/riskmodel/risk-models.pkl",
+   "original_sha256": "f644a0be7707685d4defb5a3e4c6f41d8c7e1e33d20570a0534255b69325094b",
+   "release_sha256": "f644a0be7707685d4defb5a3e4c6f41d8c7e1e33d20570a0534255b69325094b",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/v2/second-actor-sessions-log.md",
+   "original_path": "evo/data/v2/second-actor-sessions-log.md",
+   "original_sha256": "c4c3317219fbf8bf0cbc31fc7cfb6ac4f8abd9578d51823fd5f90bd4268be4d5",
+   "release_sha256": "5aa4539ad1cd5ddae3fa07ff01a07f971258a855601ebc42eaf5fc6a862f6d4d",
+   "status": "edited",
+   "what_changed": "wording (people, accounts, time zone) and paths; every count untouched"
+  },
+  {
+   "release_path": "data/v2/snapshot1-clean-runs.json",
+   "original_path": "evo/data/v2/snapshot1-clean-runs.json",
+   "original_sha256": "91ac5514c6cf4d9d198036836d0ed9ac451c6e3c6ae1c308f173d3d9e94987a3",
+   "release_sha256": "91ac5514c6cf4d9d198036836d0ed9ac451c6e3c6ae1c308f173d3d9e94987a3",
+   "status": "identical"
+  },
+  {
+   "release_path": "data/v2/snapshot1-clean-runs.txt",
+   "original_path": "evo/data/v2/snapshot1-clean-runs.txt",
+   "original_sha256": "ce7d48b10fe4738c9e13e934b9ac832da95ebcd05e00e284227d34f07cfa6408",
+   "release_sha256": "ce7d48b10fe4738c9e13e934b9ac832da95ebcd05e00e284227d34f07cfa6408",
+   "status": "identical"
+  },
+  {
+   "release_path": "demo-data/MANIFEST.sha256",
+   "original_path": "evo/demo-data/MANIFEST.sha256",
+   "original_sha256": "1d400b9986d584aac28e6bce05bcb610e471576b9bc6910d92e8192efbd10a1d",
+   "release_sha256": "1d400b9986d584aac28e6bce05bcb610e471576b9bc6910d92e8192efbd10a1d",
+   "status": "identical"
+  },
+  {
+   "release_path": "demo-data/outcomes.csv",
+   "original_path": "evo/demo-data/outcomes.csv",
+   "original_sha256": "f8dd15a3a3b9e04af944f57dbc23f7655bf3ce1737f7c961c0b69ea9ac1150e7",
+   "release_sha256": "f8dd15a3a3b9e04af944f57dbc23f7655bf3ce1737f7c961c0b69ea9ac1150e7",
+   "status": "identical"
+  },
+  {
+   "release_path": "demo-data/README.md",
+   "original_path": "evo/demo-data/README.md",
+   "original_sha256": "25d0f86b9388ce6ed9b796cb1e0f8aada43a83335d1554b3299d8540c02c282d",
+   "release_sha256": "f66c12a279c82f983a0a4d9b81238422cdd0aeb7bee40a8c4e685a72c86703ab",
+   "status": "edited",
+   "what_changed": "one sentence points to docs/data.md instead of an external document"
+  },
+  {
+   "release_path": "demo-data/reread-aware.csv",
+   "original_path": "evo/demo-data/reread-aware.csv",
+   "original_sha256": "4d4aa6bebafb7684ad96f221ba333d9c1a09f13a64bd4f587471a18ba40a266b",
+   "release_sha256": "4d4aa6bebafb7684ad96f221ba333d9c1a09f13a64bd4f587471a18ba40a266b",
+   "status": "identical"
+  },
+  {
+   "release_path": "demo-data/risk-scores.csv",
+   "original_path": "evo/demo-data/risk-scores.csv",
+   "original_sha256": "7038584eb517cf2fde85c44a113274c881692d41659fb81ed08b3d0839a84868",
+   "release_sha256": "7038584eb517cf2fde85c44a113274c881692d41659fb81ed08b3d0839a84868",
+   "status": "identical"
+  },
+  {
+   "release_path": "demo-data/steps.csv",
+   "original_path": "evo/demo-data/steps.csv",
+   "original_sha256": "4ce90b349e6e6286143fd070a7a340627369631486bc1b0d43ec3c4ab7f3650e",
+   "release_sha256": "4ce90b349e6e6286143fd070a7a340627369631486bc1b0d43ec3c4ab7f3650e",
+   "status": "identical"
+  },
+  {
+   "release_path": "docs/architecture.md",
+   "status": "added"
+  },
+  {
+   "release_path": "docs/data-collection.md",
+   "status": "added"
+  },
+  {
+   "release_path": "docs/data.md",
+   "status": "added"
+  },
+  {
+   "release_path": "docs/decisions/0024-far-evo-data-engine.md",
+   "original_path": "docs/decisions/0024-far-evo-data-engine.md",
+   "original_sha256": "ffcb66d38ee19400870c4206d2fcde63f294e0ee6bff3764c9e19bd93305462a",
+   "release_sha256": "33175660a3abe639b945f47d585ea51fa99f12ac359c39614cb7542800582145",
+   "status": "edited",
+   "what_changed": "wording (people, accounts, how the work was organised), time zone (UTC+5:30), paths, and a release note at the end"
+  },
+  {
+   "release_path": "docs/decisions/0025-far-evo-risk-model-and-checks.md",
+   "original_path": "docs/decisions/0025-far-evo-risk-model-and-checks.md",
+   "original_sha256": "46bb479d0085953e08f4de7ff5454986f69462ef888cfe9075e0b83f50aaa0b0",
+   "release_sha256": "5a5b6230f87e55dbc1449b766803251281769f480fc1d77b8746b8a0d3ed33f1",
+   "status": "edited",
+   "what_changed": "wording (people, accounts, how the work was organised), time zone (UTC+5:30), paths, and a release note at the end"
+  },
+  {
+   "release_path": "docs/decisions/0026-far-evo-simulator-and-policy-search.md",
+   "original_path": "docs/decisions/0026-far-evo-simulator-and-policy-search.md",
+   "original_sha256": "ca8e11d11d7b3de30689e9452b82621598291863a160fecca946673847eeb3fa",
+   "release_sha256": "fddc332c556aea27600fc9348c9a45ba1b98d2233150094c03daa883ad2f6e38",
+   "status": "edited",
+   "what_changed": "wording (people, accounts, how the work was organised), time zone (UTC+5:30), paths, and a release note at the end"
+  },
+  {
+   "release_path": "docs/decisions/0027-far-evo-fresh-sealed-confirmation-data.md",
+   "original_path": "docs/decisions/0027-far-evo-fresh-sealed-confirmation-data.md",
+   "original_sha256": "cb0cd39e0dfa4329b8ca3c7aeda80558853a5db6467b69a07415e43efeaaf993",
+   "release_sha256": "a91c796e264854dec209a69d90883fde3b1e6faef66d5f71f1bb611e5754c97f",
+   "status": "edited",
+   "what_changed": "wording (people, accounts, how the work was organised), time zone (UTC+5:30), paths, and a release note at the end"
+  },
+  {
+   "release_path": "docs/decisions/0028-far-evo-v2-protocol.md",
+   "original_path": "docs/decisions/0028-far-evo-v2-protocol.md",
+   "original_sha256": "e065ffc468254df65443a59c10928c970e7fec6e070f809ef50bb57650b183eb",
+   "release_sha256": "49d7b8a20df17458c94c4a6b0fa964ea6b5e40012f33d6dfa92f4ddd1b1b2fc2",
+   "status": "edited",
+   "what_changed": "wording (people, accounts, how the work was organised), time zone (UTC+5:30), paths, and a release note at the end"
+  },
+  {
+   "release_path": "docs/decisions/0029-far-evo-measurements.md",
+   "original_path": "docs/decisions/0029-far-evo-measurements.md",
+   "original_sha256": "7172fa465c026e88c2486c0a100def501579cccaa38c4fb63acf5dc209560456",
+   "release_sha256": "3a6a4626815c68978c5a22641e7f22facf976fbb5cfaac29186a70ed5fe14bdc",
+   "status": "edited",
+   "what_changed": "wording (people, accounts, how the work was organised), time zone (UTC+5:30), paths, and a release note at the end"
+  },
+  {
+   "release_path": "docs/decisions/0030-far-evo-second-actor.md",
+   "original_path": "docs/decisions/0030-far-evo-second-actor.md",
+   "original_sha256": "1d9744162624cec5ff3dd54dc591296b0d032d0cbd288eabc0e7ddc0311fdedd",
+   "release_sha256": "9d29d81f64ed540263e74b3481e5a3d5559af790088618de9aaa3b0824637d06",
+   "status": "edited",
+   "what_changed": "wording (people, accounts, how the work was organised), time zone (UTC+5:30), paths, and a release note at the end"
+  },
+  {
+   "release_path": "docs/decisions/README.md",
+   "status": "added"
+  },
+  {
+   "release_path": "docs/limitations.md",
+   "status": "added"
+  },
+  {
+   "release_path": "docs/method.md",
+   "status": "added"
+  },
+  {
+   "release_path": "docs/overview.md",
+   "status": "added"
+  },
+  {
+   "release_path": "docs/protocol.md",
+   "status": "added"
+  },
+  {
+   "release_path": "docs/provenance/release-edits.md",
+   "status": "added"
+  },
+  {
+   "release_path": "docs/provenance.md",
+   "status": "added"
+  },
+  {
+   "release_path": "docs/README.md",
+   "status": "added"
+  },
+  {
+   "release_path": "docs/reference/task-catalog.md",
+   "original_path": "docs/reference/task-catalog.md",
+   "original_sha256": "8712eebb89f0ffa5885a6ddc84ae28a57ab090bb36de42cbfd8d3aa1d99760e9",
+   "release_sha256": "512f0ad78bf5cbd6dca0a89e6fb8e64f01663012a7cbbd6bada48437d04c7b7c",
+   "status": "edited",
+   "what_changed": "the rows and sections of the tasks that are not shipped removed; the 15 versions listed equal the lock file"
+  },
+  {
+   "release_path": "docs/reference/task-versions.lock.json",
+   "original_path": "docs/reference/task-versions.lock.json",
+   "original_sha256": "e1ba67b4f46c2097dabf93ab43cf6c6f839b7ef5d580a2b437f8c4491456d24c",
+   "release_sha256": "e1ba67b4f46c2097dabf93ab43cf6c6f839b7ef5d580a2b437f8c4491456d24c",
+   "status": "identical"
+  },
+  {
+   "release_path": "docs/reproduce.md",
+   "status": "added"
+  },
+  {
+   "release_path": "docs/results.md",
+   "status": "added"
+  },
+  {
+   "release_path": "docs/testbed.md",
+   "status": "added"
+  },
+  {
+   "release_path": "kaggle/build_bundle.py",
+   "original_path": "evo/kaggle/build_bundle.py",
+   "original_sha256": "b82957ea2bb3e2276d41ab96f496843d16539043f9cdefb1125eb386158c0996",
+   "release_sha256": "c75e45762ea10b97a6a0188af07ffc279af864911221c490f505c8c51c455eb3",
+   "status": "edited",
+   "what_changed": "packs the layout of this repository (testbed/ instead of the first study's backend/); same checks for secrets and the same manifest"
+  },
+  {
+   "release_path": "kaggle/farevo_kaggle.ipynb",
+   "original_path": "evo/kaggle/farevo_kaggle.ipynb",
+   "original_sha256": "f0f08004fe7f8a1444171be7a9aa57e5890de6f72871a6fc041aea3efd037364",
+   "release_sha256": "f0f08004fe7f8a1444171be7a9aa57e5890de6f72871a6fc041aea3efd037364",
+   "status": "identical"
+  },
+  {
+   "release_path": "kaggle/farevo_measure.ipynb",
+   "original_path": "evo/kaggle/farevo_measure.ipynb",
+   "original_sha256": "a63d1ba9456ae6cd2e2bdd5d2de2c68558d7cd47d38d90a5b08eba930e4144cd",
+   "release_sha256": "a63d1ba9456ae6cd2e2bdd5d2de2c68558d7cd47d38d90a5b08eba930e4144cd",
+   "status": "identical"
+  },
+  {
+   "release_path": "kaggle/farevo_second_actor.ipynb",
+   "original_path": "evo/kaggle/farevo_second_actor.ipynb",
+   "original_sha256": "c0c6afbf257771ff7f39a901bee0766021900b7303cf2f628d103b0235f62f1c",
+   "release_sha256": "00a5cf7108df8c6f799ba738e472ffd08445df75174804977cebab7f01e69e22",
+   "status": "edited",
+   "what_changed": "markdown and comment wording only; the code cells are identical (checked by parsing them)"
+  },
+  {
+   "release_path": "kaggle/farevo_second_actor_round2.ipynb",
+   "original_path": "evo/kaggle/farevo_second_actor_round2.ipynb",
+   "original_sha256": "f797f8c6deafaa51fabf3ea3d28d676dc5b4a09826be7036014b4ee7c4add110",
+   "release_sha256": "04ee74d8c408aaf8dc6270e03e8b8769d9456c050fdf3d165019514a1b4b3374",
+   "status": "edited",
+   "what_changed": "markdown and comment wording only; the code cells are identical (checked by parsing them)"
+  },
+  {
+   "release_path": "kaggle/make_second_actor_notebook.py",
+   "original_path": "evo/kaggle/make_second_actor_notebook.py",
+   "original_sha256": "733ec1d000422999baf8f870fd673663d4ad42c2f55d94deaa6fc399814edb64",
+   "release_sha256": "32b4d0aa558dcc4e5d3e66761dc6c917efdbdef369b58e06f0f3ff16caee4a12",
+   "status": "edited",
+   "what_changed": "wording in the text it writes into the two notebooks above"
+  },
+  {
+   "release_path": "kaggle/README.md",
+   "status": "added"
+  },
+  {
+   "release_path": "LICENSE",
+   "status": "added"
+  },
+  {
+   "release_path": "Makefile",
+   "status": "added"
+  },
+  {
+   "release_path": "pyproject.toml",
+   "original_path": "evo/pyproject.toml",
+   "original_sha256": "908d5b0f586a17875cbfd3c63a24fd514b3f2a8895b43a7af5e11d05880bd845",
+   "release_sha256": "d3f1a4b8b22102712cebaff910d4063808526efb3d226d113d35a3578e728f1f",
+   "status": "edited",
+   "what_changed": "named far-evo; the first study's package is the local folder testbed/; mypy covers src/farevo, tests and kaggle; the database-parity test marker is gone"
+  },
+  {
+   "release_path": "README.md",
+   "status": "added"
+  },
+  {
+   "release_path": "results/phase2/isotonic/risk-report.md",
+   "original_path": "evo/results/phase2/isotonic/risk-report.md",
+   "original_sha256": "23e520965ca3928e37cb82bfcc1032230bf77f1c4b7878609a937a2b90502180",
+   "release_sha256": "23e520965ca3928e37cb82bfcc1032230bf77f1c4b7878609a937a2b90502180",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/phase2/isotonic/risk-results.json",
+   "original_path": "evo/results/phase2/isotonic/risk-results.json",
+   "original_sha256": "656513b6235892d21b2dd0f29167e719a0fa1fde7af678e5a8ee0305097bc454",
+   "release_sha256": "656513b6235892d21b2dd0f29167e719a0fa1fde7af678e5a8ee0305097bc454",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/phase2/loto/risk-report.md",
+   "original_path": "evo/results/phase2/loto/risk-report.md",
+   "original_sha256": "fe3e4044962bdef492731e4e4b6b800268bc2a756ad3976efcd3c303f7ee6477",
+   "release_sha256": "fe3e4044962bdef492731e4e4b6b800268bc2a756ad3976efcd3c303f7ee6477",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/phase2/loto/risk-results.json",
+   "original_path": "evo/results/phase2/loto/risk-results.json",
+   "original_sha256": "f331cd4ed28e6d5594d04a4015b3553062f64a17b00f687e77e53b85efd411a0",
+   "release_sha256": "f331cd4ed28e6d5594d04a4015b3553062f64a17b00f687e77e53b85efd411a0",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/phase2/primary/risk-report.md",
+   "original_path": "evo/results/phase2/primary/risk-report.md",
+   "original_sha256": "bbbb2bbfe60df6e5aa97631d87c9b805408b2a2086ade5e90fdca637a6cc0fbb",
+   "release_sha256": "bbbb2bbfe60df6e5aa97631d87c9b805408b2a2086ade5e90fdca637a6cc0fbb",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/phase2/primary/risk-results.json",
+   "original_path": "evo/results/phase2/primary/risk-results.json",
+   "original_sha256": "6c8d4ee48392737449dda934257d41ebf8696de84b718fa78bcffe3884b44e31",
+   "release_sha256": "6c8d4ee48392737449dda934257d41ebf8696de84b718fa78bcffe3884b44e31",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/phase2/seed2/risk-report.md",
+   "original_path": "evo/results/phase2/seed2/risk-report.md",
+   "original_sha256": "b24f106b9bed491b8468154f0f6e2e1449afcbdefb2746b1d8e78da60c7355c6",
+   "release_sha256": "b24f106b9bed491b8468154f0f6e2e1449afcbdefb2746b1d8e78da60c7355c6",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/phase2/seed2/risk-results.json",
+   "original_path": "evo/results/phase2/seed2/risk-results.json",
+   "original_sha256": "df9c0a58e705d1db47452e66090ad941f0704ee0fe3075f909e84ce9cfe324b9",
+   "release_sha256": "df9c0a58e705d1db47452e66090ad941f0704ee0fe3075f909e84ce9cfe324b9",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/phase2/steps.json",
+   "original_path": "evo/results/phase2/steps.json",
+   "original_sha256": "0dfc81f90a26f4592d09cef0cae2e7a24cf51a053be102008d36cd81b29d9fed",
+   "release_sha256": "0dfc81f90a26f4592d09cef0cae2e7a24cf51a053be102008d36cd81b29d9fed",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/phase3/chosen-policies.json",
+   "original_path": "evo/results/phase3/chosen-policies.json",
+   "original_sha256": "7fed472eed50925a39af1376658bd85c0ef0ff5bb13164f350a7407d21dd5f27",
+   "release_sha256": "7fed472eed50925a39af1376658bd85c0ef0ff5bb13164f350a7407d21dd5f27",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/phase3/exploratory-followups.md",
+   "original_path": "evo/results/phase3/exploratory-followups.md",
+   "original_sha256": "c1206be5b3db0b7fa781cc0fc250825181d402a6b0708a62d05173f34d5837ed",
+   "release_sha256": "c1206be5b3db0b7fa781cc0fc250825181d402a6b0708a62d05173f34d5837ed",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/phase3/fronts.csv",
+   "original_path": "evo/results/phase3/fronts.csv",
+   "original_sha256": "acdee80c38751440753e99617dda741fcc8035bfc48e70bd7985078a57899865",
+   "release_sha256": "acdee80c38751440753e99617dda741fcc8035bfc48e70bd7985078a57899865",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/phase3/policy-report.md",
+   "original_path": "evo/results/phase3/policy-report.md",
+   "original_sha256": "09e9c5078c860adc3dfa153b918c29ea9938e491297e73cc801185380822da3a",
+   "release_sha256": "09e9c5078c860adc3dfa153b918c29ea9938e491297e73cc801185380822da3a",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/phase3/policy-results.json",
+   "original_path": "evo/results/phase3/policy-results.json",
+   "original_sha256": "1bf4e718932a324243147998e60f586ae2d4d6613fc8a252930824def2766dbe",
+   "release_sha256": "1bf4e718932a324243147998e60f586ae2d4d6613fc8a252930824def2766dbe",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/phase3/provenance/first-run-policy-results.json",
+   "original_path": "evo/results/phase3/provenance/first-run-policy-results.json",
+   "original_sha256": "bed643832979e18b35c2e6d140d57d73a3d63bd111b90e5b1059311f876d92ca",
+   "release_sha256": "bed643832979e18b35c2e6d140d57d73a3d63bd111b90e5b1059311f876d92ca",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/phase3/provenance/launch-file-hashes.json",
+   "original_path": "evo/results/phase3/provenance/launch-file-hashes.json",
+   "original_sha256": "364a5cd9123ebb15356e3de83671823aff6445f6be1fc063299df1b60cd88cad",
+   "release_sha256": "364a5cd9123ebb15356e3de83671823aff6445f6be1fc063299df1b60cd88cad",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/phase3/provenance/README.txt",
+   "original_path": "evo/results/phase3/provenance/README.txt",
+   "original_sha256": "c96e841c99bc369c710b121c54b4dd93f2be436d88355dbd30d77328688a1d4f",
+   "release_sha256": "c96e841c99bc369c710b121c54b4dd93f2be436d88355dbd30d77328688a1d4f",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/README.md",
+   "status": "added"
+  },
+  {
+   "release_path": "results/v2/ablate/ablation-report.md",
+   "original_path": "evo/results/v2/ablate/ablation-report.md",
+   "original_sha256": "ce88fc620a629df8d4437423573d7baa9777868cc0ea18440029e26d585e2269",
+   "release_sha256": "ce88fc620a629df8d4437423573d7baa9777868cc0ea18440029e26d585e2269",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/ablate/ablation-results.json",
+   "original_path": "evo/results/v2/ablate/ablation-results.json",
+   "original_sha256": "c625f179423d55dcfda547ef58513de3f5c8307f6e4ab3b417f675a6a26f7764",
+   "release_sha256": "c625f179423d55dcfda547ef58513de3f5c8307f6e4ab3b417f675a6a26f7764",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/adversary/adversary.json",
+   "original_path": "evo/results/v2/adversary/adversary.json",
+   "original_sha256": "7e08748c0a706bcf54c95e39be116940627b2405a8db3238d81ab69b64236d0c",
+   "release_sha256": "7e08748c0a706bcf54c95e39be116940627b2405a8db3238d81ab69b64236d0c",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/adversary/adversary.md",
+   "original_path": "evo/results/v2/adversary/adversary.md",
+   "original_sha256": "1e8f9bbb8c1c49b7c6c6779647784df2b7bae8670a08e27f2949bc0dd76f7944",
+   "release_sha256": "1e8f9bbb8c1c49b7c6c6779647784df2b7bae8670a08e27f2949bc0dd76f7944",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign1/cells.json",
+   "original_path": "evo/results/v2/campaign1/cells.json",
+   "original_sha256": "75f65bf6d092278d5ed0f7d75cf854f2644caf1dd6c7c3e00cc58021cee0ed55",
+   "release_sha256": "75f65bf6d092278d5ed0f7d75cf854f2644caf1dd6c7c3e00cc58021cee0ed55",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign1/cells.txt",
+   "original_path": "evo/results/v2/campaign1/cells.txt",
+   "original_sha256": "4472c13e6b93dc97e8ce5c89489b96abb71763c3e96d2e61165d261e3e2c3922",
+   "release_sha256": "4472c13e6b93dc97e8ce5c89489b96abb71763c3e96d2e61165d261e3e2c3922",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign1/predictions.json",
+   "original_path": "evo/results/v2/campaign1/predictions.json",
+   "original_sha256": "040017d75b18d1c21cbf1c6ddf670800ce5d22bcf83496e34a027b92babeb00e",
+   "release_sha256": "040017d75b18d1c21cbf1c6ddf670800ce5d22bcf83496e34a027b92babeb00e",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign1/report.md",
+   "original_path": "evo/results/v2/campaign1/report.md",
+   "original_sha256": "8d1c743c5d8e60ac6d4e1ec0c4e82ae088b1bbf44c5e96242fd0cf3ede0bfe49",
+   "release_sha256": "8d1c743c5d8e60ac6d4e1ec0c4e82ae088b1bbf44c5e96242fd0cf3ede0bfe49",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign1/rule-alarm-rates.txt",
+   "original_path": "evo/results/v2/campaign1/rule-alarm-rates.txt",
+   "original_sha256": "6ee49a4f93027dae88dc5d60f2eb72d12d0c68b481db34ab7db67886d1db293b",
+   "release_sha256": "6ee49a4f93027dae88dc5d60f2eb72d12d0c68b481db34ab7db67886d1db293b",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/bakeoff-report.md",
+   "original_path": "evo/results/v2/campaign2/bakeoff-report.md",
+   "original_sha256": "4e12a82b06064900b4bee8508e6bd0d4ec10e3c7cb3ac67f351257e08adb8887",
+   "release_sha256": "4e12a82b06064900b4bee8508e6bd0d4ec10e3c7cb3ac67f351257e08adb8887",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/bakeoff.json",
+   "original_path": "evo/results/v2/campaign2/bakeoff.json",
+   "original_sha256": "769938fcbc1b0aa95b2e1aac92b2a6ae4653ed14aec9d6613a937e8b7ae7ea76",
+   "release_sha256": "769938fcbc1b0aa95b2e1aac92b2a6ae4653ed14aec9d6613a937e8b7ae7ea76",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/heldout/greedy/cells.json",
+   "original_path": "evo/results/v2/campaign2/heldout/greedy/cells.json",
+   "original_sha256": "e6b27af5e4c6c13ef5b959749dd28854dbfc0b0068812b4bf4f89487ef52227c",
+   "release_sha256": "e6b27af5e4c6c13ef5b959749dd28854dbfc0b0068812b4bf4f89487ef52227c",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/heldout/greedy/cells.txt",
+   "original_path": "evo/results/v2/campaign2/heldout/greedy/cells.txt",
+   "original_sha256": "263f2e4c68ab965a474614a33102e2a87c1aff020d39b839289ac798b0f032e8",
+   "release_sha256": "263f2e4c68ab965a474614a33102e2a87c1aff020d39b839289ac798b0f032e8",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/heldout/hill/cells.json",
+   "original_path": "evo/results/v2/campaign2/heldout/hill/cells.json",
+   "original_sha256": "6af3dbab17befb7a4e1e0ab3846b1b2ce09a5306d34ec7e8017cfb5fde892b46",
+   "release_sha256": "6af3dbab17befb7a4e1e0ab3846b1b2ce09a5306d34ec7e8017cfb5fde892b46",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/heldout/hill/cells.txt",
+   "original_path": "evo/results/v2/campaign2/heldout/hill/cells.txt",
+   "original_sha256": "7c6447310a51e3a6dcd3ad62d0d29022d3f830e93a343310212e77f7e1051f51",
+   "release_sha256": "7c6447310a51e3a6dcd3ad62d0d29022d3f830e93a343310212e77f7e1051f51",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/heldout/moead/cells.json",
+   "original_path": "evo/results/v2/campaign2/heldout/moead/cells.json",
+   "original_sha256": "0b874ca27df59f420a16d3a6f1074ccbaf5fd1f330de466c75291e29eaee8b38",
+   "release_sha256": "0b874ca27df59f420a16d3a6f1074ccbaf5fd1f330de466c75291e29eaee8b38",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/heldout/moead/cells.txt",
+   "original_path": "evo/results/v2/campaign2/heldout/moead/cells.txt",
+   "original_sha256": "97373e2f73d8e2df0e6c9b67cdc2a4e7dba8c6bfdb79760f254425caeec61e19",
+   "release_sha256": "97373e2f73d8e2df0e6c9b67cdc2a4e7dba8c6bfdb79760f254425caeec61e19",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/heldout/nsga2/cells.json",
+   "original_path": "evo/results/v2/campaign2/heldout/nsga2/cells.json",
+   "original_sha256": "f9d1284496fcc001f5abbadb91334a37daf798f6eb27bf723f6e9ee681c0cfad",
+   "release_sha256": "f9d1284496fcc001f5abbadb91334a37daf798f6eb27bf723f6e9ee681c0cfad",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/heldout/nsga2/cells.txt",
+   "original_path": "evo/results/v2/campaign2/heldout/nsga2/cells.txt",
+   "original_sha256": "26def2f9f631b897b0acf9cf7cd69f7fdbc7b271a910f7c677f3cd5f4cfada70",
+   "release_sha256": "26def2f9f631b897b0acf9cf7cd69f7fdbc7b271a910f7c677f3cd5f4cfada70",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/heldout/nsga2rk/cells.json",
+   "original_path": "evo/results/v2/campaign2/heldout/nsga2rk/cells.json",
+   "original_sha256": "aa3c1844bebd1bfb6c2285f7251e372ce3f5b28ec571b4176a8e7e20bd8765e0",
+   "release_sha256": "aa3c1844bebd1bfb6c2285f7251e372ce3f5b28ec571b4176a8e7e20bd8765e0",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/heldout/nsga2rk/cells.txt",
+   "original_path": "evo/results/v2/campaign2/heldout/nsga2rk/cells.txt",
+   "original_sha256": "99eb3dda9b09d7204e48f1d9325caa93e83d068a62125970e3aa5fecdbe6dab9",
+   "release_sha256": "99eb3dda9b09d7204e48f1d9325caa93e83d068a62125970e3aa5fecdbe6dab9",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/heldout/nsga3/cells.json",
+   "original_path": "evo/results/v2/campaign2/heldout/nsga3/cells.json",
+   "original_sha256": "fcab0843285172528969299516cfe58db29f6b1c2b5cf673c393c9715ccd2270",
+   "release_sha256": "fcab0843285172528969299516cfe58db29f6b1c2b5cf673c393c9715ccd2270",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/heldout/nsga3/cells.txt",
+   "original_path": "evo/results/v2/campaign2/heldout/nsga3/cells.txt",
+   "original_sha256": "d693b7af6393f2a721a6c66bc74a6362cd3f63e7b215f643b33e4e197286b9c3",
+   "release_sha256": "d693b7af6393f2a721a6c66bc74a6362cd3f63e7b215f643b33e4e197286b9c3",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/heldout/random/cells.json",
+   "original_path": "evo/results/v2/campaign2/heldout/random/cells.json",
+   "original_sha256": "0feaf30e0e772fdc70b2a6995c30c7637047a3fea5ca5e3bc4a89e49c9f2d60f",
+   "release_sha256": "0feaf30e0e772fdc70b2a6995c30c7637047a3fea5ca5e3bc4a89e49c9f2d60f",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/heldout/random/cells.txt",
+   "original_path": "evo/results/v2/campaign2/heldout/random/cells.txt",
+   "original_sha256": "5328c032235bdc764c3e664312c4433e9df36f229c45f7027e9c7960202bc97f",
+   "release_sha256": "5328c032235bdc764c3e664312c4433e9df36f229c45f7027e9c7960202bc97f",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/heldout/sms/cells.json",
+   "original_path": "evo/results/v2/campaign2/heldout/sms/cells.json",
+   "original_sha256": "97c089b58e0a2bd8b330fddb701091e8b751eaa72f0357b6a244b3ed5920fcea",
+   "release_sha256": "97c089b58e0a2bd8b330fddb701091e8b751eaa72f0357b6a244b3ed5920fcea",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2/heldout/sms/cells.txt",
+   "original_path": "evo/results/v2/campaign2/heldout/sms/cells.txt",
+   "original_sha256": "a443809616c9774a8c27f910af62e6220b4eb1d13e54aea3018bd8de80f9d65b",
+   "release_sha256": "a443809616c9774a8c27f910af62e6220b4eb1d13e54aea3018bd8de80f9d65b",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2-prelim/bakeoff-report.md",
+   "original_path": "evo/results/v2/campaign2-prelim/bakeoff-report.md",
+   "original_sha256": "968787739460c0f2c52d68caf4ea56cc44cfe28fb464ec7186ed6c9dec226e8d",
+   "release_sha256": "968787739460c0f2c52d68caf4ea56cc44cfe28fb464ec7186ed6c9dec226e8d",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign2-prelim/bakeoff.json",
+   "original_path": "evo/results/v2/campaign2-prelim/bakeoff.json",
+   "original_sha256": "16ff1261c65a7a46b388fb1b86aaef825f1e87f6318f6780daa6b09e62baa7dc",
+   "release_sha256": "16ff1261c65a7a46b388fb1b86aaef825f1e87f6318f6780daa6b09e62baa7dc",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign3/bakeoff-report.md",
+   "original_path": "evo/results/v2/campaign3/bakeoff-report.md",
+   "original_sha256": "344fca08826850163ba151a9f9cebe2c9d022b5e853a73958a86412404fff8c4",
+   "release_sha256": "344fca08826850163ba151a9f9cebe2c9d022b5e853a73958a86412404fff8c4",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign3/bakeoff.json",
+   "original_path": "evo/results/v2/campaign3/bakeoff.json",
+   "original_sha256": "c62ee182aeaa852527896aba083ca076d4eab41291151ab50a9e2b25ef960c0e",
+   "release_sha256": "c62ee182aeaa852527896aba083ca076d4eab41291151ab50a9e2b25ef960c0e",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign3/predictions.json",
+   "original_path": "evo/results/v2/campaign3/predictions.json",
+   "original_sha256": "6c2449d9a4f4dc3d7e80d93baaa6deddd940a3717bbab540897c279a58bae71b",
+   "release_sha256": "6c2449d9a4f4dc3d7e80d93baaa6deddd940a3717bbab540897c279a58bae71b",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/campaign3/predictions.md",
+   "original_path": "evo/results/v2/campaign3/predictions.md",
+   "original_sha256": "10cc2cfb6a93a821cd91c44e64d05b9e5ee23e5bc252c606438123748b8ec212",
+   "release_sha256": "10cc2cfb6a93a821cd91c44e64d05b9e5ee23e5bc252c606438123748b8ec212",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/confirm-snapshot1/confirm-report.md",
+   "original_path": "evo/results/v2/confirm-snapshot1/confirm-report.md",
+   "original_sha256": "1afd6981331f43d6ce24931b0ce6a179f68db6cf76ee8b626ea078ce8ddf2f58",
+   "release_sha256": "1afd6981331f43d6ce24931b0ce6a179f68db6cf76ee8b626ea078ce8ddf2f58",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/confirm-snapshot1/confirm-results.json",
+   "original_path": "evo/results/v2/confirm-snapshot1/confirm-results.json",
+   "original_sha256": "d47e3509826ad07658f2ce335abb839b85c7d2528cc86ffbf58354f60fc661ab",
+   "release_sha256": "d47e3509826ad07658f2ce335abb839b85c7d2528cc86ffbf58354f60fc661ab",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/measured/measured-rates.json",
+   "original_path": "evo/results/v2/measured/measured-rates.json",
+   "original_sha256": "8e140aa2044b684731c60a16039e5d90f8b25e6d2520fc8a6b5c7c77ef8fabf4",
+   "release_sha256": "8e140aa2044b684731c60a16039e5d90f8b25e6d2520fc8a6b5c7c77ef8fabf4",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/measured/measured-rates.md",
+   "original_path": "evo/results/v2/measured/measured-rates.md",
+   "original_sha256": "fb38808d2b0c01e9b61b703d95a5be2bcc4cf62bac8f3ede674a72e34597f046",
+   "release_sha256": "fb38808d2b0c01e9b61b703d95a5be2bcc4cf62bac8f3ede674a72e34597f046",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/measured/measured-world.json",
+   "original_path": "evo/results/v2/measured/measured-world.json",
+   "original_sha256": "873bb827c21f4e35f5a19de79e814707dc829e26cf6158ad79af5feb36e4992e",
+   "release_sha256": "873bb827c21f4e35f5a19de79e814707dc829e26cf6158ad79af5feb36e4992e",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/measured/predictions.json",
+   "original_path": "evo/results/v2/measured/predictions.json",
+   "original_sha256": "dc964b5e6c22aef0260a7ba16f0eec6825dc4ff08ad87f95365354ff1510fa23",
+   "release_sha256": "dc964b5e6c22aef0260a7ba16f0eec6825dc4ff08ad87f95365354ff1510fa23",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/measured/predictions.md",
+   "original_path": "evo/results/v2/measured/predictions.md",
+   "original_sha256": "1bf00fc0bae6e463e3f554b10a81234a2b98530a9deaa97375f2c57d207d65e5",
+   "release_sha256": "1bf00fc0bae6e463e3f554b10a81234a2b98530a9deaa97375f2c57d207d65e5",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/second-actor/confirm/confirm-report.md",
+   "original_path": "evo/results/v2/second-actor/confirm/confirm-report.md",
+   "original_sha256": "a672fa612b3be3a4ba245412790ee15a67304aff4fb04500035eb1447f86e605",
+   "release_sha256": "a672fa612b3be3a4ba245412790ee15a67304aff4fb04500035eb1447f86e605",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/second-actor/confirm/confirm-results.json",
+   "original_path": "evo/results/v2/second-actor/confirm/confirm-results.json",
+   "original_sha256": "29c54feb024dba3f7514fd959064a94671ec365b29006690c9229ece642de175",
+   "release_sha256": "29c54feb024dba3f7514fd959064a94671ec365b29006690c9229ece642de175",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/second-actor/second-actor-report.md",
+   "original_path": "evo/results/v2/second-actor/second-actor-report.md",
+   "original_sha256": "da241df907f5862fa582ed56d87fb3bce776e2465c709828069b942b5b707be7",
+   "release_sha256": "da241df907f5862fa582ed56d87fb3bce776e2465c709828069b942b5b707be7",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/second-actor/second-actor-results.json",
+   "original_path": "evo/results/v2/second-actor/second-actor-results.json",
+   "original_sha256": "5aea8fc045f7ccf40806eadb8357cbec7d35d34151792cd6fea33f2c521f714b",
+   "release_sha256": "5aea8fc045f7ccf40806eadb8357cbec7d35d34151792cd6fea33f2c521f714b",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/second-actor/x6a-second-actor.json",
+   "original_path": "evo/results/v2/second-actor/x6a-second-actor.json",
+   "original_sha256": "ee4acf75cdf56fa6327a0676fc97ede426fd8d164e08a08708bb38b529ff08ec",
+   "release_sha256": "ee4acf75cdf56fa6327a0676fc97ede426fd8d164e08a08708bb38b529ff08ec",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/second-actor/x6b-qwen-recorded.json",
+   "original_path": "evo/results/v2/second-actor/x6b-qwen-recorded.json",
+   "original_sha256": "bd3e8248b3fe2963bd561089575790660f19e71911a126b6947585d1e3d7e2a0",
+   "release_sha256": "bd3e8248b3fe2963bd561089575790660f19e71911a126b6947585d1e3d7e2a0",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/sensitivity/sensitivity.json",
+   "original_path": "evo/results/v2/sensitivity/sensitivity.json",
+   "original_sha256": "bb2b6bee97a78b71baadd09ba40bccb7c2f59f7060ae67a336a9b4d5bfeac186",
+   "release_sha256": "bb2b6bee97a78b71baadd09ba40bccb7c2f59f7060ae67a336a9b4d5bfeac186",
+   "status": "identical"
+  },
+  {
+   "release_path": "results/v2/sensitivity/sensitivity.md",
+   "original_path": "evo/results/v2/sensitivity/sensitivity.md",
+   "original_sha256": "a925f1d770bce007b145ea0368d1f95b2c38ca8903bb60f21aabbcf533aad2c2",
+   "release_sha256": "a925f1d770bce007b145ea0368d1f95b2c38ca8903bb60f21aabbcf533aad2c2",
+   "status": "identical"
+  },
+  {
+   "release_path": "scripts/confirm_fresh.sh",
+   "original_path": "evo/scripts/confirm_fresh.sh",
+   "original_sha256": "f835c4712f654035e1e9ca754732fdcba9c3f3475acf9c46ce811b4424cc654f",
+   "release_sha256": "389da7f838c783a7aa986c91adad7326bfbc854d5e891971984282382efe7048",
+   "status": "edited",
+   "what_changed": "runs on any system (tools from PY and FAREVO or the project environment), finds the records under docs/decisions/, no machine paths"
+  },
+  {
+   "release_path": "scripts/fresh_counts.py",
+   "original_path": "evo/scripts/fresh_counts.py",
+   "original_sha256": "686ec60b0d0a3cfd2246d3bcc3d9c01e40c89c51731c399284f860ca6c3444fe",
+   "release_sha256": "686ec60b0d0a3cfd2246d3bcc3d9c01e40c89c51731c399284f860ca6c3444fe",
+   "status": "identical"
+  },
+  {
+   "release_path": "scripts/make_demo_data.py",
+   "original_path": "evo/scripts/make_demo_data.py",
+   "original_sha256": "495bd750e6f8f50552566fcd34c15ac58823f542352a8df5a519f4ef146072dd",
+   "release_sha256": "66c871c5b09c858b282fe7d219f606cec0cd9fa0be00e2c8ab6a3f3062c992ad",
+   "status": "edited",
+   "what_changed": "one sentence points to docs/data.md instead of an external document"
+  },
+  {
+   "release_path": "scripts/make_results_summary.py",
+   "status": "added"
+  },
+  {
+   "release_path": "scripts/natural_failure_check.py",
+   "original_path": "evo/scripts/natural_failure_check.py",
+   "original_sha256": "27c1b8544d41a47183dcd89b8951891c302a1beea4fa803b330ed3af1def4129",
+   "release_sha256": "27c1b8544d41a47183dcd89b8951891c302a1beea4fa803b330ed3af1def4129",
+   "status": "identical"
+  },
+  {
+   "release_path": "scripts/phase3_followups.py",
+   "original_path": "evo/scripts/phase3_followups.py",
+   "original_sha256": "7f6644a0d0585ed0c18ec7bf36da255a0f3039994cac392f2f0ff06b9f464257",
+   "release_sha256": "7a88ea3a2f5899d43c1dc69c34351816e7b1b024416b21fd11ca9a2806466a22",
+   "status": "edited",
+   "what_changed": "the path in its usage line"
+  },
+  {
+   "release_path": "scripts/README.md",
+   "status": "added"
+  },
+  {
+   "release_path": "scripts/regenerate_results.sh",
+   "status": "added"
+  },
+  {
+   "release_path": "scripts/regenerate_tables.sh",
+   "status": "added"
+  },
+  {
+   "release_path": "scripts/replication_filter.py",
+   "original_path": "evo/scripts/replication_filter.py",
+   "original_sha256": "80c9b9d7d7b219449bdbd8eb14b5cb30a5abeba03798bc0962c9992a8318097d",
+   "release_sha256": "80c9b9d7d7b219449bdbd8eb14b5cb30a5abeba03798bc0962c9992a8318097d",
+   "status": "identical"
+  },
+  {
+   "release_path": "scripts/rule_alarm_rates.py",
+   "original_path": "evo/scripts/rule_alarm_rates.py",
+   "original_sha256": "706f4ec7d13daa350b6fc0c1bde15292751d37f532d08eeb434b309f01f03344",
+   "release_sha256": "706f4ec7d13daa350b6fc0c1bde15292751d37f532d08eeb434b309f01f03344",
+   "status": "identical"
+  },
+  {
+   "release_path": "scripts/score_campaign3.py",
+   "original_path": "evo/scripts/score_campaign3.py",
+   "original_sha256": "ac71b03692698a9a334f9c3f21095a6ec021d6551384921d4510af06bc71ae49",
+   "release_sha256": "ac71b03692698a9a334f9c3f21095a6ec021d6551384921d4510af06bc71ae49",
+   "status": "identical"
+  },
+  {
+   "release_path": "scripts/score_measure_predictions.py",
+   "original_path": "evo/scripts/score_measure_predictions.py",
+   "original_sha256": "537af18548bb14efca6dc6a98d543a9a4b1a03dc1832e7634057aa370145060d",
+   "release_sha256": "537af18548bb14efca6dc6a98d543a9a4b1a03dc1832e7634057aa370145060d",
+   "status": "identical"
+  },
+  {
+   "release_path": "scripts/second_actor_confirm.sh",
+   "original_path": "evo/scripts/second_actor_confirm.sh",
+   "original_sha256": "a1ff3eff656b17cfd324e4cb0ecd96afa2c60e4a611b177d2b733855bf6bbce2",
+   "release_sha256": "0dee57f39ee12f74cd599433451b1a91d9c67e1a164758446b91496066f45af3",
+   "status": "edited",
+   "what_changed": "runs on any system (tools from PY and FAREVO or the project environment), finds the records under docs/decisions/, no machine paths"
+  },
+  {
+   "release_path": "scripts/second_actor_counts.py",
+   "original_path": "evo/scripts/second_actor_counts.py",
+   "original_sha256": "5274ff9e6eb5a14f1a9d7144c3f01bd9e68e39765330d7c67c5dbfbcb502314c",
+   "release_sha256": "5274ff9e6eb5a14f1a9d7144c3f01bd9e68e39765330d7c67c5dbfbcb502314c",
+   "status": "identical"
+  },
+  {
+   "release_path": "scripts/second_actor_report.py",
+   "original_path": "evo/scripts/second_actor_report.py",
+   "original_sha256": "db672db74887946bb230f9756f8b54b621b560951960674ac2d5bd6184092e12",
+   "release_sha256": "db672db74887946bb230f9756f8b54b621b560951960674ac2d5bd6184092e12",
+   "status": "identical"
+  },
+  {
+   "release_path": "scripts/snapshot_cut.py",
+   "original_path": "evo/scripts/snapshot_cut.py",
+   "original_sha256": "64871e4811dc8445fbd8875c87b11873c2d27b95954d1c34878a827573d395a8",
+   "release_sha256": "64871e4811dc8445fbd8875c87b11873c2d27b95954d1c34878a827573d395a8",
+   "status": "identical"
+  },
+  {
+   "release_path": "scripts/verify_release.py",
+   "status": "added"
+  },
+  {
+   "release_path": "src/farevo/__init__.py",
+   "original_path": "evo/src/farevo/__init__.py",
+   "original_sha256": "e8206a5ae6d71a8cd69e88185649ab520a5a224c607a29aaa1553c338091692b",
+   "release_sha256": "e8206a5ae6d71a8cd69e88185649ab520a5a224c607a29aaa1553c338091692b",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/__main__.py",
+   "original_path": "evo/src/farevo/__main__.py",
+   "original_sha256": "8cac6f5f14eb2c140f4ad8a506a5388d2c4343ef344130f8911fa50fcd2cd219",
+   "release_sha256": "8cac6f5f14eb2c140f4ad8a506a5388d2c4343ef344130f8911fa50fcd2cd219",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/ablate.py",
+   "original_path": "evo/src/farevo/ablate.py",
+   "original_sha256": "07bf1fe49b856108d4668d6cd8a87473e8705bb84f5f1e5c393010971413c7f4",
+   "release_sha256": "07bf1fe49b856108d4668d6cd8a87473e8705bb84f5f1e5c393010971413c7f4",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/adversary.py",
+   "original_path": "evo/src/farevo/adversary.py",
+   "original_sha256": "05fc9e3b88918dbd8e933e257acc617830310acd039e41f789b3dcc915dcb696",
+   "release_sha256": "05fc9e3b88918dbd8e933e257acc617830310acd039e41f789b3dcc915dcb696",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/bakeoff.py",
+   "original_path": "evo/src/farevo/bakeoff.py",
+   "original_sha256": "842112167320d1ad88532c370d47f622ba3d7573cffe831978e68de2e1da6691",
+   "release_sha256": "842112167320d1ad88532c370d47f622ba3d7573cffe831978e68de2e1da6691",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/baselines.py",
+   "original_path": "evo/src/farevo/baselines.py",
+   "original_sha256": "3280c85f1a06921bdd07b32c0497d0c278a6dc8c8ef85ff0caffc313fb6442e8",
+   "release_sha256": "3280c85f1a06921bdd07b32c0497d0c278a6dc8c8ef85ff0caffc313fb6442e8",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/bench.py",
+   "original_path": "evo/src/farevo/bench.py",
+   "original_sha256": "a0bd4a49c0d41e0eed35a06786c7c284ba9f3ee29888f5d92c82179bff38ce28",
+   "release_sha256": "a0bd4a49c0d41e0eed35a06786c7c284ba9f3ee29888f5d92c82179bff38ce28",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/campaign.py",
+   "original_path": "evo/src/farevo/campaign.py",
+   "original_sha256": "4ec71b0bb2540abdbc8baca600153501742dd4f0096e5141db5ea7b82b0fa0c0",
+   "release_sha256": "4ec71b0bb2540abdbc8baca600153501742dd4f0096e5141db5ea7b82b0fa0c0",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/campaign2.py",
+   "original_path": "evo/src/farevo/campaign2.py",
+   "original_sha256": "dbd5a5edddc5c3dca5c599bc69f2ff404101142df21bc17367323896883d6fe0",
+   "release_sha256": "dbd5a5edddc5c3dca5c599bc69f2ff404101142df21bc17367323896883d6fe0",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/checks.py",
+   "original_path": "evo/src/farevo/checks.py",
+   "original_sha256": "2a18fc68ba0aee9aabfc0a175c1c42ac236b493d17f0832b153ef7974539c224",
+   "release_sha256": "2a18fc68ba0aee9aabfc0a175c1c42ac236b493d17f0832b153ef7974539c224",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/cli.py",
+   "original_path": "evo/src/farevo/cli.py",
+   "original_sha256": "3a7270da1b173835e0f64b258178c7daef1454144f8bfc5c633cfe6e1ebe2fc6",
+   "release_sha256": "3a7270da1b173835e0f64b258178c7daef1454144f8bfc5c633cfe6e1ebe2fc6",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/config.py",
+   "original_path": "evo/src/farevo/config.py",
+   "original_sha256": "662dcaf8e1e1d543b32a00166ce12f2012c5f8c20a9c51a2d143bf91afc566d3",
+   "release_sha256": "662dcaf8e1e1d543b32a00166ce12f2012c5f8c20a9c51a2d143bf91afc566d3",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/confirm.py",
+   "original_path": "evo/src/farevo/confirm.py",
+   "original_sha256": "a6a314a702ec2cf958f7db036bca8144b06041b8ce60dc2a30b656de8e5ff31f",
+   "release_sha256": "a6a314a702ec2cf958f7db036bca8144b06041b8ce60dc2a30b656de8e5ff31f",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/demo.py",
+   "original_path": "evo/src/farevo/demo.py",
+   "original_sha256": "8136e379eaad8c2534162ef95fb2b2ebd2bde5e9dbaf8c36c851003280b9a213",
+   "release_sha256": "8136e379eaad8c2534162ef95fb2b2ebd2bde5e9dbaf8c36c851003280b9a213",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/execute.py",
+   "original_path": "evo/src/farevo/execute.py",
+   "original_sha256": "b07e6e7181dac093f6f6e3059dc407ca788aa168f9579b918aaff33449f84940",
+   "release_sha256": "b07e6e7181dac093f6f6e3059dc407ca788aa168f9579b918aaff33449f84940",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/faults.py",
+   "original_path": "evo/src/farevo/faults.py",
+   "original_sha256": "e01e64f3f53c762dbea9a0b795687f281fb619202505ffc1059a63c7fa74f057",
+   "release_sha256": "e01e64f3f53c762dbea9a0b795687f281fb619202505ffc1059a63c7fa74f057",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/features.py",
+   "original_path": "evo/src/farevo/features.py",
+   "original_sha256": "620a62ede505d122217eab1cf52eedabcf325e8a94d075f9e6624c40ebc5bafd",
+   "release_sha256": "620a62ede505d122217eab1cf52eedabcf325e8a94d075f9e6624c40ebc5bafd",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/freeze.py",
+   "original_path": "evo/src/farevo/freeze.py",
+   "original_sha256": "baa76eda2b628721ba592591bb63ecf83449fd576b22ca4ab5f0b72b0ce13242",
+   "release_sha256": "baa76eda2b628721ba592591bb63ecf83449fd576b22ca4ab5f0b72b0ce13242",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/futures.py",
+   "original_path": "evo/src/farevo/futures.py",
+   "original_sha256": "1bd4f2604388b9e552f587c173301e18d1d7cadf3e2808508a7ff3cc085cd942",
+   "release_sha256": "1bd4f2604388b9e552f587c173301e18d1d7cadf3e2808508a7ff3cc085cd942",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/indicators.py",
+   "original_path": "evo/src/farevo/indicators.py",
+   "original_sha256": "9b1aa4d1fd8b52c457eacc0cf44941742e775c71000e0a8e4ca407a15ec78e9c",
+   "release_sha256": "9b1aa4d1fd8b52c457eacc0cf44941742e775c71000e0a8e4ca407a15ec78e9c",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/jobs.py",
+   "original_path": "evo/src/farevo/jobs.py",
+   "original_sha256": "263c85ff613eba8df7c6cc3e41cbcdb20e0b6bd7c9baeb305c12cc86bbf1b58a",
+   "release_sha256": "263c85ff613eba8df7c6cc3e41cbcdb20e0b6bd7c9baeb305c12cc86bbf1b58a",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/llm.py",
+   "original_path": "evo/src/farevo/llm.py",
+   "original_sha256": "441c2272ad377899c044ac8e5c8258d990f4145b20922e98ceada6cdf52e8c64",
+   "release_sha256": "441c2272ad377899c044ac8e5c8258d990f4145b20922e98ceada6cdf52e8c64",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/measure.py",
+   "original_path": "evo/src/farevo/measure.py",
+   "original_sha256": "91a540cc9b4ca43f76d91f25a8ba9df907d798c61bc8f12b865a8ffc275ce833",
+   "release_sha256": "91a540cc9b4ca43f76d91f25a8ba9df907d798c61bc8f12b865a8ffc275ce833",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/measured.py",
+   "original_path": "evo/src/farevo/measured.py",
+   "original_sha256": "6e083f1e03232bc135d56b93de102092447040c40a1dd427808b9d5900561c40",
+   "release_sha256": "6e083f1e03232bc135d56b93de102092447040c40a1dd427808b9d5900561c40",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/outcomes.py",
+   "original_path": "evo/src/farevo/outcomes.py",
+   "original_sha256": "6cb6a681cdbe0e8660bd29b2e85a50848b3230ab98529e84d58e506c3d32f918",
+   "release_sha256": "6cb6a681cdbe0e8660bd29b2e85a50848b3230ab98529e84d58e506c3d32f918",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/planner.py",
+   "original_path": "evo/src/farevo/planner.py",
+   "original_sha256": "22d269b7a4727c12b2624bb92b97d09a53558a39c490f08f382e3dad5f60b16e",
+   "release_sha256": "22d269b7a4727c12b2624bb92b97d09a53558a39c490f08f382e3dad5f60b16e",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/policy.py",
+   "original_path": "evo/src/farevo/policy.py",
+   "original_sha256": "388be171d9e3e00c0d15f4385f2af92988a134eb7c95b00cad5488f2233dba68",
+   "release_sha256": "388be171d9e3e00c0d15f4385f2af92988a134eb7c95b00cad5488f2233dba68",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/policyeval.py",
+   "original_path": "evo/src/farevo/policyeval.py",
+   "original_sha256": "450c207dc501a4ee423bdf9a4d8ab62bbeb3163a415cc3230503df38f4f72abb",
+   "release_sha256": "450c207dc501a4ee423bdf9a4d8ab62bbeb3163a415cc3230503df38f4f72abb",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/policyreport.py",
+   "original_path": "evo/src/farevo/policyreport.py",
+   "original_sha256": "e9e6f6fb9c3a8eb9c69694051033d2e028c3f89004379e025bb0a472cae5c18e",
+   "release_sha256": "e9e6f6fb9c3a8eb9c69694051033d2e028c3f89004379e025bb0a472cae5c18e",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/protocol.py",
+   "original_path": "evo/src/farevo/protocol.py",
+   "original_sha256": "69d0c5088f0ff26d29d41e11622a0c0e6acf47a8fe7883bd15557a2b7ae75f9a",
+   "release_sha256": "69d0c5088f0ff26d29d41e11622a0c0e6acf47a8fe7883bd15557a2b7ae75f9a",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/py.typed",
+   "original_path": "evo/src/farevo/py.typed",
+   "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/report.py",
+   "original_path": "evo/src/farevo/report.py",
+   "original_sha256": "0227ff4f1995185cb202f762392e52ae4c942d77709da79a24244c0e28836632",
+   "release_sha256": "0227ff4f1995185cb202f762392e52ae4c942d77709da79a24244c0e28836632",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/rereadaware.py",
+   "original_path": "evo/src/farevo/rereadaware.py",
+   "original_sha256": "841afc2c038747c291ba1fc75548894aefd19fb19616231bdbfef667a180ef1b",
+   "release_sha256": "841afc2c038747c291ba1fc75548894aefd19fb19616231bdbfef667a180ef1b",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/resume.py",
+   "original_path": "evo/src/farevo/resume.py",
+   "original_sha256": "abb143fbf2d8ff0d3d8c6ecf5e1e2c238b8056d35d7a23af337d6be4fc34ebb5",
+   "release_sha256": "abb143fbf2d8ff0d3d8c6ecf5e1e2c238b8056d35d7a23af337d6be4fc34ebb5",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/risk.py",
+   "original_path": "evo/src/farevo/risk.py",
+   "original_sha256": "6272ae331832f9e06794d46f18014a3605b5a9194f3f5da9f04eaec41e5997a1",
+   "release_sha256": "6272ae331832f9e06794d46f18014a3605b5a9194f3f5da9f04eaec41e5997a1",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/riskapply.py",
+   "original_path": "evo/src/farevo/riskapply.py",
+   "original_sha256": "7c6e0fe32719ab741bc7511d42d5f00f717bedd64eb4a8fdb607e7200a53408e",
+   "release_sha256": "7c6e0fe32719ab741bc7511d42d5f00f717bedd64eb4a8fdb607e7200a53408e",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/riskeval.py",
+   "original_path": "evo/src/farevo/riskeval.py",
+   "original_sha256": "120c2f7dc494a8cb12b994f72b692a1c902e0629060cd0776ba7f9e0c8f22e70",
+   "release_sha256": "120c2f7dc494a8cb12b994f72b692a1c902e0629060cd0776ba7f9e0c8f22e70",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/riskreport.py",
+   "original_path": "evo/src/farevo/riskreport.py",
+   "original_sha256": "d55b89a70ebee270a74e819fc4a2dd215e9e6ca53646ff02808f38d36309f4e0",
+   "release_sha256": "d55b89a70ebee270a74e819fc4a2dd215e9e6ca53646ff02808f38d36309f4e0",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/runner.py",
+   "original_path": "evo/src/farevo/runner.py",
+   "original_sha256": "8c8b0d8e25adec9c4bf3e0c1a51917c5df853997c6fcbaebcaaf51009f6e3edd",
+   "release_sha256": "8c8b0d8e25adec9c4bf3e0c1a51917c5df853997c6fcbaebcaaf51009f6e3edd",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/search.py",
+   "original_path": "evo/src/farevo/search.py",
+   "original_sha256": "f04d66abc0b925ca7229893e580b706edf63fe8f9e5d128169bd163660457a8c",
+   "release_sha256": "f04d66abc0b925ca7229893e580b706edf63fe8f9e5d128169bd163660457a8c",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/sensitivity.py",
+   "original_path": "evo/src/farevo/sensitivity.py",
+   "original_sha256": "bb7e43870daffc7788b88a1c4ad419bdcea208da1f8576b26f2ab2570a5cb18a",
+   "release_sha256": "bb7e43870daffc7788b88a1c4ad419bdcea208da1f8576b26f2ab2570a5cb18a",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/serving.py",
+   "original_path": "evo/src/farevo/serving.py",
+   "original_sha256": "a3e1de42b572b7346d65724f078a1ce45cf8e64333fc357313994d5c5cfc919b",
+   "release_sha256": "a3e1de42b572b7346d65724f078a1ce45cf8e64333fc357313994d5c5cfc919b",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/sim.py",
+   "original_path": "evo/src/farevo/sim.py",
+   "original_sha256": "505f7639ac25929dd6623341027b5c60a3cbfe226c8fa32f5c785dcee1fc5d40",
+   "release_sha256": "505f7639ac25929dd6623341027b5c60a3cbfe226c8fa32f5c785dcee1fc5d40",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/simdata.py",
+   "original_path": "evo/src/farevo/simdata.py",
+   "original_sha256": "4138014a81553ea2884bf9236065de568327c76bed9b562ac2a39e11c18ef1bf",
+   "release_sha256": "4138014a81553ea2884bf9236065de568327c76bed9b562ac2a39e11c18ef1bf",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/steptable.py",
+   "original_path": "evo/src/farevo/steptable.py",
+   "original_sha256": "11ca90cf1d2f2a7cd29323847172c3e3465694812067f708fbe9c7c45a072e10",
+   "release_sha256": "11ca90cf1d2f2a7cd29323847172c3e3465694812067f708fbe9c7c45a072e10",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/store.py",
+   "original_path": "evo/src/farevo/store.py",
+   "original_sha256": "7d29ed4053250a5215ed80f7e7d3a7d51b09fe4d92a3aa2e4ee684bc0e6a02f4",
+   "release_sha256": "7d29ed4053250a5215ed80f7e7d3a7d51b09fe4d92a3aa2e4ee684bc0e6a02f4",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/v2eval.py",
+   "original_path": "evo/src/farevo/v2eval.py",
+   "original_sha256": "aa7455b4c41c4fb94bfcedcb9940efc56207401b8ec3e60eb9d38c1fa270d657",
+   "release_sha256": "aa7455b4c41c4fb94bfcedcb9940efc56207401b8ec3e60eb9d38c1fa270d657",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/v2report.py",
+   "original_path": "evo/src/farevo/v2report.py",
+   "original_sha256": "b2d81a86be713e4e6f78911a12bea6932078e359e933d410d9390db088cb6494",
+   "release_sha256": "b2d81a86be713e4e6f78911a12bea6932078e359e933d410d9390db088cb6494",
+   "status": "identical"
+  },
+  {
+   "release_path": "src/farevo/view.py",
+   "original_path": "evo/src/farevo/view.py",
+   "original_sha256": "573235739b3ee3cef0f3bb6050bcca98307c717ccbcaef24e8bf3c83c9ef54c1",
+   "release_sha256": "573235739b3ee3cef0f3bb6050bcca98307c717ccbcaef24e8bf3c83c9ef54c1",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/MANIFEST.sha256",
+   "status": "added"
+  },
+  {
+   "release_path": "testbed/pyproject.toml",
+   "status": "added"
+  },
+  {
+   "release_path": "testbed/README.md",
+   "status": "added"
+  },
+  {
+   "release_path": "testbed/src/far/__init__.py",
+   "original_path": "backend/src/far/__init__.py",
+   "original_sha256": "a5d14589f1520b6bd21fb050205f3ef39abdaa2997e25d9ee63db62ad8ea2009",
+   "release_sha256": "a5d14589f1520b6bd21fb050205f3ef39abdaa2997e25d9ee63db62ad8ea2009",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/agent/__init__.py",
+   "original_path": "backend/src/far/agent/__init__.py",
+   "original_sha256": "78a77ce028f9c10d73cd0f7977a94ce70e6903dee08ac288759d8e54cf1b3a4c",
+   "release_sha256": "78a77ce028f9c10d73cd0f7977a94ce70e6903dee08ac288759d8e54cf1b3a4c",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/agent/history.py",
+   "original_path": "backend/src/far/agent/history.py",
+   "original_sha256": "95efd597875d4af14202984954eef8c3670f8141e1589102ef5de35def9f3acd",
+   "release_sha256": "95efd597875d4af14202984954eef8c3670f8141e1589102ef5de35def9f3acd",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/agent/hooks.py",
+   "original_path": "backend/src/far/agent/hooks.py",
+   "original_sha256": "5f37b19a1f03e765202528624c16170d104b04af306b8e384785bee0e68381bd",
+   "release_sha256": "5f37b19a1f03e765202528624c16170d104b04af306b8e384785bee0e68381bd",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/agent/loop.py",
+   "original_path": "backend/src/far/agent/loop.py",
+   "original_sha256": "4c72be7c534d81e342adc96d38340e0ef425a9c8701dfbb61e7e5ddf06a76d1c",
+   "release_sha256": "4c72be7c534d81e342adc96d38340e0ef425a9c8701dfbb61e7e5ddf06a76d1c",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/agent/parser.py",
+   "original_path": "backend/src/far/agent/parser.py",
+   "original_sha256": "be3fb9a89d7f430e106e8d95f7437fc974976bd8c06e565fc956956d926788d5",
+   "release_sha256": "be3fb9a89d7f430e106e8d95f7437fc974976bd8c06e565fc956956d926788d5",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/agent/prompts.py",
+   "original_path": "backend/src/far/agent/prompts.py",
+   "original_sha256": "b23475875f17f98bb1bec994ad6bb74225ad6ba66fe2ca0cde07bc5560cf9931",
+   "release_sha256": "b23475875f17f98bb1bec994ad6bb74225ad6ba66fe2ca0cde07bc5560cf9931",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/config.py",
+   "original_path": "backend/src/far/config.py",
+   "original_sha256": "8f5425d97c326b7250062d80a888fc2ce175c0810d6dcc1a1a98cbce6ab97d66",
+   "release_sha256": "8f5425d97c326b7250062d80a888fc2ce175c0810d6dcc1a1a98cbce6ab97d66",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/domain/__init__.py",
+   "original_path": "backend/src/far/domain/__init__.py",
+   "original_sha256": "4029cc3e89886db9b61d35d7733a67ce1f39064d3d2175099b48658cace2e20f",
+   "release_sha256": "4029cc3e89886db9b61d35d7733a67ce1f39064d3d2175099b48658cace2e20f",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/domain/common.py",
+   "original_path": "backend/src/far/domain/common.py",
+   "original_sha256": "865e3c0418b8d404e9f64ce253faec3d4f7f44bb9ccb192a7c45484ffce597ab",
+   "release_sha256": "865e3c0418b8d404e9f64ce253faec3d4f7f44bb9ccb192a7c45484ffce597ab",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/domain/enums.py",
+   "original_path": "backend/src/far/domain/enums.py",
+   "original_sha256": "c5a89d5a33aabfbf828d52ab1130ea0b09d59df421233bcc14f6b43d2329a113",
+   "release_sha256": "c5a89d5a33aabfbf828d52ab1130ea0b09d59df421233bcc14f6b43d2329a113",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/domain/fault.py",
+   "original_path": "backend/src/far/domain/fault.py",
+   "original_sha256": "b9bae25803c1bbe028a5b7898c0b662be82e8f25337b19f1e4b528869f027c97",
+   "release_sha256": "b9bae25803c1bbe028a5b7898c0b662be82e8f25337b19f1e4b528869f027c97",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/domain/llm.py",
+   "original_path": "backend/src/far/domain/llm.py",
+   "original_sha256": "e990fa51821da1877f2ec71021150cb001d5feabe24ffab656d396bcf3c62ddd",
+   "release_sha256": "e990fa51821da1877f2ec71021150cb001d5feabe24ffab656d396bcf3c62ddd",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/domain/task.py",
+   "original_path": "backend/src/far/domain/task.py",
+   "original_sha256": "8763b7f66f843eda28d4416f766fd67c9c577de33f8de329aa2824d73d690879",
+   "release_sha256": "8763b7f66f843eda28d4416f766fd67c9c577de33f8de329aa2824d73d690879",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/domain/trajectory.py",
+   "original_path": "backend/src/far/domain/trajectory.py",
+   "original_sha256": "f1db2ff51d575ed06b41c1c6d228410ac84e4cd3232532158842e0cbf0b216f6",
+   "release_sha256": "f1db2ff51d575ed06b41c1c6d228410ac84e4cd3232532158842e0cbf0b216f6",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/__init__.py",
+   "original_path": "backend/src/far/envs/__init__.py",
+   "original_sha256": "c3bc116010d9b48cb39670ac5ffcb600aa973bc84663cf78847d53afadb4546c",
+   "release_sha256": "c3bc116010d9b48cb39670ac5ffcb600aa973bc84663cf78847d53afadb4546c",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/base.py",
+   "original_path": "backend/src/far/envs/base.py",
+   "original_sha256": "19e110359d2b5f53ea44d72f748184cc9220acc4527c0f0b98cca6f43b1d5690",
+   "release_sha256": "19e110359d2b5f53ea44d72f748184cc9220acc4527c0f0b98cca6f43b1d5690",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/kit/__init__.py",
+   "original_path": "backend/src/far/envs/kit/__init__.py",
+   "original_sha256": "e5777e0c55576bb3216e60149bd742c44253d5234f5fe79f1e3547ca00e925fe",
+   "release_sha256": "e5777e0c55576bb3216e60149bd742c44253d5234f5fe79f1e3547ca00e925fe",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/kit/args.py",
+   "original_path": "backend/src/far/envs/kit/args.py",
+   "original_sha256": "144c768e23091fdbbc951623c52fe8fa95ef8ad36591f21d019c8a154462555b",
+   "release_sha256": "144c768e23091fdbbc951623c52fe8fa95ef8ad36591f21d019c8a154462555b",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/kit/calc.py",
+   "original_path": "backend/src/far/envs/kit/calc.py",
+   "original_sha256": "87c50bd948d342ac611515a5874c84ebe8cb1eba1b8f7bd79ae78c19a248a834",
+   "release_sha256": "87c50bd948d342ac611515a5874c84ebe8cb1eba1b8f7bd79ae78c19a248a834",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/kit/dates.py",
+   "original_path": "backend/src/far/envs/kit/dates.py",
+   "original_sha256": "70674655a4201a954abfa6d3fdd6854e051a0630b83f84c224dbe023b8d3a4a7",
+   "release_sha256": "70674655a4201a954abfa6d3fdd6854e051a0630b83f84c224dbe023b8d3a4a7",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/kit/effects.py",
+   "original_path": "backend/src/far/envs/kit/effects.py",
+   "original_sha256": "3620be94237e336db72863336f2a19cc83571c9ada0728dbb21862574f11daa4",
+   "release_sha256": "3620be94237e336db72863336f2a19cc83571c9ada0728dbb21862574f11daa4",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/kit/errors.py",
+   "original_path": "backend/src/far/envs/kit/errors.py",
+   "original_sha256": "fd2bc662c6edbcb0a8d2a3820dea65547bd36fbaa960dbb4eb3013c4b7a5ba95",
+   "release_sha256": "fd2bc662c6edbcb0a8d2a3820dea65547bd36fbaa960dbb4eb3013c4b7a5ba95",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/kit/notes.py",
+   "original_path": "backend/src/far/envs/kit/notes.py",
+   "original_sha256": "15a694d0f7277e95a24ecd515303068fdec440af2bed66ac3025ae1ca8227020",
+   "release_sha256": "15a694d0f7277e95a24ecd515303068fdec440af2bed66ac3025ae1ca8227020",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/kit/tables.py",
+   "original_path": "backend/src/far/envs/kit/tables.py",
+   "original_sha256": "7ee2c201b1794e9aae096fce5404edf7be366dd315894b4bc336ae73f4bf1fc0",
+   "release_sha256": "7ee2c201b1794e9aae096fce5404edf7be366dd315894b4bc336ae73f4bf1fc0",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/registry.py",
+   "original_path": "backend/src/far/envs/registry.py",
+   "original_sha256": "2a8aa962032cd4e5475f66eae0bfbaeb17a8c7aeba58b7918abe028aa5121a50",
+   "release_sha256": "2a8aa962032cd4e5475f66eae0bfbaeb17a8c7aeba58b7918abe028aa5121a50",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/__init__.py",
+   "original_path": "backend/src/far/envs/tasks/__init__.py",
+   "original_sha256": "1c49997b9d87e91683ba4d09dad9fac2f70b2fa1bf67d5c9f85348f2c13fc6e9",
+   "release_sha256": "1c49997b9d87e91683ba4d09dad9fac2f70b2fa1bf67d5c9f85348f2c13fc6e9",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/core/__init__.py",
+   "original_path": "backend/src/far/envs/tasks/core/__init__.py",
+   "original_sha256": "49d158d23d3ea33c8eb7e5a78f4f1e1ac43969dfbac97aaa67c402c620f1e189",
+   "release_sha256": "49d158d23d3ea33c8eb7e5a78f4f1e1ac43969dfbac97aaa67c402c620f1e189",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/core/bug_triage.py",
+   "original_path": "backend/src/far/envs/tasks/core/bug_triage.py",
+   "original_sha256": "975411300282dab73d87b44e8e466bfeb7196f42885955ae8b7a41ef8d90bd3f",
+   "release_sha256": "975411300282dab73d87b44e8e466bfeb7196f42885955ae8b7a41ef8d90bd3f",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/core/data_cleanup.py",
+   "original_path": "backend/src/far/envs/tasks/core/data_cleanup.py",
+   "original_sha256": "effe63f79358b60e532b97a4dfad7ca5872bd420308ae85ebbcb12b780b47bd4",
+   "release_sha256": "effe63f79358b60e532b97a4dfad7ca5872bd420308ae85ebbcb12b780b47bd4",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/core/expense_report.py",
+   "original_path": "backend/src/far/envs/tasks/core/expense_report.py",
+   "original_sha256": "b3d42f5bf1e03677d65c79b8ebe8585e3fce746da82f3fdd268d5da521aff4c7",
+   "release_sha256": "b3d42f5bf1e03677d65c79b8ebe8585e3fce746da82f3fdd268d5da521aff4c7",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/core/grade_book.py",
+   "original_path": "backend/src/far/envs/tasks/core/grade_book.py",
+   "original_sha256": "968d4618425b771cda6304c7a62ad42eb8c78531a4619f348eec30222e7b5296",
+   "release_sha256": "968d4618425b771cda6304c7a62ad42eb8c78531a4619f348eec30222e7b5296",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/core/incident_response.py",
+   "original_path": "backend/src/far/envs/tasks/core/incident_response.py",
+   "original_sha256": "5135a548c2993a7dd0a644201bd88bd7614e27318d1378f99db33169714d2893",
+   "release_sha256": "5135a548c2993a7dd0a644201bd88bd7614e27318d1378f99db33169714d2893",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/core/inventory_reorder.py",
+   "original_path": "backend/src/far/envs/tasks/core/inventory_reorder.py",
+   "original_sha256": "c1f1368e83704fc2d97d65551181fcf0a4a6b729853a88de8580ae02e95a0e2c",
+   "release_sha256": "c1f1368e83704fc2d97d65551181fcf0a4a6b729853a88de8580ae02e95a0e2c",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/core/lab_protocol.py",
+   "original_path": "backend/src/far/envs/tasks/core/lab_protocol.py",
+   "original_sha256": "12951ae430514ea0ab0be8697f3b19677d0ec5500d056432493925320e4fa36e",
+   "release_sha256": "12951ae430514ea0ab0be8697f3b19677d0ec5500d056432493925320e4fa36e",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/core/library_fines.py",
+   "original_path": "backend/src/far/envs/tasks/core/library_fines.py",
+   "original_sha256": "3922e8d8b099c7fbf475216dd4d8740a89c6e86e28e9f72b0e2e65f1f0c758e7",
+   "release_sha256": "3922e8d8b099c7fbf475216dd4d8740a89c6e86e28e9f72b0e2e65f1f0c758e7",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/core/meeting_scheduler.py",
+   "original_path": "backend/src/far/envs/tasks/core/meeting_scheduler.py",
+   "original_sha256": "cf317072ced222885010dd174e3efc2adddd85eebc58756b2bab2279018b830d",
+   "release_sha256": "cf317072ced222885010dd174e3efc2adddd85eebc58756b2bab2279018b830d",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/core/order_fulfilment.py",
+   "original_path": "backend/src/far/envs/tasks/core/order_fulfilment.py",
+   "original_sha256": "ed07eab2aa6145eb3e2a6ec3d72f33431a850d80de576fb615ffee433b2a0c1d",
+   "release_sha256": "ed07eab2aa6145eb3e2a6ec3d72f33431a850d80de576fb615ffee433b2a0c1d",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/core/research_digest.py",
+   "original_path": "backend/src/far/envs/tasks/core/research_digest.py",
+   "original_sha256": "9f66a99d903c2fa7b1029d9882ccfa4e9159f2062d754f9052750d0f3bd5f5ba",
+   "release_sha256": "9f66a99d903c2fa7b1029d9882ccfa4e9159f2062d754f9052750d0f3bd5f5ba",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/core/travel_booking.py",
+   "original_path": "backend/src/far/envs/tasks/core/travel_booking.py",
+   "original_sha256": "14c60f77880c0b2e5518afbce641f225db958479d536cffa42e787c1179a4f5c",
+   "release_sha256": "14c60f77880c0b2e5518afbce641f225db958479d536cffa42e787c1179a4f5c",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/smoke/__init__.py",
+   "original_path": "backend/src/far/envs/tasks/smoke/__init__.py",
+   "original_sha256": "ff5953a5f1a3737fab07c552df05449171ec701201c8988f2045498301360ddf",
+   "release_sha256": "ff5953a5f1a3737fab07c552df05449171ec701201c8988f2045498301360ddf",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/smoke/calc_chain.py",
+   "original_path": "backend/src/far/envs/tasks/smoke/calc_chain.py",
+   "original_sha256": "81d44ff1439cef5b5cd32c13b21e96b8ba95e235cd48e997cb29cfe69f5c5cd5",
+   "release_sha256": "81d44ff1439cef5b5cd32c13b21e96b8ba95e235cd48e997cb29cfe69f5c5cd5",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/smoke/inventory_update.py",
+   "original_path": "backend/src/far/envs/tasks/smoke/inventory_update.py",
+   "original_sha256": "752e5fa8516cd1e764971ae0ec76c7a14b86eaefdd0193f4c4f899d85193e8cb",
+   "release_sha256": "752e5fa8516cd1e764971ae0ec76c7a14b86eaefdd0193f4c4f899d85193e8cb",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/tasks/smoke/todo_subgoals.py",
+   "original_path": "backend/src/far/envs/tasks/smoke/todo_subgoals.py",
+   "original_sha256": "b4cde75cee14721b32733a36f3c058cc6b41571115c78036a67a1f7a9c398f09",
+   "release_sha256": "b4cde75cee14721b32733a36f3c058cc6b41571115c78036a67a1f7a9c398f09",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/versioning.py",
+   "original_path": "backend/src/far/envs/versioning.py",
+   "original_sha256": "7ccc2491e391a7fcdb20d01bb43507286ebc92fed7e84e9a261e464291d6a993",
+   "release_sha256": "7ccc2491e391a7fcdb20d01bb43507286ebc92fed7e84e9a261e464291d6a993",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/envs/world.py",
+   "original_path": "backend/src/far/envs/world.py",
+   "original_sha256": "4bbd3938d6293cb8546d1bdacdc1133358e70840f8d78b46a16510c5e7129d56",
+   "release_sha256": "4bbd3938d6293cb8546d1bdacdc1133358e70840f8d78b46a16510c5e7129d56",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/faults/__init__.py",
+   "original_path": "backend/src/far/faults/__init__.py",
+   "original_sha256": "da8c045aa093359903746f7930af1d1f9f7b597e73f30797faad54ce96cfcc8e",
+   "release_sha256": "da8c045aa093359903746f7930af1d1f9f7b597e73f30797faad54ce96cfcc8e",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/faults/hooks.py",
+   "original_path": "backend/src/far/faults/hooks.py",
+   "original_sha256": "6c490340792d728980e92444d31b6ddadcbfc48165f3cf832eed3ead02cbeecb",
+   "release_sha256": "6c490340792d728980e92444d31b6ddadcbfc48165f3cf832eed3ead02cbeecb",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/faults/perturb.py",
+   "original_path": "backend/src/far/faults/perturb.py",
+   "original_sha256": "2f094f2fc6b788709fb88c52353d6a842f41376f1edea4a84867a1c5aa8f44f3",
+   "release_sha256": "2f094f2fc6b788709fb88c52353d6a842f41376f1edea4a84867a1c5aa8f44f3",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/faults/prescreen.py",
+   "original_path": "backend/src/far/faults/prescreen.py",
+   "original_sha256": "206020e4f503563803d4609cfacd75ce7ab41045f6ffebebed632193c24bc45d",
+   "release_sha256": "206020e4f503563803d4609cfacd75ce7ab41045f6ffebebed632193c24bc45d",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/faults/sites.py",
+   "original_path": "backend/src/far/faults/sites.py",
+   "original_sha256": "16aa65902b50e88de9531851188ee3a5ced6b53adae74f35f13f6cd94e434823",
+   "release_sha256": "16aa65902b50e88de9531851188ee3a5ced6b53adae74f35f13f6cd94e434823",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/llm/__init__.py",
+   "original_path": "backend/src/far/llm/__init__.py",
+   "original_sha256": "106e46580fd5290d9d75c0d113d235759c1bfe850886830894514790f42c5223",
+   "release_sha256": "106e46580fd5290d9d75c0d113d235759c1bfe850886830894514790f42c5223",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/llm/base.py",
+   "original_path": "backend/src/far/llm/base.py",
+   "original_sha256": "1670e314fbc2c99216e404b9282a97c863816bce2b28f57fd694213de31cddc6",
+   "release_sha256": "1670e314fbc2c99216e404b9282a97c863816bce2b28f57fd694213de31cddc6",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/llm/clock.py",
+   "original_path": "backend/src/far/llm/clock.py",
+   "original_sha256": "3a474e3fba12b74b3404b7d14c0d8aeae224878ae3a6ca2dd590d8d32753bcd7",
+   "release_sha256": "3a474e3fba12b74b3404b7d14c0d8aeae224878ae3a6ca2dd590d8d32753bcd7",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/llm/errors.py",
+   "original_path": "backend/src/far/llm/errors.py",
+   "original_sha256": "6280a26073ac17e76abeb8950413e1c50a85e47513bcff4b39b12f7ab15e8bf3",
+   "release_sha256": "6280a26073ac17e76abeb8950413e1c50a85e47513bcff4b39b12f7ab15e8bf3",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/llm/flaky.py",
+   "original_path": "backend/src/far/llm/flaky.py",
+   "original_sha256": "0ef71aff8c92759f554f72b1588739810c7a4ec440ec4c4ab02d25d34b34299b",
+   "release_sha256": "0ef71aff8c92759f554f72b1588739810c7a4ec440ec4c4ab02d25d34b34299b",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/llm/gate.py",
+   "original_path": "backend/src/far/llm/gate.py",
+   "original_sha256": "6a837fa6491b2effedfb038e12a4489cd00a399e629e7c2a2a320d74b056e739",
+   "release_sha256": "6a837fa6491b2effedfb038e12a4489cd00a399e629e7c2a2a320d74b056e739",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/llm/limiter.py",
+   "original_path": "backend/src/far/llm/limiter.py",
+   "original_sha256": "69159b8ea07459ea2b532238c2035b33c8d60f95600840f092a83e5aaed4a1b2",
+   "release_sha256": "69159b8ea07459ea2b532238c2035b33c8d60f95600840f092a83e5aaed4a1b2",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/llm/mock.py",
+   "original_path": "backend/src/far/llm/mock.py",
+   "original_sha256": "3f003a6d7b0bad0d58266fcbacd0c44ac7210d2d8029d91f337d61f153387dfc",
+   "release_sha256": "3f003a6d7b0bad0d58266fcbacd0c44ac7210d2d8029d91f337d61f153387dfc",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/llm/openai_compat.py",
+   "original_path": "backend/src/far/llm/openai_compat.py",
+   "original_sha256": "083545d7d4d1beedee9ce41f5cfe9d22fcb678dc36644646372097dd2871d7cf",
+   "release_sha256": "083545d7d4d1beedee9ce41f5cfe9d22fcb678dc36644646372097dd2871d7cf",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/llm/policy.py",
+   "original_path": "backend/src/far/llm/policy.py",
+   "original_sha256": "078387a99e1b50f99ff67f293fddcacbe42658dec1c078401dde73534553371c",
+   "release_sha256": "078387a99e1b50f99ff67f293fddcacbe42658dec1c078401dde73534553371c",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/llm/presets.py",
+   "original_path": "backend/src/far/llm/presets.py",
+   "original_sha256": "628744231d11ae1f090440396d4d855ecf34e6df01cd9dd6bb87b3cb8c3fb6ff",
+   "release_sha256": "628744231d11ae1f090440396d4d855ecf34e6df01cd9dd6bb87b3cb8c3fb6ff",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/llm/replay.py",
+   "original_path": "backend/src/far/llm/replay.py",
+   "original_sha256": "d54729e1b998bf57741232d7c998e76879241115a36eb8de926f25d034ecc4d4",
+   "release_sha256": "d54729e1b998bf57741232d7c998e76879241115a36eb8de926f25d034ecc4d4",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/llm/retry.py",
+   "original_path": "backend/src/far/llm/retry.py",
+   "original_sha256": "98cef6769d3a4d3c801c25f6e45cf68d7abcc30ecec9761c880821cb1b3e5b2e",
+   "release_sha256": "98cef6769d3a4d3c801c25f6e45cf68d7abcc30ecec9761c880821cb1b3e5b2e",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/py.typed",
+   "original_path": "backend/src/far/py.typed",
+   "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/recovery/__init__.py",
+   "original_path": "backend/src/far/recovery/__init__.py",
+   "original_sha256": "fa2cfdbb4e30a09a13d84ade5c5b1fe8592f8df0c81d4bef6627405d8ac7083e",
+   "release_sha256": "fa2cfdbb4e30a09a13d84ade5c5b1fe8592f8df0c81d4bef6627405d8ac7083e",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/recovery/selector.py",
+   "original_path": "backend/src/far/recovery/selector.py",
+   "original_sha256": "616b88ba75138fdfe7bd0967beb5fd892923d40fbc6cfd24fcc59e093fd54519",
+   "release_sha256": "616b88ba75138fdfe7bd0967beb5fd892923d40fbc6cfd24fcc59e093fd54519",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/services/__init__.py",
+   "original_path": "backend/src/far/services/__init__.py",
+   "original_sha256": "886aece35c1246cdc25f5380830b3d68b08e165ca03a48b5eba4fc07b4edc304",
+   "release_sha256": "886aece35c1246cdc25f5380830b3d68b08e165ca03a48b5eba4fc07b4edc304",
+   "status": "identical"
+  },
+  {
+   "release_path": "testbed/src/far/services/forking.py",
+   "original_path": "backend/src/far/services/forking.py",
+   "original_sha256": "f0aad5580c208a98ca5db6d860b54fb6df6bee670880a25d3a6feb6577af7d0c",
+   "release_sha256": "d433d7621e314ec92ef71732a03b2b90ce61b80d108076e0fae28d575df27752",
+   "status": "edited",
+   "what_changed": "the two database functions and the database import removed (see testbed/README.md)"
+  },
+  {
+   "release_path": "testbed/src/far/version.py",
+   "original_path": "backend/src/far/version.py",
+   "original_sha256": "7ebeb7ab5b432e926d05853222f34bf1ce6ed552f683dc4d428ccbf1d549e307",
+   "release_sha256": "7ebeb7ab5b432e926d05853222f34bf1ce6ed552f683dc4d428ccbf1d549e307",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/conftest.py",
+   "original_path": "evo/tests/conftest.py",
+   "original_sha256": "e108d5b1431b9ded79bc0fdc567b6d58559eeab3349cfcb3984734b8a22b656c",
+   "release_sha256": "e108d5b1431b9ded79bc0fdc567b6d58559eeab3349cfcb3984734b8a22b656c",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/helpers.py",
+   "original_path": "evo/tests/helpers.py",
+   "original_sha256": "48540879cbc2fa534f7e01668dd4cb67bb7717aa04b8c9c590129d969a4677e1",
+   "release_sha256": "48540879cbc2fa534f7e01668dd4cb67bb7717aa04b8c9c590129d969a4677e1",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/simworld.py",
+   "original_path": "evo/tests/simworld.py",
+   "original_sha256": "268721e422eb740e2ae72910b124a44a2a714f7bd685f078f3a8e76ea5a2fe35",
+   "release_sha256": "268721e422eb740e2ae72910b124a44a2a714f7bd685f078f3a8e76ea5a2fe35",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/synthetic.py",
+   "original_path": "evo/tests/synthetic.py",
+   "original_sha256": "4343926a8b86a725a788f13d17fbafd4e4192f8e2f5e4b29ef51b59b27b862f6",
+   "release_sha256": "4343926a8b86a725a788f13d17fbafd4e4192f8e2f5e4b29ef51b59b27b862f6",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_ablate.py",
+   "original_path": "evo/tests/test_ablate.py",
+   "original_sha256": "cd965b8eab243990dafed7bc5663f469951466bf0d4496b6265f9c8616c14ae9",
+   "release_sha256": "cd965b8eab243990dafed7bc5663f469951466bf0d4496b6265f9c8616c14ae9",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_adversary.py",
+   "original_path": "evo/tests/test_adversary.py",
+   "original_sha256": "50b611d4fb07932eaa0d0962c749be5261ed6816de5baa77f66c2c9ad74e00fb",
+   "release_sha256": "f7ee7d03c1a99c554522601b5390a5a6cbc5400e9d5af2f2277c44d49937d66b",
+   "status": "edited",
+   "what_changed": "one blank line (import order)"
+  },
+  {
+   "release_path": "tests/test_bakeoff.py",
+   "original_path": "evo/tests/test_bakeoff.py",
+   "original_sha256": "3e26dac59589d54cc7e886be3190e4b3d2e1939264d5ac6a456552788f44d8d1",
+   "release_sha256": "3e26dac59589d54cc7e886be3190e4b3d2e1939264d5ac6a456552788f44d8d1",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_bundle_cli.py",
+   "original_path": "evo/tests/test_bundle_cli.py",
+   "original_sha256": "14d6b47146ec8b18ac88fb00662d3f8690263d311e36354d2c7d35abd957fa47",
+   "release_sha256": "3de909186703be681b70b8d0ef614487948a157ddf24d8ba6c268335c64bf7e8",
+   "status": "edited",
+   "what_changed": "the bundle layout and the file names of this repository"
+  },
+  {
+   "release_path": "tests/test_cluster_bootstrap.py",
+   "original_path": "evo/tests/test_cluster_bootstrap.py",
+   "original_sha256": "7821ae616c9bf38403e533098a99feb1ba8220da0c0758f552c382a0233ae490",
+   "release_sha256": "7821ae616c9bf38403e533098a99feb1ba8220da0c0758f552c382a0233ae490",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_config_jobs.py",
+   "original_path": "evo/tests/test_config_jobs.py",
+   "original_sha256": "ab7a6c28bfe7678623a4035207409d30868f0dc67feca3d9e324d80630396638",
+   "release_sha256": "ab7a6c28bfe7678623a4035207409d30868f0dc67feca3d9e324d80630396638",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_dashboard.py",
+   "status": "added"
+  },
+  {
+   "release_path": "tests/test_decomposition.py",
+   "original_path": "evo/tests/test_decomposition.py",
+   "original_sha256": "e909c260547007fb48c06b51f826279dd72a51696aaadafbfe5610673b4ce295",
+   "release_sha256": "e909c260547007fb48c06b51f826279dd72a51696aaadafbfe5610673b4ce295",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_demo.py",
+   "original_path": "evo/tests/test_demo.py",
+   "original_sha256": "7a25606debab6d53b0756ec7579185f2d1d314b06afda25dfe553179d12ada53",
+   "release_sha256": "71834dc6a53525fa4c8f36a4830a337c45996ef870c2f3e45234481606d84d96",
+   "status": "edited",
+   "what_changed": "one docstring"
+  },
+  {
+   "release_path": "tests/test_execute_view.py",
+   "original_path": "evo/tests/test_execute_view.py",
+   "original_sha256": "daef2e64ea2768b7c023a78e222fdf6ae3855b0f448fa3266f47e884932dd539",
+   "release_sha256": "daef2e64ea2768b7c023a78e222fdf6ae3855b0f448fa3266f47e884932dd539",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_faults.py",
+   "original_path": "evo/tests/test_faults.py",
+   "original_sha256": "d9af720ca164765388fc46d3b37b05117d6cca8161bdd1059ea5db574e125e0d",
+   "release_sha256": "d9af720ca164765388fc46d3b37b05117d6cca8161bdd1059ea5db574e125e0d",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_features_checks.py",
+   "original_path": "evo/tests/test_features_checks.py",
+   "original_sha256": "5d0f40b528770904d7af888638fe97a4f33ec59b6595995d3a90e8e8d72e2506",
+   "release_sha256": "5d0f40b528770904d7af888638fe97a4f33ec59b6595995d3a90e8e8d72e2506",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_freeze.py",
+   "original_path": "evo/tests/test_freeze.py",
+   "original_sha256": "6b1aec1fbb2a4d102d9e98e7dee42f97761583c0a7c9f3a0f9161b10d994002f",
+   "release_sha256": "6b1aec1fbb2a4d102d9e98e7dee42f97761583c0a7c9f3a0f9161b10d994002f",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_llm_serving.py",
+   "original_path": "evo/tests/test_llm_serving.py",
+   "original_sha256": "3aac080389d8ecd2ea35f413b68e6bff9cc0436cfe9771bede184eaf6706a200",
+   "release_sha256": "3aac080389d8ecd2ea35f413b68e6bff9cc0436cfe9771bede184eaf6706a200",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_measure.py",
+   "original_path": "evo/tests/test_measure.py",
+   "original_sha256": "961b5c2d00850520b56b683aa64b1899c674e1a1880e43f658a900e34fdb6fbf",
+   "release_sha256": "961b5c2d00850520b56b683aa64b1899c674e1a1880e43f658a900e34fdb6fbf",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_measure_notebook.py",
+   "original_path": "evo/tests/test_measure_notebook.py",
+   "original_sha256": "7b686d76c6c7795258477ea1c2080dc1e3b57014e478363dd624070c5f77e323",
+   "release_sha256": "7b686d76c6c7795258477ea1c2080dc1e3b57014e478363dd624070c5f77e323",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_measured.py",
+   "original_path": "evo/tests/test_measured.py",
+   "original_sha256": "2cd812ead903dbd40d158d7fb2257a3e5d27de4a62d3ca35dab76c522f8a12b6",
+   "release_sha256": "2cd812ead903dbd40d158d7fb2257a3e5d27de4a62d3ca35dab76c522f8a12b6",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_phase2_cli.py",
+   "original_path": "evo/tests/test_phase2_cli.py",
+   "original_sha256": "555297d45d378fa2341b5266df142e1c318f41b7d03e57c4c3df03d2d22c0f46",
+   "release_sha256": "555297d45d378fa2341b5266df142e1c318f41b7d03e57c4c3df03d2d22c0f46",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_phase3_cli.py",
+   "original_path": "evo/tests/test_phase3_cli.py",
+   "original_sha256": "09ddb547093c41608046d693adecc417b946ee572db6822434a817fcd920065d",
+   "release_sha256": "09ddb547093c41608046d693adecc417b946ee572db6822434a817fcd920065d",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_protocol.py",
+   "original_path": "evo/tests/test_protocol.py",
+   "original_sha256": "9d120dbf9ee2d9a1bb428992cd10e70a1341a0b51d5cd849cd7357effcd33b3d",
+   "release_sha256": "9d120dbf9ee2d9a1bb428992cd10e70a1341a0b51d5cd849cd7357effcd33b3d",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_release.py",
+   "status": "added"
+  },
+  {
+   "release_path": "tests/test_report.py",
+   "original_path": "evo/tests/test_report.py",
+   "original_sha256": "e4c5bfbb4f100e3c79018e7085dd19d95183bf6811bbf99ae413a5b74d6f50e3",
+   "release_sha256": "e4c5bfbb4f100e3c79018e7085dd19d95183bf6811bbf99ae413a5b74d6f50e3",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_resume.py",
+   "original_path": "evo/tests/test_resume.py",
+   "original_sha256": "9fecaf24062a3b3ac6cc783650c8ea2b126d99383c2753590234272f7d91fe16",
+   "release_sha256": "9fecaf24062a3b3ac6cc783650c8ea2b126d99383c2753590234272f7d91fe16",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_risk.py",
+   "original_path": "evo/tests/test_risk.py",
+   "original_sha256": "7c75924eff9a0b575439617c4f11390dfad6036911a36bf86e2265c0c3c218a4",
+   "release_sha256": "7c75924eff9a0b575439617c4f11390dfad6036911a36bf86e2265c0c3c218a4",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_riskapply.py",
+   "original_path": "evo/tests/test_riskapply.py",
+   "original_sha256": "6bb4ef00126218b8899288600e11c8b53173435a2296a2d8f74ed539d114ba48",
+   "release_sha256": "6bb4ef00126218b8899288600e11c8b53173435a2296a2d8f74ed539d114ba48",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_riskeval.py",
+   "original_path": "evo/tests/test_riskeval.py",
+   "original_sha256": "025cd419017131eb848aab64aac62ab3382fb3f6f3804777386d8a45c730df50",
+   "release_sha256": "025cd419017131eb848aab64aac62ab3382fb3f6f3804777386d8a45c730df50",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_riskreport.py",
+   "original_path": "evo/tests/test_riskreport.py",
+   "original_sha256": "5a00d44e756cae926cd2d416164a7c8656a0c0b0bf5bd9ab94f9eb4df810eb27",
+   "release_sha256": "5a00d44e756cae926cd2d416164a7c8656a0c0b0bf5bd9ab94f9eb4df810eb27",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_runner.py",
+   "original_path": "evo/tests/test_runner.py",
+   "original_sha256": "8b193c2c280f5854cb51512158f64cc21472403f2700b46afdf9d8391a493612",
+   "release_sha256": "8b193c2c280f5854cb51512158f64cc21472403f2700b46afdf9d8391a493612",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_scorecard.py",
+   "original_path": "evo/tests/test_scorecard.py",
+   "original_sha256": "831006c4b7895883b1f13516b0155ab278e5a095f779c4decd131c41a2bb4edc",
+   "release_sha256": "831006c4b7895883b1f13516b0155ab278e5a095f779c4decd131c41a2bb4edc",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_search.py",
+   "original_path": "evo/tests/test_search.py",
+   "original_sha256": "063cd750df961cd7b7fb93de035c32a6a44b7f9e9b1544f387b884880139607d",
+   "release_sha256": "063cd750df961cd7b7fb93de035c32a6a44b7f9e9b1544f387b884880139607d",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_second_actor_analysis.py",
+   "original_path": "evo/tests/test_second_actor_analysis.py",
+   "original_sha256": "4da7364568308bf24b7b346591afe31341376e2ea51fc13803fba880147acb81",
+   "release_sha256": "4da7364568308bf24b7b346591afe31341376e2ea51fc13803fba880147acb81",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_second_actor_notebook.py",
+   "original_path": "evo/tests/test_second_actor_notebook.py",
+   "original_sha256": "0702daa690a8b7e7dface6638f91fd860924854ebc77e764fc67cfa10d58314c",
+   "release_sha256": "56bd2cf3c2e9dab69d7531743be708a15b2e5fbf22a1a19192e2b54bc5955cef",
+   "status": "edited",
+   "what_changed": "the bundle layout and the file names of this repository"
+  },
+  {
+   "release_path": "tests/test_second_actor_scripts.py",
+   "original_path": "evo/tests/test_second_actor_scripts.py",
+   "original_sha256": "a7d9f2fe2aa4562ede2e05120b699f970266f56293668741a9c6ddbaa7fff379",
+   "release_sha256": "a7d9f2fe2aa4562ede2e05120b699f970266f56293668741a9c6ddbaa7fff379",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_sensitivity.py",
+   "original_path": "evo/tests/test_sensitivity.py",
+   "original_sha256": "3d35f097bb034380e40f7ce5fc5b1b229a34ebdb28d152a70981e3056f3e37ac",
+   "release_sha256": "3d35f097bb034380e40f7ce5fc5b1b229a34ebdb28d152a70981e3056f3e37ac",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_sim.py",
+   "original_path": "evo/tests/test_sim.py",
+   "original_sha256": "a7fcc4ab4f0cd367e9d8da3ee39433a305a0df14bbc380b2db097424899313a8",
+   "release_sha256": "a7fcc4ab4f0cd367e9d8da3ee39433a305a0df14bbc380b2db097424899313a8",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_snapshot_scripts.py",
+   "original_path": "evo/tests/test_snapshot_scripts.py",
+   "original_sha256": "787693bb1d467da43dd8c0ed87cc94245de75e3cf5a9271d6f1a97c9ce4868e4",
+   "release_sha256": "787693bb1d467da43dd8c0ed87cc94245de75e3cf5a9271d6f1a97c9ce4868e4",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_steptable.py",
+   "original_path": "evo/tests/test_steptable.py",
+   "original_sha256": "ef70b740ceb2405c5178521a33c22b940fc58eb5ba9637c8b8ed9daea99c4bea",
+   "release_sha256": "ef70b740ceb2405c5178521a33c22b940fc58eb5ba9637c8b8ed9daea99c4bea",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_store.py",
+   "original_path": "evo/tests/test_store.py",
+   "original_sha256": "6c92d4406d71d3a1ca75ee84e72020e5dde65f1c896f65d523eb327513c0a898",
+   "release_sha256": "6c92d4406d71d3a1ca75ee84e72020e5dde65f1c896f65d523eb327513c0a898",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_tpe.py",
+   "original_path": "evo/tests/test_tpe.py",
+   "original_sha256": "9590f4e0683276cc0613281cd45dec60eed77dc5d5e6d6ea2efc0987f662b0f0",
+   "release_sha256": "9590f4e0683276cc0613281cd45dec60eed77dc5d5e6d6ea2efc0987f662b0f0",
+   "status": "identical"
+  },
+  {
+   "release_path": "tests/test_v1_regression.py",
+   "original_path": "evo/tests/test_v1_regression.py",
+   "original_sha256": "6db2d7f1d1366347c825aa3c4df0a397955920cd8633df3224711b0e29fa3fde",
+   "release_sha256": "1f9ee908763c88e51c27b8c03e8ac0bcbfe2eafb7e4adcafd365906b045eb235",
+   "status": "edited",
+   "what_changed": "one docstring"
+  },
+  {
+   "release_path": "tests/test_v2.py",
+   "original_path": "evo/tests/test_v2.py",
+   "original_sha256": "66656d1dd354664c5ac637f77d43ddaa2e30ced54fcb0c5fe4cd2b38b0455782",
+   "release_sha256": "66656d1dd354664c5ac637f77d43ddaa2e30ced54fcb0c5fe4cd2b38b0455782",
+   "status": "identical"
+  },
+  {
+   "release_path": "uv.lock",
+   "original_path": "evo/uv.lock",
+   "original_sha256": "489cea7cda82c50904923f5ec47105a0b35acfb255db7f350ce2884f4ba94f08",
+   "release_sha256": "cd63521c2be3b9e408c883f193ddece6cfb3e2d895e6567362b4ebfa047dcde9",
+   "status": "edited",
+   "what_changed": "the first study's package is the local folder testbed/ and its three web and database dependencies are gone; the versions of every other package are unchanged"
+  }
+ ],
+ "not_shipped": {
+  "databases": [
+   {
+    "original_path": "evo/data/farevo-frozen.sqlite",
+    "bytes": 191676416,
+    "sha256": "addc693738ce30d90f56f9d6e096d10b8dac4437ec8422094bbcb6af504366c2"
+   },
+   {
+    "original_path": "evo/data/fresh-snapshot1/fresh.sqlite",
+    "bytes": 110592000,
+    "sha256": "522ec4c3627a666d6491a4421744a089c9acecb6e30db58bdc82ad70e5412e30"
+   },
+   {
+    "original_path": "evo/data/rehearsal-fresh/fresh.sqlite",
+    "bytes": 191676416,
+    "sha256": "addc693738ce30d90f56f9d6e096d10b8dac4437ec8422094bbcb6af504366c2"
+   },
+   {
+    "original_path": "evo/data/rehearsal-second-actor/second.sqlite",
+    "bytes": 191676416,
+    "sha256": "addc693738ce30d90f56f9d6e096d10b8dac4437ec8422094bbcb6af504366c2"
+   },
+   {
+    "original_path": "evo/data/second-actor/second.sqlite",
+    "bytes": 90464256,
+    "sha256": "d12b968a09cb44d27ca354f8184748f094d7f73db7220323f6cd68bcb95e1cbc"
+   }
+  ],
+  "categories": {
+   "databases": {
+    "files": 13,
+    "bytes": 776216576
+   },
+   "frozen source copies of the v2 searches": {
+    "files": 176,
+    "bytes": 2337737
+   },
+   "other": {
+    "files": 2,
+    "bytes": 770
+   },
+   "rehearsal outputs (plumbing tests; not results)": {
+    "files": 45,
+    "bytes": 8283988
+   },
+   "run logs": {
+    "files": 19,
+    "bytes": 1546561
+   },
+   "search runs": {
+    "files": 2406,
+    "bytes": 287251431
+   }
+  },
+  "testbed_files_not_shipped": 87,
+  "tests_and_scripts_not_shipped": 5,
+  "code_bundles_uploaded_to_kaggle": [
+   {
+    "original_path": "evo/dist/farevo-bundle.zip",
+    "bytes": 515762,
+    "sha256": "6359e01065bc54cab03c12b266a8220a1a655f3ef6c15aff300fb14c6336da3d"
+   },
+   {
+    "original_path": "evo/dist/farevo-bundle-4.zip",
+    "bytes": 731578,
+    "sha256": "453fed30c6c9f03d5a496a339f66575f683e762cc8772ccfea50bf4322a1ec3d"
+   }
+  ]
+ }
+}

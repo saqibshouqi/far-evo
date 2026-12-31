@@ -1,0 +1,32 @@
+{
+  "auc_of_highest_score": {
+    "high": 0.7817038827990567,
+    "low": 0.4589781746031746,
+    "value": 0.6308080808080807
+  },
+  "auc_of_run_length": {
+    "high": 0.4688609552212492,
+    "low": 0.15431976010101012,
+    "value": 0.31262626262626264
+  },
+  "clean_runs": 81,
+  "draws": 2000,
+  "failed": 15,
+  "label": "Qwen/Qwen3-14B-AWQ (thinking)",
+  "model": "gbt",
+  "score_minus_length": {
+    "high": 0.5577966779597213,
+    "low": 0.06399048989936278,
+    "value": 0.31818181818181807
+  },
+  "scores_file": "risk-scores.csv",
+  "seed": 6000017,
+  "steps_file": "steps.csv",
+  "tasks": [
+    "lab_protocol",
+    "library_fines",
+    "meeting_scheduler",
+    "order_fulfilment"
+  ],
+  "without_a_scored_step": 0
+}

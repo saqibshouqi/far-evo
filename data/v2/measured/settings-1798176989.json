@@ -1,0 +1,14 @@
+{
+  "actor": "Qwen/Qwen3-8B",
+  "actor_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "second_model": "ibm-granite/granite-3.3-8b-instruct",
+  "frozen_sha256": "addc693738ce30d90f56f9d6e096d10b8dac4437ec8422094bbcb6af504366c2",
+  "trial": false,
+  "note_levels": [
+    "L2",
+    "L1"
+  ],
+  "note_samples": 2,
+  "minutes_used": 447.4,
+  "bundle": "e6e7ac8756d7ab24"
+}

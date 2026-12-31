@@ -1,0 +1,58 @@
+[Wed 30 Dec 06:34:32] freeze file data/v2/freeze/freeze.json sha256 45a34502bc271e443c7a28decc192142cef0d33847698399c0a801085db61bf3; sealed models sha256 f644a0be7707685d4defb5a3e4c6f41d8c7e1e33d20570a0534255b69325094b; frozen data checks out
+[Wed 30 Dec 06:34:33] analysis file scripts/second_actor_confirm.sh sha256 a1ff3eff656b17cfd324e4cb0ecd96afa2c60e4a611b177d2b733855bf6bbce2
+[Wed 30 Dec 06:34:34] analysis file scripts/second_actor_report.py sha256 db672db74887946bb230f9756f8b54b621b560951960674ac2d5bd6184092e12
+[Wed 30 Dec 06:34:34] analysis file scripts/natural_failure_check.py sha256 27c1b8544d41a47183dcd89b8951891c302a1beea4fa803b330ed3af1def4129
+[Wed 30 Dec 06:34:37] store copied: d12b968a09cb44d27ca354f8184748f094d7f73db7220323f6cd68bcb95e1cbc
+[Wed 30 Dec 06:34:38] START .venv/Scripts/farevo.exe steps --store data/second-actor/second.sqlite --out data/second-actor/steps.csv
+  27 of 267 runs
+  54 of 267 runs
+  81 of 267 runs
+  107 of 267 runs
+  134 of 267 runs
+  161 of 267 runs
+  187 of 267 runs
+  214 of 267 runs
+  241 of 267 runs
+  267 of 267 runs
+Wrote data\second-actor\steps.csv: 3323 rows (2226 own) from 81 clean and 186 planted runs; 186 mistake steps; 17.8 s
+[Wed 30 Dec 06:35:02] END ok
+[Wed 30 Dec 06:35:02] START .venv/Scripts/farevo.exe outcomes --store data/second-actor/second.sqlite --out data/second-actor/outcomes.csv
+Wrote data\second-actor\outcomes.csv: 3068 resume samples from 68 failed runs and 81 clean runs; 1.1 s
+[Wed 30 Dec 06:35:05] END ok
+[Wed 30 Dec 06:35:06] START .venv/Scripts/farevo.exe reread-aware --store data/second-actor/second.sqlite --links-from data/v2/reread-links.json --out data/second-actor/reread-aware.csv
+  27 of 267 runs
+  54 of 267 runs
+  81 of 267 runs
+  107 of 267 runs
+  134 of 267 runs
+  161 of 267 runs
+  187 of 267 runs
+  214 of 267 runs
+  241 of 267 runs
+  267 of 267 runs
+Wrote data\second-actor\reread-aware.csv: 3323 steps, 1493 with a changed memory, 398 with an unexplained one (links of reread-links.json); 8.2 s
+[Wed 30 Dec 06:35:17] END ok
+[Wed 30 Dec 06:35:17] START .venv/Scripts/farevo.exe risk-apply --train-steps data/final/steps.csv --steps data/second-actor/steps.csv --out data/second-actor/risk --models-file data/v2/riskmodel/risk-models.pkl --models-sha256 f644a0be7707685d4defb5a3e4c6f41d8c7e1e33d20570a0534255b69325094b
+6288 recorded step rows, 3323 fresh step rows; 185 fresh planted mistakes on 4 tasks
+loaded 3 sealed model(s) from risk-models.pkl (hash checked); nothing is refitted
+evaluating (1000 bootstrap draws) ...
+wrote data\second-actor\risk
+[Wed 30 Dec 06:36:21] END ok
+[Wed 30 Dec 06:36:21] START .venv/Scripts/farevo.exe confirm --freeze data/v2/freeze/freeze.json --freeze-sha256 45a34502bc271e443c7a28decc192142cef0d33847698399c0a801085db61bf3 --steps data/second-actor/steps.csv --scores data/second-actor/risk/risk-scores.csv --outcomes data/second-actor/outcomes.csv --aware data/second-actor/reread-aware.csv --risk-results data/second-actor/risk/risk-results.json --out results/v2/second-actor/confirm
+sealed risk model f644a0be7707685d applied to this step table
+4 fresh tasks, 82 planted failures (62 with restarts, from 26 parent runs)
+bootstrapping 1000 draws, runs one by one and then in whole parent families
+H1 consistent with: worst-case failure, frozen policy minus strongest simple strategy -0.0110 (95% interval -0.0274 to +0.0000); the estimate is below zero but the interval includes zero
+Wrote results\v2\second-actor\confirm\confirm-results.json
+Wrote results\v2\second-actor\confirm\confirm-report.md
+[Wed 30 Dec 06:36:31] END ok
+[Wed 30 Dec 06:36:32] START .venv/Scripts/python.exe -I scripts/natural_failure_check.py --steps data/second-actor/steps.csv --scores data/second-actor/risk/risk-scores.csv --label Qwen/Qwen3-14B-AWQ (thinking) --out results/v2/second-actor/x6a-second-actor.json
+Qwen/Qwen3-14B-AWQ (thinking): 81 clean runs, 15 failed
+  auc_of_highest_score: 0.631 (0.459 to 0.782)
+  auc_of_run_length: 0.313 (0.154 to 0.469)
+  score_minus_length: 0.318 (0.064 to 0.558)
+[Wed 30 Dec 06:36:50] END ok
+[Wed 30 Dec 06:36:50] START .venv/Scripts/python.exe -I scripts/second_actor_report.py --store data/second-actor/second.sqlite --steps data/second-actor/steps.csv --scores data/second-actor/risk/risk-scores.csv --aware data/second-actor/reread-aware.csv --qwen-store data/farevo-frozen.sqlite --qwen-steps data/final/steps.csv --qwen-aware data/v2/reread-aware.csv --confirm results/v2/second-actor/confirm/confirm-results.json --x6a results/v2/second-actor/x6a-second-actor.json --x6b results/v2/second-actor/x6b-qwen-recorded.json --out results/v2/second-actor
+wrote results\v2\second-actor\second-actor-report.md
+[Wed 30 Dec 06:37:08] END ok
+[Wed 30 Dec 06:37:08] done: see results/v2/second-actor/second-actor-report.md

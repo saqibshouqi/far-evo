@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Secrets. Nothing here needs one: the model runs on a local server and the analyses read recorded data.
+.env
+.env.*
+
+# The recorded runs are SQLite stores (80 to 190 MB each) and search-run archives. They are published separately
+# (see data/STORES.md) and are never committed.
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+data/**/runs/
+data/v2-frozen-src/
+
+# Output of local runs
+demo-out/
+regenerated/
+
+# Editor and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# Local logs. The two analysis logs below are part of the record and are kept.
+*.log
+!data/fresh-snapshot1/confirm.log
+!data/second-actor/second-actor.log

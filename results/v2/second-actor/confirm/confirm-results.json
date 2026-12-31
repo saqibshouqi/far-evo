@@ -1,0 +1,514 @@
+{
+ "freeze": {
+  "sha256": "45a34502bc271e443c7a28decc192142cef0d33847698399c0a801085db61bf3",
+  "frozen_at": "2026-12-25T13:52:30+00:00",
+  "cell": "abs-aware-v2",
+  "rule": "B",
+  "algorithm": "nsga2",
+  "world": "measured"
+ },
+ "tasks": [
+  "lab_protocol",
+  "library_fines",
+  "meeting_scheduler",
+  "order_fulfilment"
+ ],
+ "left_out": {},
+ "counts": {
+  "per_task": {
+   "lab_protocol": {
+    "clean": 20,
+    "clean_successes": 17,
+    "planted": 65,
+    "planted_failures": 31,
+    "with_restarts": 22
+   },
+   "library_fines": {
+    "clean": 21,
+    "clean_successes": 14,
+    "planted": 50,
+    "planted_failures": 31,
+    "with_restarts": 22
+   },
+   "meeting_scheduler": {
+    "clean": 20,
+    "clean_successes": 19,
+    "planted": 27,
+    "planted_failures": 2,
+    "with_restarts": 2
+   },
+   "order_fulfilment": {
+    "clean": 20,
+    "clean_successes": 16,
+    "planted": 44,
+    "planted_failures": 18,
+    "with_restarts": 16
+   }
+  },
+  "total": {
+   "clean": 81,
+   "clean_successes": 66,
+   "planted": 186,
+   "planted_failures": 82,
+   "with_restarts": 62
+  },
+  "parent_runs": 26
+ },
+ "h1": {
+  "verdict": "consistent with",
+  "reason": "the estimate is below zero but the interval includes zero",
+  "secondary": {
+   "comparator": "judge rollback",
+   "verdict": "supported",
+   "reason": "the interval is below zero and neither cost nor harm is higher beyond the margin"
+  },
+  "margins": {
+   "relative": {
+    "cost": 0.01,
+    "harm": 0.1
+   },
+   "against_simple": {
+    "cost_margin": 0.12136248058979471,
+    "harm_margin": 0.004580226653692421
+   },
+   "against_judge": {
+    "cost_margin": 0.12182085990758766,
+    "harm_margin": 0.004882186045827757
+   }
+  },
+  "difference": {
+   "worst-case failure": {
+    "estimate": -0.01095361207715665,
+    "low": -0.027368574840612434,
+    "high": 0.0
+   },
+   "mean failure": {
+    "estimate": -0.004879434218685232,
+    "low": -0.012029323975714788,
+    "high": 0.0
+   },
+   "cost": {
+    "estimate": -0.03269320155789046,
+    "low": -0.0793745982531336,
+    "high": 0.0
+   },
+   "harm": {
+    "estimate": -0.0014515631961787012,
+    "low": -0.0037209267354862373,
+    "high": 0.0
+   }
+  },
+  "difference_registered": {
+   "worst-case failure": {
+    "estimate": -0.01095361207715665,
+    "low": -0.027368574840612434,
+    "high": 0.0
+   },
+   "mean failure": {
+    "estimate": -0.004879434218685232,
+    "low": -0.012029323975714788,
+    "high": 0.0
+   },
+   "cost": {
+    "estimate": -0.03269320155789046,
+    "low": -0.07877631244179444,
+    "high": 0.0
+   },
+   "harm": {
+    "estimate": -0.0014515631961787012,
+    "low": -0.0036789171775945366,
+    "high": 0.0
+   }
+  },
+  "difference_by_parent": {
+   "worst-case failure": {
+    "estimate": -0.01095361207715665,
+    "low": -0.0263663641392877,
+    "high": 0.0
+   },
+   "mean failure": {
+    "estimate": -0.004879434218685232,
+    "low": -0.011360913890076445,
+    "high": 0.0
+   },
+   "cost": {
+    "estimate": -0.03269320155789046,
+    "low": -0.0793745982531336,
+    "high": 0.0
+   },
+   "harm": {
+    "estimate": -0.0014515631961787012,
+    "low": -0.0037209267354862373,
+    "high": 0.0
+   }
+  },
+  "families": {
+   "planted_runs": 186,
+   "families": 47
+  },
+  "detectable_effect": 0.01954934109853926,
+  "evolved_vs_judge": {
+   "worst-case failure": {
+    "estimate": -0.03877176927324947,
+    "low": -0.06160522118203651,
+    "high": -0.011303634837688962
+   },
+   "mean failure": {
+    "estimate": -0.015329736625193494,
+    "low": -0.024174417391933767,
+    "high": -0.005114845864911484
+   },
+   "cost": {
+    "estimate": -0.07853113333718653,
+    "low": -0.12019110867144447,
+    "high": -0.04210855525056592
+   },
+   "harm": {
+    "estimate": -0.004471157117532057,
+    "low": -0.008963453281088366,
+    "high": -0.0007136942505022734
+   }
+  },
+  "simple_vs_judge": {
+   "worst-case failure": {
+    "estimate": -0.02781815719609282,
+    "low": -0.04457821984071463,
+    "high": -0.00776920169647061
+   },
+   "mean failure": {
+    "estimate": -0.010450302406508263,
+    "low": -0.017240962299688998,
+    "high": -0.003520203863184744
+   },
+   "cost": {
+    "estimate": -0.04583793177929607,
+    "low": -0.08112106589915395,
+    "high": -0.016149886045403645
+   },
+   "harm": {
+    "estimate": -0.0030195939213533557,
+    "low": -0.006892122070370917,
+    "high": -0.00022174442997830097
+   }
+  }
+ },
+ "fresh": {
+  "frozen policy": {
+   "worst-case failure": 0.043694289268629956,
+   "mean failure": 0.01232279505956279,
+   "cost": 12.10355485742158,
+   "harm": 0.044350703340745506,
+   "human requests": 0.023709400627538294,
+   "worst-task failure": 0.01687171815053447
+  },
+  "strongest simple": {
+   "worst-case failure": 0.054647901345786606,
+   "mean failure": 0.01720222927824802,
+   "cost": 12.13624805897947,
+   "harm": 0.04580226653692421,
+   "human requests": 0.013937493406136387,
+   "worst-task failure": 0.03096851348364852
+  },
+  "judge rollback": {
+   "worst-case failure": 0.08246605854187943,
+   "mean failure": 0.027652531684756284,
+   "cost": 12.182085990758766,
+   "harm": 0.04882186045827756,
+   "human requests": 0.0,
+   "worst-task failure": 0.04218219876655357
+  },
+  "fold 1 policy": {
+   "worst-case failure": 0.042660520951446616,
+   "mean failure": 0.01236834204434994,
+   "cost": 12.142407256405281,
+   "harm": 0.04419497984545059,
+   "human requests": 0.021647051356403404,
+   "worst-task failure": 0.01970827612217976
+  },
+  "fold 2 policy": {
+   "worst-case failure": 0.08626946360831259,
+   "mean failure": 0.03804675393840788,
+   "cost": 12.277869448631117,
+   "harm": 0.0690658543111515,
+   "human requests": 0.0008283152852999994,
+   "worst-task failure": 0.08487119359305328
+  },
+  "fold 3 policy": {
+   "worst-case failure": 0.0771895232129767,
+   "mean failure": 0.025691242545527647,
+   "cost": 12.203850494615654,
+   "harm": 0.0495404637306362,
+   "human requests": 0.0,
+   "worst-task failure": 0.036402158272566064
+  },
+  "fold 4 policy": {
+   "worst-case failure": 0.07705356927086057,
+   "mean failure": 0.02591510151789925,
+   "cost": 12.192408154476052,
+   "harm": 0.047302162415681685,
+   "human requests": 0.0,
+   "worst-task failure": 0.03853739762152739
+  },
+  "best of judge rollback": {
+   "worst-case failure": 0.08246605854187943,
+   "mean failure": 0.027652531684756284,
+   "cost": 12.182085990758766,
+   "harm": 0.04882186045827756,
+   "human requests": 0.0,
+   "worst-task failure": 0.04218219876655357
+  },
+  "best of recovery rule with no checks": {
+   "worst-case failure": 0.054647901345786606,
+   "mean failure": 0.01720222927824802,
+   "cost": 12.13624805897947,
+   "harm": 0.04580226653692421,
+   "human requests": 0.013937493406136387,
+   "worst-task failure": 0.03096851348364852
+  },
+  "best of best fixed policy": {
+   "worst-case failure": 0.08246605854187943,
+   "mean failure": 0.027652531684756284,
+   "cost": 12.182085990758766,
+   "harm": 0.04882186045827756,
+   "human requests": 0.0,
+   "worst-task failure": 0.04218219876655357
+  }
+ },
+ "per_task": {
+  "frozen policy": {
+   "lab_protocol": {
+    "worst-case failure": 0.055893212929077715,
+    "mean failure": 0.01687171815053447,
+    "cost": 13.358969177196093
+   },
+   "library_fines": {
+    "worst-case failure": 0.06193188585015337,
+    "mean failure": 0.016650347996373195,
+    "cost": 9.950272392569879
+   },
+   "meeting_scheduler": {
+    "worst-case failure": 0.012880694133748528,
+    "mean failure": 0.0023238439953510268,
+    "cost": 11.880861768470677
+   },
+   "order_fulfilment": {
+    "worst-case failure": 0.05121697230235629,
+    "mean failure": 0.01344527009599247,
+    "cost": 13.224116091449668
+   }
+  },
+  "strongest simple": {
+   "lab_protocol": {
+    "worst-case failure": 0.06822826958252896,
+    "mean failure": 0.022071289538000048,
+    "cost": 13.39642007243972
+   },
+   "library_fines": {
+    "worst-case failure": 0.09419866716790844,
+    "mean failure": 0.030968513483648534,
+    "cost": 10.043594303557812
+   },
+   "meeting_scheduler": {
+    "worst-case failure": 0.012880694133748528,
+    "mean failure": 0.0023238439953510268,
+    "cost": 11.880861768470677
+   },
+   "order_fulfilment": {
+    "worst-case failure": 0.05121697230235629,
+    "mean failure": 0.01344527009599247,
+    "cost": 13.224116091449668
+   }
+  }
+ },
+ "damaged_tasks": [],
+ "per_fault_code": {
+  "frozen policy": {
+   "M1": {
+    "runs": 23,
+    "mean failure": 0.4204347826086956,
+    "worst-case failure": 0.6804347826086958
+   },
+   "M2": {
+    "runs": 47,
+    "mean failure": 0.1902127659574468,
+    "worst-case failure": 0.3351063829787234
+   },
+   "P1": {
+    "runs": 47,
+    "mean failure": 0.02627659574468085,
+    "worst-case failure": 0.055319148936170216
+   },
+   "R1": {
+    "runs": 35,
+    "mean failure": 0.15071428571428572,
+    "worst-case failure": 0.31285714285714283
+   },
+   "T1": {
+    "runs": 34,
+    "mean failure": 0.1327941176470588,
+    "worst-case failure": 0.2529411764705882
+   }
+  },
+  "strongest simple": {
+   "M1": {
+    "runs": 23,
+    "mean failure": 0.6858695652173913,
+    "worst-case failure": 0.8195652173913043
+   },
+   "M2": {
+    "runs": 47,
+    "mean failure": 0.22074468085106383,
+    "worst-case failure": 0.33085106382978724
+   },
+   "P1": {
+    "runs": 47,
+    "mean failure": 0.02627659574468085,
+    "worst-case failure": 0.055319148936170216
+   },
+   "R1": {
+    "runs": 35,
+    "mean failure": 0.22871428571428573,
+    "worst-case failure": 0.32714285714285707
+   },
+   "T1": {
+    "runs": 34,
+    "mean failure": 0.20073529411764704,
+    "worst-case failure": 0.28088235294117647
+   }
+  }
+ },
+ "h5": {
+  "policies": [
+   "frozen policy",
+   "strongest simple",
+   "judge rollback",
+   "fold 1 policy",
+   "fold 2 policy",
+   "fold 3 policy",
+   "fold 4 policy",
+   "best of judge rollback",
+   "best of recovery rule with no checks",
+   "best of best fixed policy"
+  ],
+  "metrics": {
+   "worst-case failure": {
+    "spearman": 0.7306816718116531,
+    "mean_difference": -0.01928919501582687,
+    "predicted": {
+     "frozen policy": 0.06231893038641566,
+     "strongest simple": 0.07432076067042401,
+     "judge rollback": 0.10367193745826811,
+     "fold 1 policy": 0.06016647563834897,
+     "fold 2 policy": 0.0966700008375026,
+     "fold 3 policy": 0.08856994782727493,
+     "fold 4 policy": 0.10937201185127218,
+     "best of judge rollback": 0.10367193745826811,
+     "best of recovery rule with no checks": 0.07432076067042401,
+     "best of best fixed policy": 0.10337053198950807
+    },
+    "fresh": {
+     "frozen policy": 0.043694289268629956,
+     "strongest simple": 0.054647901345786606,
+     "judge rollback": 0.08246605854187943,
+     "fold 1 policy": 0.042660520951446616,
+     "fold 2 policy": 0.08626946360831259,
+     "fold 3 policy": 0.0771895232129767,
+     "fold 4 policy": 0.07705356927086057,
+     "best of judge rollback": 0.08246605854187943,
+     "best of recovery rule with no checks": 0.054647901345786606,
+     "best of best fixed policy": 0.08246605854187943
+    }
+   },
+   "mean failure": {
+    "spearman": 0.7802194122734603,
+    "mean_difference": -0.006205052446346606,
+    "predicted": {
+     "frozen policy": 0.0192816292239089,
+     "strongest simple": 0.023636820872073718,
+     "judge rollback": 0.034398724165970895,
+     "fold 1 policy": 0.01848691050513125,
+     "fold 2 policy": 0.03238721143380061,
+     "fold 3 policy": 0.02919523571734515,
+     "fold 4 policy": 0.04399751232942963,
+     "best of judge rollback": 0.034398724165970895,
+     "best of recovery rule with no checks": 0.023636820872073718,
+     "best of best fixed policy": 0.0343372238942737
+    },
+    "fresh": {
+     "frozen policy": 0.01232279505956279,
+     "strongest simple": 0.01720222927824802,
+     "judge rollback": 0.027652531684756284,
+     "fold 1 policy": 0.01236834204434994,
+     "fold 2 policy": 0.03804675393840788,
+     "fold 3 policy": 0.025691242545527647,
+     "fold 4 policy": 0.02591510151789925,
+     "best of judge rollback": 0.027652531684756284,
+     "best of recovery rule with no checks": 0.01720222927824802,
+     "best of best fixed policy": 0.027652531684756284
+    }
+   },
+   "cost": {
+    "spearman": 0.8669104580816224,
+    "mean_difference": 0.19573054113681926,
+    "predicted": {
+     "frozen policy": 11.955150545370463,
+     "strongest simple": 11.922649305169603,
+     "judge rollback": 11.956127539173007,
+     "fold 1 policy": 11.934573326505683,
+     "fold 2 policy": 11.966941163740453,
+     "fold 3 policy": 12.045721293508517,
+     "fold 4 policy": 12.165700659164761,
+     "best of judge rollback": 11.956127539173007,
+     "best of recovery rule with no checks": 11.922649305169603,
+     "best of best fixed policy": 11.955898213441634
+    },
+    "fresh": {
+     "frozen policy": 12.10355485742158,
+     "strongest simple": 12.13624805897947,
+     "judge rollback": 12.182085990758766,
+     "fold 1 policy": 12.142407256405281,
+     "fold 2 policy": 12.277869448631117,
+     "fold 3 policy": 12.203850494615654,
+     "fold 4 policy": 12.192408154476052,
+     "best of judge rollback": 12.182085990758766,
+     "best of recovery rule with no checks": 12.13624805897947,
+     "best of best fixed policy": 12.182085990758766
+    }
+   }
+  }
+ },
+ "budget_fidelity": null,
+ "rates": {
+  "frozen": {
+   "r1": 0.5941734417344173,
+   "r0_off": 0.15529411764705883,
+   "r0_on": 0.25559481743227325
+  },
+  "fresh": {
+   "r1": 0.8332052267486548,
+   "r0_off": 0.0945273631840796,
+   "r0_on": 0.26243781094527363
+  }
+ },
+ "settings": {
+  "cvar_level": 0.9,
+  "human_limit": 0.02,
+  "judge_cost": 1.0,
+  "reread_weight": 0.1,
+  "second_cost": 1.0,
+  "threshold_mode": "absolute"
+ },
+ "draws": 1000,
+ "seed": 17,
+ "setup": {
+  "fresh_files": {
+   "steps": "ce9a94dd89c711ccd54d143152231c4f7e4ebaebf1c4f45a4d222511781db538",
+   "scores": "51786460e1922f290a55ec8d9895282f0818d188b34a83f7c4f2f05a713d3281",
+   "outcomes": "c7f583053a81a1e85aa413dd5c74505a194ac729ef72ba0aad40a1ce1b6097cb",
+   "aware": "e68f14cd6939946b08e7acb8e6a4072851c696d35ad2f8c504727418440ce430"
+  },
+  "freeze_file": "988110d122145586f61a85198b59e9ae6899dd59027d223c005d3d586bf6fd11",
+  "code_hash": "f4d3bea537d71e78",
+  "fresh_world_seed_offset": 100
+ }
+}

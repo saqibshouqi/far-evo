@@ -1,0 +1,810 @@
+{
+  "blocks": [
+    {
+      "added_allowed": true,
+      "added_to_simple": {
+        "cost": {
+          "estimate": 0.04319888822882234,
+          "high": 0.11171636157225899,
+          "low": 0.0
+        },
+        "harm": {
+          "estimate": -0.0015481392392614063,
+          "high": 0.00274271418120875,
+          "low": -0.007806110012951577
+        },
+        "mean failure": {
+          "estimate": -0.0016804949288185267,
+          "high": 7.841408023862712e-05,
+          "low": -0.006056931383562924
+        },
+        "worst-case failure": {
+          "estimate": -0.0049821511005801455,
+          "high": 0.00031182475294434277,
+          "low": -0.017758722590714947
+        }
+      },
+      "block": "checks",
+      "removed_allowed": false,
+      "removed_from_frozen": {
+        "cost": {
+          "estimate": 0.04358318389532734,
+          "high": 0.11329343573042466,
+          "low": 0.0
+        },
+        "harm": {
+          "estimate": -0.0015481392392614063,
+          "high": 0.002742714181208791,
+          "low": -0.007806110012951524
+        },
+        "mean failure": {
+          "estimate": -0.001462093827044611,
+          "high": 7.84140802386272e-05,
+          "low": -0.005043390159767904
+        },
+        "worst-case failure": {
+          "estimate": -0.004098009209025713,
+          "high": 0.0003649565605340967,
+          "low": -0.014652349533207583
+        }
+      },
+      "settings": [
+        "check before writes that a counter-action can undo"
+      ]
+    },
+    {
+      "added_allowed": false,
+      "added_to_simple": {
+        "cost": {
+          "estimate": -0.011081943694467355,
+          "high": -0.0023588268968716356,
+          "low": -0.025381401879313748
+        },
+        "harm": {
+          "estimate": -0.0011807410089122103,
+          "high": 0.0,
+          "low": -0.002813349754568173
+        },
+        "mean failure": {
+          "estimate": -0.0028930978211202073,
+          "high": -0.0007260936675597967,
+          "low": -0.005937184991213572
+        },
+        "worst-case failure": {
+          "estimate": -0.007903821074982637,
+          "high": -0.0019890982294368284,
+          "low": -0.016043577557507106
+        }
+      },
+      "block": "recovery",
+      "removed_allowed": true,
+      "removed_from_frozen": {
+        "cost": {
+          "estimate": -0.010697648027962359,
+          "high": -0.0018604877235211025,
+          "low": -0.02471184187822905
+        },
+        "harm": {
+          "estimate": -0.0011807410089122103,
+          "high": 0.0,
+          "low": -0.002813349754568139
+        },
+        "mean failure": {
+          "estimate": -0.0026746967193462916,
+          "high": -0.0005404111107361562,
+          "low": -0.005638316709181753
+        },
+        "worst-case failure": {
+          "estimate": -0.007019679183428204,
+          "high": -0.0014036951114307643,
+          "low": -0.014974110933930952
+        }
+      },
+      "settings": [
+        "chance of rescue below which a person is asked",
+        "cost weight for choosing how far back to resume"
+      ]
+    }
+  ],
+  "by_kind": {
+    "planted runs that fail on their own": {
+      "failure": {
+        "frozen policy": 0.44146103896103894,
+        "judge rollback": 0.8239935064935064,
+        "strongest simple": 0.5598051948051948
+      },
+      "runs": 154
+    },
+    "runs that succeed on their own": {
+      "failure": {
+        "frozen policy": 0.00132,
+        "judge rollback": 0.0,
+        "strongest simple": 0.0
+      },
+      "runs": 250
+    }
+  },
+  "draws": 1000,
+  "effects": [
+    {
+      "added_allowed": true,
+      "added_to_simple": {
+        "cost": {
+          "estimate": 0.04319888822882234,
+          "high": 0.11171636157225899,
+          "low": 0.0
+        },
+        "harm": {
+          "estimate": -0.0015481392392614063,
+          "high": 0.00274271418120875,
+          "low": -0.007806110012951577
+        },
+        "mean failure": {
+          "estimate": -0.0016804949288185267,
+          "high": 7.841408023862712e-05,
+          "low": -0.006056931383562924
+        },
+        "worst-case failure": {
+          "estimate": -0.0049821511005801455,
+          "high": 0.00031182475294434277,
+          "low": -0.017758722590714947
+        }
+      },
+      "average_effect": -0.0049821511005801455,
+      "average_over": 2,
+      "frozen": "a re-read check at risk 0.24",
+      "genes": [
+        "check_K",
+        "risk_K"
+      ],
+      "removed_allowed": false,
+      "removed_from_frozen": {
+        "cost": {
+          "estimate": 0.04358318389532734,
+          "high": 0.11329343573042466,
+          "low": 0.0
+        },
+        "harm": {
+          "estimate": -0.0015481392392614063,
+          "high": 0.002742714181208791,
+          "low": -0.007806110012951524
+        },
+        "mean failure": {
+          "estimate": -0.001462093827044611,
+          "high": 7.84140802386272e-05,
+          "low": -0.005043390159767904
+        },
+        "worst-case failure": {
+          "estimate": -0.004098009209025713,
+          "high": 0.0003649565605340967,
+          "low": -0.014652349533207583
+        }
+      },
+      "setting": "check before writes that a counter-action can undo",
+      "simple": "no check"
+    },
+    {
+      "added_allowed": true,
+      "added_to_simple": {
+        "cost": {
+          "estimate": -0.0018782936069321465,
+          "high": 0.0,
+          "low": -0.007179324258710062
+        },
+        "harm": {
+          "estimate": -0.00020901904612802974,
+          "high": 0.0,
+          "low": -0.0008580781893677079
+        },
+        "mean failure": {
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0
+        },
+        "worst-case failure": {
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0
+        }
+      },
+      "average_effect": 0.0,
+      "average_over": 3,
+      "frozen": "0.41",
+      "genes": [
+        "cost_weight"
+      ],
+      "removed_allowed": true,
+      "removed_from_frozen": {
+        "cost": {
+          "estimate": -0.0018782936069268175,
+          "high": 0.0,
+          "low": -0.00717932425870833
+        },
+        "harm": {
+          "estimate": -0.00020901904612803668,
+          "high": 0.0,
+          "low": -0.0008580781893677083
+        },
+        "mean failure": {
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0
+        },
+        "worst-case failure": {
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0
+        }
+      },
+      "setting": "cost weight for choosing how far back to resume",
+      "simple": "0.40"
+    },
+    {
+      "added_allowed": false,
+      "added_to_simple": {
+        "cost": {
+          "estimate": -0.009203650087538762,
+          "high": -0.0015545039929128822,
+          "low": -0.023805224224514185
+        },
+        "harm": {
+          "estimate": -0.0009717219627841805,
+          "high": 0.0,
+          "low": -0.002622420323713664
+        },
+        "mean failure": {
+          "estimate": -0.0028930978211202073,
+          "high": -0.0007260936675597967,
+          "low": -0.005937184991213572
+        },
+        "worst-case failure": {
+          "estimate": -0.007903821074982637,
+          "high": -0.0019890982294368284,
+          "low": -0.016043577557507106
+        }
+      },
+      "average_effect": -0.007019679183428204,
+      "average_over": 2,
+      "frozen": "0.26",
+      "genes": [
+        "human_threshold"
+      ],
+      "removed_allowed": true,
+      "removed_from_frozen": {
+        "cost": {
+          "estimate": -0.008819354421037318,
+          "high": -0.0011566835600179022,
+          "low": -0.02361415417942054
+        },
+        "harm": {
+          "estimate": -0.0009717219627841805,
+          "high": 0.0,
+          "low": -0.0026224203237137176
+        },
+        "mean failure": {
+          "estimate": -0.0026746967193462916,
+          "high": -0.0005404111107361562,
+          "low": -0.005638316709181753
+        },
+        "worst-case failure": {
+          "estimate": -0.007019679183428204,
+          "high": -0.0014036951114307643,
+          "low": -0.014974110933930952
+        }
+      },
+      "setting": "chance of rescue below which a person is asked",
+      "simple": "0.26"
+    }
+  ],
+  "freeze": {
+    "cell": "abs-aware-v2",
+    "rule": "B",
+    "sha256": "45a34502bc271e443c7a28decc192142cef0d33847698399c0a801085db61bf3",
+    "world": "measured"
+  },
+  "frozen_minus_simple": {
+    "cost": {
+      "estimate": 0.03250124020085998,
+      "high": 0.10357037310257579,
+      "low": -0.018981643959357662
+    },
+    "harm": {
+      "estimate": -0.0027288802481736166,
+      "high": 0.001503671260932816,
+      "low": -0.009088967580651853
+    },
+    "mean failure": {
+      "estimate": -0.004355191648164818,
+      "high": -0.0012775754419687567,
+      "low": -0.00865229137757412
+    },
+    "worst-case failure": {
+      "estimate": -0.01200183028400835,
+      "high": -0.003389357125064006,
+      "low": -0.02482219452225887
+    }
+  },
+  "full_factorial": true,
+  "human_limit": 0.02,
+  "mixtures": [
+    {
+      "allowed": true,
+      "from_frozen": [],
+      "label": "strongest simple",
+      "row": {
+        "cost": 11.922649305169603,
+        "harm": 0.058547644523545106,
+        "human requests": 0.01586960502710969,
+        "mean failure": 0.023636820872073718,
+        "worst-case failure": 0.07432076067042401,
+        "worst-task failure": 0.042342335376209544
+      },
+      "versus_frozen": {
+        "cost": {
+          "estimate": -0.03250124020085998,
+          "high": 0.018981643959357662,
+          "low": -0.10357037310257579
+        },
+        "harm": {
+          "estimate": 0.0027288802481736166,
+          "high": 0.009088967580651853,
+          "low": -0.001503671260932816
+        },
+        "mean failure": {
+          "estimate": 0.004355191648164818,
+          "high": 0.00865229137757412,
+          "low": 0.0012775754419687567
+        },
+        "worst-case failure": {
+          "estimate": 0.01200183028400835,
+          "high": 0.02482219452225887,
+          "low": 0.003389357125064006
+        }
+      }
+    },
+    {
+      "allowed": true,
+      "from_frozen": [
+        "check before writes that a counter-action can undo"
+      ],
+      "label": "simple strategy with the frozen policy's checks",
+      "row": {
+        "cost": 11.965848193398426,
+        "harm": 0.0569995052842837,
+        "human requests": 0.01537787005171487,
+        "mean failure": 0.02195632594325519,
+        "worst-case failure": 0.06933860956984386,
+        "worst-task failure": 0.03769042916584739
+      },
+      "versus_frozen": {
+        "cost": {
+          "estimate": 0.010697648027962359,
+          "high": 0.02471184187822905,
+          "low": 0.0018604877235211025
+        },
+        "harm": {
+          "estimate": 0.0011807410089122103,
+          "high": 0.002813349754568139,
+          "low": 0.0
+        },
+        "mean failure": {
+          "estimate": 0.0026746967193462916,
+          "high": 0.005638316709181753,
+          "low": 0.0005404111107361562
+        },
+        "worst-case failure": {
+          "estimate": 0.007019679183428204,
+          "high": 0.014974110933930952,
+          "low": 0.0014036951114307643
+        }
+      }
+    },
+    {
+      "allowed": true,
+      "from_frozen": [
+        "cost weight for choosing how far back to resume"
+      ],
+      "label": "simple strategy with the frozen policy's cost weight for choosing how far back to resume",
+      "row": {
+        "cost": 11.920771011562671,
+        "harm": 0.058338625477417076,
+        "human requests": 0.01586960502710969,
+        "mean failure": 0.023636820872073718,
+        "worst-case failure": 0.07432076067042401,
+        "worst-task failure": 0.042342335376209544
+      },
+      "versus_frozen": {
+        "cost": {
+          "estimate": -0.03437953380779213,
+          "high": 0.016443317569454757,
+          "low": -0.10375874480440588
+        },
+        "harm": {
+          "estimate": 0.002519861202045587,
+          "high": 0.008609559027334977,
+          "low": -0.001839011720463722
+        },
+        "mean failure": {
+          "estimate": 0.004355191648164818,
+          "high": 0.00865229137757412,
+          "low": 0.0012775754419687567
+        },
+        "worst-case failure": {
+          "estimate": 0.01200183028400835,
+          "high": 0.02482219452225887,
+          "low": 0.003389357125064006
+        }
+      }
+    },
+    {
+      "allowed": false,
+      "from_frozen": [
+        "chance of rescue below which a person is asked"
+      ],
+      "label": "simple strategy with the frozen policy's chance of rescue below which a person is asked",
+      "row": {
+        "cost": 11.913445655082064,
+        "harm": 0.057575922560760925,
+        "human requests": 0.020374000371773535,
+        "mean failure": 0.02074372305095351,
+        "worst-case failure": 0.06641693959544137,
+        "worst-task failure": 0.040158324358470415
+      },
+      "versus_frozen": {
+        "cost": {
+          "estimate": -0.041704890288398744,
+          "high": 0.003756587213848439,
+          "low": -0.11225464719322689
+        },
+        "harm": {
+          "estimate": 0.001757158285389436,
+          "high": 0.00812826415367429,
+          "low": -0.002605997784802551
+        },
+        "mean failure": {
+          "estimate": 0.001462093827044611,
+          "high": 0.005043390159767904,
+          "low": -7.84140802386272e-05
+        },
+        "worst-case failure": {
+          "estimate": 0.004098009209025713,
+          "high": 0.014652349533207583,
+          "low": -0.0003649565605340967
+        }
+      }
+    },
+    {
+      "allowed": true,
+      "from_frozen": [
+        "check before writes that a counter-action can undo",
+        "cost weight for choosing how far back to resume"
+      ],
+      "label": "simple strategy with the frozen policy's check before writes that a counter-action can undo and cost weight for choosing how far back to resume",
+      "row": {
+        "cost": 11.9639698997915,
+        "harm": 0.05679048623815567,
+        "human requests": 0.01537787005171487,
+        "mean failure": 0.02195632594325519,
+        "worst-case failure": 0.06933860956984386,
+        "worst-task failure": 0.03769042916584739
+      },
+      "versus_frozen": {
+        "cost": {
+          "estimate": 0.008819354421037318,
+          "high": 0.02361415417942054,
+          "low": 0.0011566835600179022
+        },
+        "harm": {
+          "estimate": 0.0009717219627841805,
+          "high": 0.0026224203237137176,
+          "low": 0.0
+        },
+        "mean failure": {
+          "estimate": 0.0026746967193462916,
+          "high": 0.005638316709181753,
+          "low": 0.0005404111107361562
+        },
+        "worst-case failure": {
+          "estimate": 0.007019679183428204,
+          "high": 0.014974110933930952,
+          "low": 0.0014036951114307643
+        }
+      }
+    },
+    {
+      "allowed": true,
+      "from_frozen": [
+        "check before writes that a counter-action can undo",
+        "chance of rescue below which a person is asked"
+      ],
+      "label": "simple strategy with the frozen policy's check before writes that a counter-action can undo and chance of rescue below which a person is asked",
+      "row": {
+        "cost": 11.95702883897739,
+        "harm": 0.056027783321499526,
+        "human requests": 0.019586653345224882,
+        "mean failure": 0.0192816292239089,
+        "worst-case failure": 0.06231893038641566,
+        "worst-task failure": 0.029838239163444812
+      },
+      "versus_frozen": {
+        "cost": {
+          "estimate": 0.0018782936069268175,
+          "high": 0.00717932425870833,
+          "low": 0.0
+        },
+        "harm": {
+          "estimate": 0.00020901904612803668,
+          "high": 0.0008580781893677083,
+          "low": 0.0
+        },
+        "mean failure": {
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0
+        },
+        "worst-case failure": {
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0
+        }
+      }
+    },
+    {
+      "allowed": false,
+      "from_frozen": [
+        "cost weight for choosing how far back to resume",
+        "chance of rescue below which a person is asked"
+      ],
+      "label": "simple strategy with the frozen policy's recovery",
+      "row": {
+        "cost": 11.911567361475136,
+        "harm": 0.057366903514632896,
+        "human requests": 0.020374000371773535,
+        "mean failure": 0.02074372305095351,
+        "worst-case failure": 0.06641693959544137,
+        "worst-task failure": 0.040158324358470415
+      },
+      "versus_frozen": {
+        "cost": {
+          "estimate": -0.04358318389532734,
+          "high": 0.0,
+          "low": -0.11329343573042466
+        },
+        "harm": {
+          "estimate": 0.0015481392392614063,
+          "high": 0.007806110012951524,
+          "low": -0.002742714181208791
+        },
+        "mean failure": {
+          "estimate": 0.001462093827044611,
+          "high": 0.005043390159767904,
+          "low": -7.84140802386272e-05
+        },
+        "worst-case failure": {
+          "estimate": 0.004098009209025713,
+          "high": 0.014652349533207583,
+          "low": -0.0003649565605340967
+        }
+      }
+    },
+    {
+      "allowed": true,
+      "from_frozen": [
+        "check before writes that a counter-action can undo",
+        "cost weight for choosing how far back to resume",
+        "chance of rescue below which a person is asked"
+      ],
+      "label": "frozen policy",
+      "row": {
+        "cost": 11.955150545370463,
+        "harm": 0.05581876427537149,
+        "human requests": 0.019586653345224882,
+        "mean failure": 0.0192816292239089,
+        "worst-case failure": 0.06231893038641566,
+        "worst-task failure": 0.029838239163444812
+      },
+      "versus_frozen": null
+    }
+  ],
+  "others": [
+    {
+      "label": "judge rollback",
+      "row": {
+        "cost": 11.956127539173007,
+        "harm": 0.05861757997499673,
+        "human requests": 0.0,
+        "mean failure": 0.034398724165970895,
+        "worst-case failure": 0.10367193745826811,
+        "worst-task failure": 0.06399813484589116
+      },
+      "versus_frozen": {
+        "cost": {
+          "estimate": 0.0009769938025439018,
+          "high": 0.08305994906279443,
+          "low": -0.09062399870230417
+        },
+        "harm": {
+          "estimate": 0.002798815699625243,
+          "high": 0.007916834363214066,
+          "low": -0.0017883172641143766
+        },
+        "mean failure": {
+          "estimate": 0.015117094942061995,
+          "high": 0.02146191506900248,
+          "low": 0.009052093321681047
+        },
+        "worst-case failure": {
+          "estimate": 0.04135300707185245,
+          "high": 0.058903448060739126,
+          "low": 0.023204407603846868
+        }
+      }
+    },
+    {
+      "label": "frozen policy, knowing the mistake step when it recovers",
+      "row": {
+        "cost": 11.939524186308372,
+        "harm": 0.052330561229302096,
+        "human requests": 0.026358361646298498,
+        "mean failure": 0.012475922185666916,
+        "worst-case failure": 0.04419959506581053,
+        "worst-task failure": 0.02286491381450728
+      },
+      "versus_frozen": {
+        "cost": {
+          "estimate": -0.01562635906209131,
+          "high": 0.023719168918812886,
+          "low": -0.0541745364439729
+        },
+        "harm": {
+          "estimate": -0.0034882030460693936,
+          "high": 0.0014474516493714542,
+          "low": -0.013480538314434427
+        },
+        "mean failure": {
+          "estimate": -0.006805707038241984,
+          "high": -0.0031556150833674857,
+          "low": -0.011736188758176152
+        },
+        "worst-case failure": {
+          "estimate": -0.018119335320605126,
+          "high": -0.008099349635644194,
+          "low": -0.0307740536268099
+        }
+      }
+    },
+    {
+      "label": "frozen policy, stopping exactly at the mistake",
+      "row": {
+        "cost": 11.958125501736482,
+        "harm": 0.02776369343450706,
+        "human requests": 0.010547369061681394,
+        "mean failure": 0.01023788968080729,
+        "worst-case failure": 0.03438874613090957,
+        "worst-task failure": 0.02622374461873998
+      },
+      "versus_frozen": {
+        "cost": {
+          "estimate": 0.002974956366019299,
+          "high": 0.21451176915050735,
+          "low": -0.162623705413397
+        },
+        "harm": {
+          "estimate": -0.028055070840864428,
+          "high": -0.011925851256220596,
+          "low": -0.046178457233958733
+        },
+        "mean failure": {
+          "estimate": -0.009043739543101609,
+          "high": -0.004802428385368615,
+          "low": -0.013741366553705779
+        },
+        "worst-case failure": {
+          "estimate": -0.027930184255506085,
+          "high": -0.015502849923523566,
+          "low": -0.03992756250184194
+        }
+      }
+    },
+    {
+      "label": "frozen policy, with both oracles",
+      "row": {
+        "cost": 11.95781018686654,
+        "harm": 0.023879383997943253,
+        "human requests": 0.0,
+        "mean failure": 0.006430308897828168,
+        "worst-case failure": 0.019892815886803118,
+        "worst-task failure": 0.014074130744520097
+      },
+      "versus_frozen": {
+        "cost": {
+          "estimate": 0.002659641496077114,
+          "high": 0.1327613324905839,
+          "low": -0.12607939119464776
+        },
+        "harm": {
+          "estimate": -0.031939380277428236,
+          "high": -0.016296913367326634,
+          "low": -0.04970066296060748
+        },
+        "mean failure": {
+          "estimate": -0.012851320326080731,
+          "high": -0.008489578493090004,
+          "low": -0.01720666442861889
+        },
+        "worst-case failure": {
+          "estimate": -0.04242611449961254,
+          "high": -0.02941528078702695,
+          "low": -0.05642632985067517
+        }
+      }
+    },
+    {
+      "label": "strongest simple, knowing the mistake step when it recovers",
+      "row": {
+        "cost": 11.900443612251797,
+        "harm": 0.05502256541149391,
+        "human requests": 0.028427830800062837,
+        "mean failure": 0.012963129881934172,
+        "worst-case failure": 0.04576781399221968,
+        "worst-task failure": 0.02286491381450728
+      },
+      "versus_frozen": {
+        "cost": {
+          "estimate": -0.05470693311866626,
+          "high": 0.014498797708880184,
+          "low": -0.14213354814661466
+        },
+        "harm": {
+          "estimate": -0.0007961988638775785,
+          "high": 0.0034709646524831894,
+          "low": -0.006034627237296587
+        },
+        "mean failure": {
+          "estimate": -0.006318499341974728,
+          "high": -0.0029426409014860905,
+          "low": -0.010869959495777721
+        },
+        "worst-case failure": {
+          "estimate": -0.01655111639419598,
+          "high": -0.006763965955343224,
+          "low": -0.028500072104918273
+        }
+      }
+    }
+  ],
+  "scored_on": {
+    "futures": 200,
+    "planted_runs": 319,
+    "runs": 404,
+    "tasks": 10
+  },
+  "seed": 31,
+  "settings": [
+    {
+      "frozen": "a re-read check at risk 0.24",
+      "genes": [
+        "check_K",
+        "risk_K"
+      ],
+      "setting": "check before writes that a counter-action can undo",
+      "simple": "no check"
+    },
+    {
+      "frozen": "0.41",
+      "genes": [
+        "cost_weight"
+      ],
+      "setting": "cost weight for choosing how far back to resume",
+      "simple": "0.40"
+    },
+    {
+      "frozen": "0.26",
+      "genes": [
+        "human_threshold"
+      ],
+      "setting": "chance of rescue below which a person is asked",
+      "simple": "0.26"
+    }
+  ]
+}

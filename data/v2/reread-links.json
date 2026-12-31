@@ -1,0 +1,82 @@
+{
+  "min_cases": 2,
+  "min_rate": 0.5,
+  "store": "farevo-frozen.sqlite",
+  "store_sha256": "addc693738ce30d90f56f9d6e096d10b8dac4437ec8422094bbcb6af504366c2",
+  "links": {
+    "bug_triage": {
+      "get_bug": [
+        "close_bug",
+        "link_duplicate",
+        "post_comment",
+        "set_fields"
+      ],
+      "list_bugs": [
+        "close_bug",
+        "link_duplicate",
+        "post_comment",
+        "set_fields"
+      ]
+    },
+    "data_cleanup": {
+      "profile_column": [
+        "dedupe",
+        "export_table",
+        "normalize_column",
+        "publish_table",
+        "update_cell"
+      ],
+      "read_rows": [
+        "dedupe",
+        "export_table",
+        "normalize_column",
+        "publish_table",
+        "update_cell"
+      ]
+    },
+    "incident_response": {
+      "get_metrics": [
+        "page_oncall",
+        "post_status",
+        "resolve_alert",
+        "rollback_deploy"
+      ],
+      "list_deploys": [
+        "page_oncall",
+        "post_status",
+        "resolve_alert",
+        "rollback_deploy"
+      ]
+    },
+    "lab_protocol": {
+      "get_protocol": [
+        "log_prep",
+        "reserve_instrument",
+        "sign_notebook"
+      ]
+    },
+    "library_fines": {
+      "get_patron": [
+        "add_fine",
+        "apply_payment",
+        "send_receipt"
+      ]
+    },
+    "order_fulfilment": {
+      "check_stock": [
+        "apply_promo",
+        "charge_card",
+        "create_label",
+        "dispatch_shipment",
+        "reserve_stock"
+      ],
+      "get_order": [
+        "apply_promo",
+        "charge_card",
+        "create_label",
+        "dispatch_shipment",
+        "reserve_stock"
+      ]
+    }
+  }
+}

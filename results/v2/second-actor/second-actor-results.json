@@ -1,0 +1,306 @@
+{
+  "setup": {
+    "bootstrap_seed": 6000017,
+    "draws": 2000,
+    "mode": "thinking",
+    "model": "Qwen/Qwen3-14B-AWQ",
+    "runs": "81 clean runs, 186 fault runs, 2070 resume runs",
+    "seed": 6000017,
+    "store_sha256": "d12b968a09cb44d27ca354f8184748f094d7f73db7220323f6cd68bcb95e1cbc",
+    "tasks": [
+      "lab_protocol",
+      "library_fines",
+      "meeting_scheduler",
+      "order_fulfilment"
+    ]
+  },
+  "x1": {
+    "holds": true,
+    "qwen": {
+      "applied": 162,
+      "failed": 79,
+      "high": 0.5569773686229381,
+      "low": 0.41137249559896055,
+      "parents": 43,
+      "share": 0.4876543209876543
+    },
+    "second": {
+      "applied": 186,
+      "failed": 82,
+      "high": 0.5133725971961266,
+      "low": 0.3696875,
+      "parents": 47,
+      "share": 0.44086021505376344
+    }
+  },
+  "x2": {
+    "qwen": {
+      "M1": {
+        "applied": 17,
+        "failed": 15,
+        "high": 0.967120919987079,
+        "low": 0.6566315750229009,
+        "share": 0.8823529411764706,
+        "too_few": false
+      },
+      "M2": {
+        "applied": 43,
+        "failed": 26,
+        "high": 0.7363489380154359,
+        "low": 0.4557879659331908,
+        "share": 0.6046511627906976,
+        "too_few": false
+      },
+      "P1": {
+        "applied": 43,
+        "failed": 8,
+        "high": 0.3261729323530596,
+        "low": 0.0974163558010598,
+        "share": 0.18604651162790697,
+        "too_few": false
+      },
+      "R1": {
+        "applied": 30,
+        "failed": 19,
+        "high": 0.7812629779598231,
+        "low": 0.45513246433604937,
+        "share": 0.6333333333333333,
+        "too_few": false
+      },
+      "T1": {
+        "applied": 29,
+        "failed": 11,
+        "high": 0.5599777379071503,
+        "low": 0.22687795730867344,
+        "share": 0.3793103448275862,
+        "too_few": false
+      }
+    },
+    "second": {
+      "M1": {
+        "applied": 23,
+        "failed": 23,
+        "high": 1.0000000000000002,
+        "low": 0.8568788745827374,
+        "share": 1.0,
+        "too_few": false
+      },
+      "M2": {
+        "applied": 47,
+        "failed": 27,
+        "high": 0.7048658399817417,
+        "low": 0.43281668771211546,
+        "share": 0.574468085106383,
+        "too_few": false
+      },
+      "P1": {
+        "applied": 47,
+        "failed": 5,
+        "high": 0.22594539692012788,
+        "low": 0.046304099555199416,
+        "share": 0.10638297872340426,
+        "too_few": false
+      },
+      "R1": {
+        "applied": 35,
+        "failed": 16,
+        "high": 0.6181054865986247,
+        "low": 0.3046577363376085,
+        "share": 0.45714285714285713,
+        "too_few": false
+      },
+      "T1": {
+        "applied": 34,
+        "failed": 11,
+        "high": 0.4915741595188061,
+        "low": 0.19131451326458573,
+        "share": 0.3235294117647059,
+        "too_few": false
+      }
+    }
+  },
+  "x3": {
+    "beyond_position": true,
+    "carries_over": true,
+    "difference": {
+      "high": 0.2021254003504054,
+      "low": 0.13572258809576568,
+      "value": 0.16810349795424429
+    },
+    "gbt": {
+      "high": 0.9052161289459086,
+      "low": 0.8577283014271071,
+      "value": 0.8831988705123034
+    },
+    "parents_with_a_planted_step": 47,
+    "planted_steps": 185,
+    "position": {
+      "high": 0.7509388963102419,
+      "low": 0.6796013281812849,
+      "value": 0.7150953725580591
+    },
+    "reference": "Qwen: trees AUC 0.804 (0.751 to 0.854), position only 0.685 (0.644 to 0.729), difference +0.119 (ADR 0025, held-out tasks)",
+    "steps_in_pool": 2061,
+    "tasks_with_a_planted_step": [
+      "lab_protocol",
+      "library_fines",
+      "meeting_scheduler",
+      "order_fulfilment"
+    ]
+  },
+  "x4": {
+    "clean_after_first_write": {
+      "aware_alarms": 38,
+      "aware_rate": 0.08351648351648351,
+      "plain_alarms": 282,
+      "plain_rate": 0.6197802197802198,
+      "steps": 455
+    },
+    "clean_before_first_write": {
+      "aware_alarms": 0,
+      "aware_rate": 0.0,
+      "plain_alarms": 0,
+      "plain_rate": 0.0,
+      "steps": 338
+    },
+    "memory_corruption_mistakes": {
+      "aware_alarms": 57,
+      "aware_rate": 0.8260869565217391,
+      "plain_alarms": 69,
+      "plain_rate": 1.0,
+      "steps": 69
+    },
+    "too_few": false,
+    "x4a_plain_holds": true,
+    "x4b_aware_holds": true
+  },
+  "x4_qwen": {
+    "clean_after_first_write": {
+      "aware_alarms": 28,
+      "aware_rate": 0.04844290657439446,
+      "plain_alarms": 296,
+      "plain_rate": 0.5121107266435986,
+      "steps": 578
+    },
+    "clean_before_first_write": {
+      "aware_alarms": 0,
+      "aware_rate": 0.0,
+      "plain_alarms": 0,
+      "plain_rate": 0.0,
+      "steps": 378
+    },
+    "memory_corruption_mistakes": {
+      "aware_alarms": 95,
+      "aware_rate": 0.811965811965812,
+      "plain_alarms": 111,
+      "plain_rate": 0.9487179487179487,
+      "steps": 117
+    }
+  },
+  "x5": {
+    "computed": true,
+    "detectable_effect": 0.01954934109853926,
+    "frozen_minus_judge_rollback": {
+      "estimate": -0.03877176927324947,
+      "high": -0.011303634837688962,
+      "low": -0.06160522118203651
+    },
+    "frozen_minus_strongest_simple": {
+      "estimate": -0.01095361207715665,
+      "high": 0.0,
+      "low": -0.027368574840612434
+    },
+    "left_out": {},
+    "parent_runs": 26,
+    "tasks": [
+      "lab_protocol",
+      "library_fines",
+      "meeting_scheduler",
+      "order_fulfilment"
+    ],
+    "totals": {
+      "clean": 81,
+      "clean_successes": 66,
+      "planted": 186,
+      "planted_failures": 82,
+      "with_restarts": 62
+    },
+    "worst_case_failure": {
+      "frozen policy": 0.043694289268629956,
+      "judge rollback": 0.08246605854187943,
+      "strongest simple": 0.054647901345786606
+    }
+  },
+  "x6a": {
+    "auc_of_highest_score": {
+      "high": 0.7817038827990567,
+      "low": 0.4589781746031746,
+      "value": 0.6308080808080807
+    },
+    "auc_of_run_length": {
+      "high": 0.4688609552212492,
+      "low": 0.15431976010101012,
+      "value": 0.31262626262626264
+    },
+    "clean_runs": 81,
+    "draws": 2000,
+    "failed": 15,
+    "label": "Qwen/Qwen3-14B-AWQ (thinking)",
+    "model": "gbt",
+    "score_minus_length": {
+      "high": 0.5577966779597213,
+      "low": 0.06399048989936278,
+      "value": 0.31818181818181807
+    },
+    "scores_file": "risk-scores.csv",
+    "seed": 6000017,
+    "steps_file": "steps.csv",
+    "tasks": [
+      "lab_protocol",
+      "library_fines",
+      "meeting_scheduler",
+      "order_fulfilment"
+    ],
+    "without_a_scored_step": 0
+  },
+  "x6b": {
+    "auc_of_highest_score": {
+      "high": 0.5937433797564658,
+      "low": 0.4443388441718675,
+      "value": 0.5203662597114317
+    },
+    "auc_of_run_length": {
+      "high": 0.6896021818405539,
+      "low": 0.5419300161557117,
+      "value": 0.6142619311875693
+    },
+    "clean_runs": 191,
+    "draws": 2000,
+    "failed": 106,
+    "label": "Qwen3-8B, recorded runs (development data), scores from models fitted without the run's task",
+    "model": "gbt",
+    "score_minus_length": {
+      "high": -0.004472819867203417,
+      "low": -0.18857976156330666,
+      "value": -0.09389567147613764
+    },
+    "scores_file": "risk-scores.csv",
+    "seed": 6000017,
+    "steps_file": "steps.csv",
+    "tasks": [
+      "bug_triage",
+      "data_cleanup",
+      "expense_report",
+      "grade_book",
+      "incident_response",
+      "inventory_reorder",
+      "lab_protocol",
+      "library_fines",
+      "meeting_scheduler",
+      "order_fulfilment",
+      "research_digest",
+      "travel_booking"
+    ],
+    "without_a_scored_step": 0
+  }
+}

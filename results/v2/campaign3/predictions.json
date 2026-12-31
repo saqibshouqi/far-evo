@@ -1,0 +1,40 @@
+{
+ "folds": {
+  "1": {
+   "nsga2": 1.3345789416946832,
+   "tpe": 1.2265607129526508,
+   "random": 1.199201281394441,
+   "nsga2_above_tpe": true,
+   "tpe_above_random": true
+  },
+  "2": {
+   "nsga2": 1.2593496413429204,
+   "tpe": 1.1921922425958642,
+   "random": 0.9366718493803541,
+   "nsga2_above_tpe": true,
+   "tpe_above_random": true
+  },
+  "3": {
+   "nsga2": 1.1965805672948784,
+   "tpe": 1.0892677488691778,
+   "random": 1.0754442318736657,
+   "nsga2_above_tpe": true,
+   "tpe_above_random": true
+  },
+  "4": {
+   "nsga2": 1.363778821346244,
+   "tpe": 1.1635638471179157,
+   "random": 1.1391318433488302,
+   "nsga2_above_tpe": true,
+   "tpe_above_random": true
+  }
+ },
+ "prediction_6": {
+  "count": 4,
+  "holds": true
+ },
+ "prediction_7": {
+  "count": 4,
+  "holds": true
+ }
+}

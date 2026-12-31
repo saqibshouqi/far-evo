@@ -1,0 +1,18 @@
+# Code and documents: LF in the repository and in every working tree, so a checkout on Windows and one on Linux hold
+# the same bytes (the code hash and the task versions are computed from them).
+* text=auto eol=lf
+
+# Recorded artefacts keep exactly the bytes they were registered with. Some of them carry CRLF line ends, and their
+# SHA-256 values are listed in docs/provenance/, so git must not convert them.
+data/** -text
+results/** -text
+demo-data/** -text
+
+# The notebooks are the files that ran on Kaggle; their SHA-256 values are in docs/provenance/ and two of them carry CRLF.
+kaggle/*.ipynb -text
+
+*.pkl binary
+*.sqlite binary
+*.zip binary
+*.png binary
+*.pdf binary

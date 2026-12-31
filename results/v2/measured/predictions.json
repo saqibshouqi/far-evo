@@ -1,0 +1,38 @@
+[
+  {
+    "number": 1,
+    "wording": "The pooled hit rate of the second model on harmful planted steps is below 60%.",
+    "measured": "42.2%",
+    "held": true
+  },
+  {
+    "number": 2,
+    "wording": "Its false-alarm rate on ordinary steps is above 5%.",
+    "measured": "13.9%",
+    "held": true
+  },
+  {
+    "number": 3,
+    "wording": "Each judge's exact-step accuracy is between 20% and 60%.",
+    "measured": "ibm-granite_granite-3.3-8b-instruct: 37.7%, Qwen_Qwen3-8B: 34.4%",
+    "held": true
+  },
+  {
+    "number": 4,
+    "wording": "An L2 note raises a restart's success by at least 10 points over the same restarts without a note.",
+    "measured": "+17.6 points",
+    "held": true
+  },
+  {
+    "number": 5,
+    "wording": "The success rate with an L2 note stays below 70%, the bottom of the assumed range for a person.",
+    "measured": "39.6%",
+    "held": true
+  },
+  {
+    "number": 6,
+    "wording": "L2 beats L1 by at least 3 points.",
+    "measured": "+11.9 points",
+    "held": true
+  }
+]

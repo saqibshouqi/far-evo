@@ -1,0 +1,82 @@
+{
+ "kind": "farevo-risk-model",
+ "version": 1,
+ "models_file": "risk-models.pkl",
+ "models_sha256": "f644a0be7707685d4defb5a3e4c6f41d8c7e1e33d20570a0534255b69325094b",
+ "train_steps_file": "steps.csv",
+ "train_steps_sha256": "4ce90b349e6e6286143fd070a7a340627369631486bc1b0d43ec3c4ab7f3650e",
+ "farevo_code_hash": "3c4a4261754ddcf3",
+ "models": [
+  "position",
+  "logistic",
+  "gbt"
+ ],
+ "seed": 4000037,
+ "tuned": true,
+ "calibration": "sigmoid",
+ "inner_folds": 5,
+ "trained_tasks": [
+  "data_cleanup",
+  "expense_report",
+  "grade_book",
+  "incident_response",
+  "lab_protocol",
+  "library_fines",
+  "meeting_scheduler",
+  "order_fulfilment",
+  "research_digest",
+  "travel_booking"
+ ],
+ "params": {
+  "position": {
+   "max_depth": 2,
+   "learning_rate": 0.1,
+   "max_iter": 40
+  },
+  "logistic": {
+   "alpha": 30.0
+  },
+  "gbt": {
+   "max_depth": 2,
+   "learning_rate": 0.1,
+   "max_iter": 60
+  }
+ },
+ "features": [
+  "step",
+  "budget_used",
+  "steps_left",
+  "cls_R",
+  "cls_C",
+  "cls_K",
+  "cls_P",
+  "cls_I",
+  "no_class",
+  "prev_reads",
+  "prev_writes",
+  "prev_P",
+  "prev_I",
+  "prev_errors",
+  "last_failed",
+  "steps_since_write",
+  "distinct_tools_prev",
+  "last_obs_len",
+  "n_args",
+  "n_numbers",
+  "n_ids",
+  "n_words",
+  "n_ungrounded",
+  "frac_ungrounded",
+  "n_ungrounded_numbers",
+  "n_ungrounded_ids",
+  "n_ungrounded_words",
+  "repeat_exact",
+  "repeat_prev_step",
+  "n_prev_same_tool",
+  "n_changed_params",
+  "n_new_params"
+ ],
+ "scikit_learn": "1.10.0",
+ "numpy": "2.5.5",
+ "python": "3.12.6"
+}

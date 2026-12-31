@@ -1,0 +1,40 @@
+{
+  "auc_of_highest_score": {
+    "high": 0.5937433797564658,
+    "low": 0.4443388441718675,
+    "value": 0.5203662597114317
+  },
+  "auc_of_run_length": {
+    "high": 0.6896021818405539,
+    "low": 0.5419300161557117,
+    "value": 0.6142619311875693
+  },
+  "clean_runs": 191,
+  "draws": 2000,
+  "failed": 106,
+  "label": "Qwen3-8B, recorded runs (development data), scores from models fitted without the run's task",
+  "model": "gbt",
+  "score_minus_length": {
+    "high": -0.004472819867203417,
+    "low": -0.18857976156330666,
+    "value": -0.09389567147613764
+  },
+  "scores_file": "risk-scores.csv",
+  "seed": 6000017,
+  "steps_file": "steps.csv",
+  "tasks": [
+    "bug_triage",
+    "data_cleanup",
+    "expense_report",
+    "grade_book",
+    "incident_response",
+    "inventory_reorder",
+    "lab_protocol",
+    "library_fines",
+    "meeting_scheduler",
+    "order_fulfilment",
+    "research_digest",
+    "travel_booking"
+  ],
+  "without_a_scored_step": 0
+}

@@ -1,0 +1,92 @@
+{
+ "P1": {
+  "pairs": {
+   "A: qua-plain-v1 vs abs-plain-v1": {
+    "folds_won": 1,
+    "holds": false
+   },
+   "A: qua-aware-v1 vs abs-aware-v1": {
+    "folds_won": 2,
+    "holds": false
+   },
+   "A: qua-plain-v2 vs abs-plain-v2": {
+    "folds_won": 1,
+    "holds": false
+   },
+   "A: qua-aware-v2 vs abs-aware-v2": {
+    "folds_won": 0,
+    "holds": false
+   },
+   "B: qua-plain-v1 vs abs-plain-v1": {
+    "folds_won": 2,
+    "holds": false
+   },
+   "B: qua-aware-v1 vs abs-aware-v1": {
+    "folds_won": 1,
+    "holds": false
+   },
+   "B: qua-plain-v2 vs abs-plain-v2": {
+    "folds_won": 1,
+    "holds": false
+   },
+   "B: qua-aware-v2 vs abs-aware-v2": {
+    "folds_won": 1,
+    "holds": false
+   }
+  },
+  "held_count": 0,
+  "total": 8,
+  "holds": false
+ },
+ "P2": {
+  "rules": {
+   "A": {
+    "median_v2": 1.0,
+    "median_v1": 2.0,
+    "holds": false
+   },
+   "B": {
+    "median_v2": 2.0,
+    "median_v1": 2.5,
+    "holds": false
+   }
+  },
+  "holds": false
+ },
+ "P3": {
+  "rules": {
+   "A": {
+    "abs-plain-v1": 0.06649789067556058,
+    "qua-aware-v2": 0.098980722780777,
+    "gain": -0.03248283210521642,
+    "holds": false
+   },
+   "B": {
+    "abs-plain-v1": 0.07327379491747209,
+    "qua-aware-v2": 0.09928144688302551,
+    "gain": -0.02600765196555342,
+    "holds": false
+   }
+  },
+  "holds": false
+ },
+ "P4": {
+  "rules": {
+   "A": {
+    "best_cell": "abs-aware-v2",
+    "evolved": 0.05986244373134553,
+    "simple": 0.06929378280793834,
+    "gap": 0.009431339076592812,
+    "holds": true
+   },
+   "B": {
+    "best_cell": "abs-aware-v1",
+    "evolved": 0.05595782331764365,
+    "simple": 0.06929378280793834,
+    "gap": 0.013335959490294688,
+    "holds": true
+   }
+  },
+  "holds": true
+ }
+}

@@ -1,0 +1,1132 @@
+{
+ "algorithm": "nsga2",
+ "campaign": {
+  "fingerprint": {
+   "aware_sha256": "4d4aa6bebafb7684ad96f221ba333d9c1a09f13a64bd4f587471a18ba40a266b",
+   "evaluations": 10000,
+   "farevo_code_hash": "db42e5b191a36b28",
+   "outcomes_sha256": "f8dd15a3a3b9e04af944f57dbc23f7655bf3ce1737f7c961c0b69ea9ac1150e7",
+   "scores_sha256": "daae76318695b0cd7d2bf8ae0618484e8b61520346ad6fbbd0e1aa7f6a2b5dbc",
+   "steps_sha256": "4ce90b349e6e6286143fd070a7a340627369631486bc1b0d43ec3c4ab7f3650e",
+   "world_sha256": "873bb827c21f4e35f5a19de79e814707dc829e26cf6158ad79af5feb36e4992e"
+  },
+  "plan": {
+   "algorithms": [
+    "nsga2"
+   ],
+   "cells": [
+    "abs-aware-v2"
+   ],
+   "evaluations": 10000,
+   "final": true,
+   "runs": 20
+  }
+ },
+ "cell": "abs-aware-v2",
+ "code": {
+  "farevo_hash": "f4d3bea537d71e78"
+ },
+ "folds": {
+  "1": [
+   "incident_response",
+   "research_digest",
+   "travel_booking"
+  ],
+  "2": [
+   "data_cleanup",
+   "grade_book",
+   "order_fulfilment"
+  ],
+  "3": [
+   "library_fines",
+   "meeting_scheduler"
+  ],
+  "4": [
+   "expense_report",
+   "lab_protocol"
+  ]
+ },
+ "frozen_at": "2026-12-25T13:52:30+00:00",
+ "inputs": {
+  "aware": "4d4aa6bebafb7684ad96f221ba333d9c1a09f13a64bd4f587471a18ba40a266b",
+  "outcomes": "f8dd15a3a3b9e04af944f57dbc23f7655bf3ce1737f7c961c0b69ea9ac1150e7",
+  "scores": "daae76318695b0cd7d2bf8ae0618484e8b61520346ad6fbbd0e1aa7f6a2b5dbc",
+  "steps": "4ce90b349e6e6286143fd070a7a340627369631486bc1b0d43ec3c4ab7f3650e"
+ },
+ "kind": "farevo-freeze",
+ "panel": [
+  {
+   "name": "frozen policy",
+   "policy": {
+    "checks": [
+     "none",
+     "none",
+     "re-read",
+     "none",
+     "none"
+    ],
+    "genes": [
+     0.0,
+     0.0,
+     2.0,
+     0.0,
+     0.0,
+     0.9859850880209159,
+     0.17034771760065018,
+     0.23575626957989876,
+     0.7752535444138231,
+     0.8758937205339754,
+     0.4065354266788601,
+     0.26188221708656934,
+     1.0,
+     0.0,
+     1.0
+    ],
+    "label": "--r-- | lambda 0.41 theta 0.26 refresh the risk model start again from the beginning if that is allowed",
+    "risks": [
+     0.9859850880209159,
+     0.17034771760065018,
+     0.23575626957989876,
+     0.7752535444138231,
+     0.8758937205339754
+    ],
+    "words": [
+     "Before reads: no check.",
+     "Before writes that a snapshot can undo: no check.",
+     "Before writes that a counter-action can undo: a re-read check when the risk is at least 0.24.",
+     "Before actions that leave a trace: no check.",
+     "Before actions that cannot be undone: no check.",
+     "After a stop or a failure: go back to the best allowed step, using the risk model to say where the mistake was (cost weight 0.41), refresh the agent's memory first.",
+     "Ask a person when the chance of rescue is below 0.26.",
+     "If the resumed run fails too: start again from the beginning if that is allowed."
+    ]
+   },
+   "predicted": {
+    "cost": 11.955150545370463,
+    "harm": 0.05581876427537149,
+    "human requests": 0.019586653345224882,
+    "mean failure": 0.0192816292239089,
+    "worst-case failure": 0.06231893038641566,
+    "worst-task failure": 0.029838239163444812
+   }
+  },
+  {
+   "name": "strongest simple",
+   "policy": {
+    "checks": [
+     "none",
+     "none",
+     "none",
+     "none",
+     "none"
+    ],
+    "genes": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.4,
+     0.26,
+     1.0,
+     0.0,
+     1.0
+    ],
+    "label": "----- | lambda 0.40 theta 0.26 refresh the risk model start again from the beginning if that is allowed",
+    "risks": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "words": [
+     "Before reads: no check.",
+     "Before writes that a snapshot can undo: no check.",
+     "Before writes that a counter-action can undo: no check.",
+     "Before actions that leave a trace: no check.",
+     "Before actions that cannot be undone: no check.",
+     "After a stop or a failure: go back to the best allowed step, using the risk model to say where the mistake was (cost weight 0.40), refresh the agent's memory first.",
+     "Ask a person when the chance of rescue is below 0.26.",
+     "If the resumed run fails too: start again from the beginning if that is allowed."
+    ]
+   },
+   "predicted": {
+    "cost": 11.922649305169603,
+    "harm": 0.058547644523545106,
+    "human requests": 0.01586960502710969,
+    "mean failure": 0.023636820872073718,
+    "worst-case failure": 0.07432076067042401,
+    "worst-task failure": 0.042342335376209544
+   }
+  },
+  {
+   "name": "judge rollback",
+   "policy": {
+    "checks": [
+     "none",
+     "none",
+     "none",
+     "none",
+     "none"
+    ],
+    "genes": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.05,
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    "label": "----- | lambda 0.05 theta 0.00 no refresh an LLM judge stop",
+    "risks": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "words": [
+     "Before reads: no check.",
+     "Before writes that a snapshot can undo: no check.",
+     "Before writes that a counter-action can undo: no check.",
+     "Before actions that leave a trace: no check.",
+     "Before actions that cannot be undone: no check.",
+     "After a stop or a failure: go back to the best allowed step, using an LLM judge to say where the mistake was (cost weight 0.05), do not refresh the agent's memory first.",
+     "Never ask a person.",
+     "If the resumed run fails too: stop."
+    ]
+   },
+   "predicted": {
+    "cost": 11.956127539173007,
+    "harm": 0.05861757997499673,
+    "human requests": 0.0,
+    "mean failure": 0.034398724165970895,
+    "worst-case failure": 0.10367193745826811,
+    "worst-task failure": 0.06399813484589116
+   }
+  },
+  {
+   "name": "fold 1 policy",
+   "policy": {
+    "checks": [
+     "none",
+     "none",
+     "rule",
+     "none",
+     "none"
+    ],
+    "genes": [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.5756086886045968,
+     0.169639969103918,
+     0.6661164921119092,
+     0.42580386471538295,
+     0.06499196513202801,
+     0.2083490550397465,
+     0.3018505974975785,
+     1.0,
+     2.0,
+     0.0
+    ],
+    "label": "--u-- | lambda 0.21 theta 0.30 refresh the risk model and an LLM judge together stop",
+    "risks": [
+     0.5756086886045968,
+     0.169639969103918,
+     0.6661164921119092,
+     0.42580386471538295,
+     0.06499196513202801
+    ],
+    "words": [
+     "Before reads: no check.",
+     "Before writes that a snapshot can undo: no check.",
+     "Before writes that a counter-action can undo: a rule check when the risk is at least 0.67.",
+     "Before actions that leave a trace: no check.",
+     "Before actions that cannot be undone: no check.",
+     "After a stop or a failure: go back to the best allowed step, using the risk model and an LLM judge together to say where the mistake was (cost weight 0.21), refresh the agent's memory first.",
+     "Ask a person when the chance of rescue is below 0.30.",
+     "If the resumed run fails too: stop."
+    ]
+   },
+   "predicted": {
+    "cost": 11.934573326505683,
+    "harm": 0.056436716937394264,
+    "human requests": 0.026413686066477537,
+    "mean failure": 0.01848691050513125,
+    "worst-case failure": 0.06016647563834897,
+    "worst-task failure": 0.029458578404581465
+   }
+  },
+  {
+   "name": "fold 2 policy",
+   "policy": {
+    "checks": [
+     "none",
+     "none",
+     "rule",
+     "none",
+     "none"
+    ],
+    "genes": [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.8405373102720594,
+     0.07059251089423223,
+     0.08232179483948268,
+     0.311219064733084,
+     0.744313545486722,
+     0.1533610891133078,
+     0.15670321765760994,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "label": "--u-- | lambda 0.15 theta 0.16 no refresh the risk model stop",
+    "risks": [
+     0.8405373102720594,
+     0.07059251089423223,
+     0.08232179483948268,
+     0.311219064733084,
+     0.744313545486722
+    ],
+    "words": [
+     "Before reads: no check.",
+     "Before writes that a snapshot can undo: no check.",
+     "Before writes that a counter-action can undo: a rule check when the risk is at least 0.08.",
+     "Before actions that leave a trace: no check.",
+     "Before actions that cannot be undone: no check.",
+     "After a stop or a failure: go back to the best allowed step, using the risk model to say where the mistake was (cost weight 0.15), do not refresh the agent's memory first.",
+     "Ask a person when the chance of rescue is below 0.16.",
+     "If the resumed run fails too: stop."
+    ]
+   },
+   "predicted": {
+    "cost": 11.966941163740453,
+    "harm": 0.05940108275427738,
+    "human requests": 0.00040769182198123276,
+    "mean failure": 0.03238721143380061,
+    "worst-case failure": 0.0966700008375026,
+    "worst-task failure": 0.06399813484589116
+   }
+  },
+  {
+   "name": "fold 3 policy",
+   "policy": {
+    "checks": [
+     "none",
+     "none",
+     "re-read",
+     "none",
+     "none"
+    ],
+    "genes": [
+     0.0,
+     0.0,
+     2.0,
+     0.0,
+     0.0,
+     0.6233099684413901,
+     0.12029989167886024,
+     0.18266302833138925,
+     0.2588318696992783,
+     0.980135778675542,
+     0.7260160074388616,
+     0.2528525253857421,
+     1.0,
+     2.0,
+     2.0
+    ],
+    "label": "--r-- | lambda 0.73 theta 0.25 refresh the risk model and an LLM judge together go half way further back",
+    "risks": [
+     0.6233099684413901,
+     0.12029989167886024,
+     0.18266302833138925,
+     0.2588318696992783,
+     0.980135778675542
+    ],
+    "words": [
+     "Before reads: no check.",
+     "Before writes that a snapshot can undo: no check.",
+     "Before writes that a counter-action can undo: a re-read check when the risk is at least 0.18.",
+     "Before actions that leave a trace: no check.",
+     "Before actions that cannot be undone: no check.",
+     "After a stop or a failure: go back to the best allowed step, using the risk model and an LLM judge together to say where the mistake was (cost weight 0.73), refresh the agent's memory first.",
+     "Ask a person when the chance of rescue is below 0.25.",
+     "If the resumed run fails too: go half way further back."
+    ]
+   },
+   "predicted": {
+    "cost": 12.045721293508517,
+    "harm": 0.058191113610055085,
+    "human requests": 0.0,
+    "mean failure": 0.02919523571734515,
+    "worst-case failure": 0.08856994782727493,
+    "worst-task failure": 0.057103879769626886
+   }
+  },
+  {
+   "name": "fold 4 policy",
+   "policy": {
+    "checks": [
+     "second model",
+     "none",
+     "none",
+     "second model",
+     "none"
+    ],
+    "genes": [
+     3.0,
+     0.0,
+     0.0,
+     3.0,
+     0.0,
+     0.8422726183590631,
+     0.14779954720087168,
+     0.03570731815154688,
+     0.14487742152851207,
+     0.47416383425293074,
+     0.36585475712324583,
+     0.24529297178163195,
+     1.0,
+     2.0,
+     0.0
+    ],
+    "label": "m--m- | lambda 0.37 theta 0.25 refresh the risk model and an LLM judge together stop",
+    "risks": [
+     0.8422726183590631,
+     0.14779954720087168,
+     0.03570731815154688,
+     0.14487742152851207,
+     0.47416383425293074
+    ],
+    "words": [
+     "Before reads: a second-model check when the risk is at least 0.84.",
+     "Before writes that a snapshot can undo: no check.",
+     "Before writes that a counter-action can undo: no check.",
+     "Before actions that leave a trace: a second-model check when the risk is at least 0.14.",
+     "Before actions that cannot be undone: no check.",
+     "After a stop or a failure: go back to the best allowed step, using the risk model and an LLM judge together to say where the mistake was (cost weight 0.37), refresh the agent's memory first.",
+     "Ask a person when the chance of rescue is below 0.25.",
+     "If the resumed run fails too: stop."
+    ]
+   },
+   "predicted": {
+    "cost": 12.165700659164761,
+    "harm": 0.0979359776860712,
+    "human requests": 0.0,
+    "mean failure": 0.04399751232942963,
+    "worst-case failure": 0.10937201185127218,
+    "worst-task failure": 0.13670447898804164
+   }
+  },
+  {
+   "name": "best of judge rollback",
+   "policy": {
+    "checks": [
+     "none",
+     "none",
+     "none",
+     "none",
+     "none"
+    ],
+    "genes": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.05,
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    "label": "----- | lambda 0.05 theta 0.00 no refresh an LLM judge stop",
+    "risks": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "words": [
+     "Before reads: no check.",
+     "Before writes that a snapshot can undo: no check.",
+     "Before writes that a counter-action can undo: no check.",
+     "Before actions that leave a trace: no check.",
+     "Before actions that cannot be undone: no check.",
+     "After a stop or a failure: go back to the best allowed step, using an LLM judge to say where the mistake was (cost weight 0.05), do not refresh the agent's memory first.",
+     "Never ask a person.",
+     "If the resumed run fails too: stop."
+    ]
+   },
+   "predicted": {
+    "cost": 11.956127539173007,
+    "harm": 0.05861757997499673,
+    "human requests": 0.0,
+    "mean failure": 0.034398724165970895,
+    "worst-case failure": 0.10367193745826811,
+    "worst-task failure": 0.06399813484589116
+   }
+  },
+  {
+   "name": "best of recovery rule with no checks",
+   "policy": {
+    "checks": [
+     "none",
+     "none",
+     "none",
+     "none",
+     "none"
+    ],
+    "genes": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.4,
+     0.26,
+     1.0,
+     0.0,
+     1.0
+    ],
+    "label": "----- | lambda 0.40 theta 0.26 refresh the risk model start again from the beginning if that is allowed",
+    "risks": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "words": [
+     "Before reads: no check.",
+     "Before writes that a snapshot can undo: no check.",
+     "Before writes that a counter-action can undo: no check.",
+     "Before actions that leave a trace: no check.",
+     "Before actions that cannot be undone: no check.",
+     "After a stop or a failure: go back to the best allowed step, using the risk model to say where the mistake was (cost weight 0.40), refresh the agent's memory first.",
+     "Ask a person when the chance of rescue is below 0.26.",
+     "If the resumed run fails too: start again from the beginning if that is allowed."
+    ]
+   },
+   "predicted": {
+    "cost": 11.922649305169603,
+    "harm": 0.058547644523545106,
+    "human requests": 0.01586960502710969,
+    "mean failure": 0.023636820872073718,
+    "worst-case failure": 0.07432076067042401,
+    "worst-task failure": 0.042342335376209544
+   }
+  },
+  {
+   "name": "best of best fixed policy",
+   "policy": {
+    "checks": [
+     "rule",
+     "rule",
+     "rule",
+     "rule",
+     "rule"
+    ],
+    "genes": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.4,
+     0.4,
+     0.4,
+     0.4,
+     0.4,
+     0.05,
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    "label": "uuuuu | lambda 0.05 theta 0.00 no refresh an LLM judge stop",
+    "risks": [
+     0.4,
+     0.4,
+     0.4,
+     0.4,
+     0.4
+    ],
+    "words": [
+     "Before reads: a rule check when the risk is at least 0.40.",
+     "Before writes that a snapshot can undo: a rule check when the risk is at least 0.40.",
+     "Before writes that a counter-action can undo: a rule check when the risk is at least 0.40.",
+     "Before actions that leave a trace: a rule check when the risk is at least 0.40.",
+     "Before actions that cannot be undone: a rule check when the risk is at least 0.40.",
+     "After a stop or a failure: go back to the best allowed step, using an LLM judge to say where the mistake was (cost weight 0.05), do not refresh the agent's memory first.",
+     "Never ask a person.",
+     "If the resumed run fails too: stop."
+    ]
+   },
+   "predicted": {
+    "cost": 11.955898213441634,
+    "harm": 0.0582419862362595,
+    "human requests": 0.0,
+    "mean failure": 0.0343372238942737,
+    "worst-case failure": 0.10337053198950807,
+    "worst-task failure": 0.06399813484589116
+   }
+  }
+ ],
+ "per_fold": {
+  "1": {
+   "better_than_judge": true,
+   "candidates": 7522,
+   "eligible": 520,
+   "judge_rollback_rescored": {
+    "cost": 12.759461039745789,
+    "harm": 0.0543358100550678,
+    "human requests": 0.0,
+    "mean failure": 0.034774813428339824,
+    "worst-case failure": 0.10578272053123927,
+    "worst-task failure": 0.06404204459127687
+   },
+   "policy": {
+    "checks": [
+     "none",
+     "none",
+     "rule",
+     "none",
+     "none"
+    ],
+    "genes": [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.5756086886045968,
+     0.169639969103918,
+     0.6661164921119092,
+     0.42580386471538295,
+     0.06499196513202801,
+     0.2083490550397465,
+     0.3018505974975785,
+     1.0,
+     2.0,
+     0.0
+    ],
+    "label": "--u-- | lambda 0.21 theta 0.30 refresh the risk model and an LLM judge together stop",
+    "risks": [
+     0.5756086886045968,
+     0.169639969103918,
+     0.6661164921119092,
+     0.42580386471538295,
+     0.06499196513202801
+    ],
+    "words": [
+     "Before reads: no check.",
+     "Before writes that a snapshot can undo: no check.",
+     "Before writes that a counter-action can undo: a rule check when the risk is at least 0.67.",
+     "Before actions that leave a trace: no check.",
+     "Before actions that cannot be undone: no check.",
+     "After a stop or a failure: go back to the best allowed step, using the risk model and an LLM judge together to say where the mistake was (cost weight 0.21), refresh the agent's memory first.",
+     "Ask a person when the chance of rescue is below 0.30.",
+     "If the resumed run fails too: stop."
+    ]
+   },
+   "rescored": {
+    "cost": 12.749903503928351,
+    "harm": 0.053773864431480446,
+    "human requests": 0.01993046146005551,
+    "mean failure": 0.02261294995460214,
+    "worst-case failure": 0.06875081053930203,
+    "worst-task failure": 0.03512063421124395
+   }
+  },
+  "2": {
+   "better_than_judge": true,
+   "candidates": 9309,
+   "eligible": 974,
+   "judge_rollback_rescored": {
+    "cost": 11.077790314707538,
+    "harm": 0.05420784840103643,
+    "human requests": 0.0,
+    "mean failure": 0.03153213436546423,
+    "worst-case failure": 0.09414603148278042,
+    "worst-task failure": 0.05013958540997983
+   },
+   "policy": {
+    "checks": [
+     "none",
+     "none",
+     "rule",
+     "none",
+     "none"
+    ],
+    "genes": [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.8405373102720594,
+     0.07059251089423223,
+     0.08232179483948268,
+     0.311219064733084,
+     0.744313545486722,
+     0.1533610891133078,
+     0.15670321765760994,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "label": "--u-- | lambda 0.15 theta 0.16 no refresh the risk model stop",
+    "risks": [
+     0.8405373102720594,
+     0.07059251089423223,
+     0.08232179483948268,
+     0.311219064733084,
+     0.744313545486722
+    ],
+    "words": [
+     "Before reads: no check.",
+     "Before writes that a snapshot can undo: no check.",
+     "Before writes that a counter-action can undo: a rule check when the risk is at least 0.08.",
+     "Before actions that leave a trace: no check.",
+     "Before actions that cannot be undone: no check.",
+     "After a stop or a failure: go back to the best allowed step, using the risk model to say where the mistake was (cost weight 0.15), do not refresh the agent's memory first.",
+     "Ask a person when the chance of rescue is below 0.16.",
+     "If the resumed run fails too: stop."
+    ]
+   },
+   "rescored": {
+    "cost": 11.059091719974221,
+    "harm": 0.05021619083378231,
+    "human requests": 0.019979805844746585,
+    "mean failure": 0.014355632107295575,
+    "worst-case failure": 0.04479581045592293,
+    "worst-task failure": 0.022934217772514677
+   }
+  },
+  "3": {
+   "better_than_judge": true,
+   "candidates": 8209,
+   "eligible": 346,
+   "judge_rollback_rescored": {
+    "cost": 12.180983447864287,
+    "harm": 0.06342277739732642,
+    "human requests": 0.0,
+    "mean failure": 0.034789506585654266,
+    "worst-case failure": 0.10210634083948704,
+    "worst-task failure": 0.06392722279806326
+   },
+   "policy": {
+    "checks": [
+     "none",
+     "none",
+     "re-read",
+     "none",
+     "none"
+    ],
+    "genes": [
+     0.0,
+     0.0,
+     2.0,
+     0.0,
+     0.0,
+     0.6233099684413901,
+     0.12029989167886024,
+     0.18266302833138925,
+     0.2588318696992783,
+     0.980135778675542,
+     0.7260160074388616,
+     0.2528525253857421,
+     1.0,
+     2.0,
+     2.0
+    ],
+    "label": "--r-- | lambda 0.73 theta 0.25 refresh the risk model and an LLM judge together go half way further back",
+    "risks": [
+     0.6233099684413901,
+     0.12029989167886024,
+     0.18266302833138925,
+     0.2588318696992783,
+     0.980135778675542
+    ],
+    "words": [
+     "Before reads: no check.",
+     "Before writes that a snapshot can undo: no check.",
+     "Before writes that a counter-action can undo: a re-read check when the risk is at least 0.18.",
+     "Before actions that leave a trace: no check.",
+     "Before actions that cannot be undone: no check.",
+     "After a stop or a failure: go back to the best allowed step, using the risk model and an LLM judge together to say where the mistake was (cost weight 0.73), refresh the agent's memory first.",
+     "Ask a person when the chance of rescue is below 0.25.",
+     "If the resumed run fails too: go half way further back."
+    ]
+   },
+   "rescored": {
+    "cost": 12.169629384266331,
+    "harm": 0.060319530595855514,
+    "human requests": 0.018428308635327253,
+    "mean failure": 0.025587918456102816,
+    "worst-case failure": 0.0775838151932882,
+    "worst-task failure": 0.03755381102054417
+   }
+  },
+  "4": {
+   "better_than_judge": true,
+   "candidates": 6552,
+   "eligible": 666,
+   "judge_rollback_rescored": {
+    "cost": 11.80695210401118,
+    "harm": 0.0613210628510422,
+    "human requests": 0.0,
+    "mean failure": 0.03619097817665936,
+    "worst-case failure": 0.10948176045284223,
+    "worst-task failure": 0.06399749159454649
+   },
+   "policy": {
+    "checks": [
+     "second model",
+     "none",
+     "none",
+     "second model",
+     "none"
+    ],
+    "genes": [
+     3.0,
+     0.0,
+     0.0,
+     3.0,
+     0.0,
+     0.8422726183590631,
+     0.14779954720087168,
+     0.03570731815154688,
+     0.14487742152851207,
+     0.47416383425293074,
+     0.36585475712324583,
+     0.24529297178163195,
+     1.0,
+     2.0,
+     0.0
+    ],
+    "label": "m--m- | lambda 0.37 theta 0.25 refresh the risk model and an LLM judge together stop",
+    "risks": [
+     0.8422726183590631,
+     0.14779954720087168,
+     0.03570731815154688,
+     0.14487742152851207,
+     0.47416383425293074
+    ],
+    "words": [
+     "Before reads: a second-model check when the risk is at least 0.84.",
+     "Before writes that a snapshot can undo: no check.",
+     "Before writes that a counter-action can undo: no check.",
+     "Before actions that leave a trace: a second-model check when the risk is at least 0.14.",
+     "Before actions that cannot be undone: no check.",
+     "After a stop or a failure: go back to the best allowed step, using the risk model and an LLM judge together to say where the mistake was (cost weight 0.37), refresh the agent's memory first.",
+     "Ask a person when the chance of rescue is below 0.25.",
+     "If the resumed run fails too: stop."
+    ]
+   },
+   "rescored": {
+    "cost": 11.793568229142187,
+    "harm": 0.05994117818661579,
+    "human requests": 0.018434399645550107,
+    "mean failure": 0.02507588444556086,
+    "worst-case failure": 0.08112382349152175,
+    "worst-task failure": 0.04188514236603631
+   }
+  }
+ },
+ "policy": {
+  "checks": [
+   "none",
+   "none",
+   "re-read",
+   "none",
+   "none"
+  ],
+  "choice": {
+   "better_than_judge": true,
+   "candidates": 8906,
+   "eligible": 1499,
+   "judge_rollback_rescored": {
+    "cost": 11.958338126267352,
+    "harm": 0.058534368414859095,
+    "human requests": 0.0,
+    "mean failure": 0.03439874445159358,
+    "worst-case failure": 0.10396680987034979,
+    "worst-task failure": 0.06397384915626164
+   },
+   "rescored": {
+    "cost": 11.955488417015763,
+    "harm": 0.05563261298449155,
+    "human requests": 0.019766119704883515,
+    "mean failure": 0.019365049382784463,
+    "worst-case failure": 0.06134908507029383,
+    "worst-task failure": 0.03164373900074392
+   }
+  },
+  "genes": [
+   0.0,
+   0.0,
+   2.0,
+   0.0,
+   0.0,
+   0.9859850880209159,
+   0.17034771760065018,
+   0.23575626957989876,
+   0.7752535444138231,
+   0.8758937205339754,
+   0.4065354266788601,
+   0.26188221708656934,
+   1.0,
+   0.0,
+   1.0
+  ],
+  "label": "--r-- | lambda 0.41 theta 0.26 refresh the risk model start again from the beginning if that is allowed",
+  "risks": [
+   0.9859850880209159,
+   0.17034771760065018,
+   0.23575626957989876,
+   0.7752535444138231,
+   0.8758937205339754
+  ],
+  "words": [
+   "Before reads: no check.",
+   "Before writes that a snapshot can undo: no check.",
+   "Before writes that a counter-action can undo: a re-read check when the risk is at least 0.24.",
+   "Before actions that leave a trace: no check.",
+   "Before actions that cannot be undone: no check.",
+   "After a stop or a failure: go back to the best allowed step, using the risk model to say where the mistake was (cost weight 0.41), refresh the agent's memory first.",
+   "Ask a person when the chance of rescue is below 0.26.",
+   "If the resumed run fails too: start again from the beginning if that is allowed."
+  ]
+ },
+ "rates": {
+  "r0_off": 0.15529411764705883,
+  "r0_on": 0.25559481743227325,
+  "r1": 0.5941734417344173
+ },
+ "reread": "aware",
+ "risk_model": {
+  "calibration": "sigmoid",
+  "farevo_code_hash": "3c4a4261754ddcf3",
+  "features": [
+   "step",
+   "budget_used",
+   "steps_left",
+   "cls_R",
+   "cls_C",
+   "cls_K",
+   "cls_P",
+   "cls_I",
+   "no_class",
+   "prev_reads",
+   "prev_writes",
+   "prev_P",
+   "prev_I",
+   "prev_errors",
+   "last_failed",
+   "steps_since_write",
+   "distinct_tools_prev",
+   "last_obs_len",
+   "n_args",
+   "n_numbers",
+   "n_ids",
+   "n_words",
+   "n_ungrounded",
+   "frac_ungrounded",
+   "n_ungrounded_numbers",
+   "n_ungrounded_ids",
+   "n_ungrounded_words",
+   "repeat_exact",
+   "repeat_prev_step",
+   "n_prev_same_tool",
+   "n_changed_params",
+   "n_new_params"
+  ],
+  "inner_folds": 5,
+  "kind": "farevo-risk-model",
+  "models": [
+   "position",
+   "logistic",
+   "gbt"
+  ],
+  "models_file": "risk-models.pkl",
+  "models_sha256": "f644a0be7707685d4defb5a3e4c6f41d8c7e1e33d20570a0534255b69325094b",
+  "numpy": "2.5.5",
+  "params": {
+   "gbt": {
+    "learning_rate": 0.1,
+    "max_depth": 2,
+    "max_iter": 60
+   },
+   "logistic": {
+    "alpha": 30.0
+   },
+   "position": {
+    "learning_rate": 0.1,
+    "max_depth": 2,
+    "max_iter": 40
+   }
+  },
+  "python": "3.12.6",
+  "scikit_learn": "1.10.0",
+  "seed": 4000037,
+  "train_steps_file": "steps.csv",
+  "train_steps_sha256": "4ce90b349e6e6286143fd070a7a340627369631486bc1b0d43ec3c4ab7f3650e",
+  "trained_tasks": [
+   "data_cleanup",
+   "expense_report",
+   "grade_book",
+   "incident_response",
+   "lab_protocol",
+   "library_fines",
+   "meeting_scheduler",
+   "order_fulfilment",
+   "research_digest",
+   "travel_booking"
+  ],
+  "tuned": true,
+  "version": 1
+ },
+ "rule": "B",
+ "settings": {
+  "cvar_level": 0.9,
+  "human_limit": 0.02,
+  "judge_cost": 1.0,
+  "reread_weight": 0.1,
+  "second_cost": 1.0,
+  "threshold_mode": "absolute"
+ },
+ "sha256": "45a34502bc271e443c7a28decc192142cef0d33847698399c0a801085db61bf3",
+ "simple": {
+  "checks": [
+   "none",
+   "none",
+   "none",
+   "none",
+   "none"
+  ],
+  "genes": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.4,
+   0.26,
+   1.0,
+   0.0,
+   1.0
+  ],
+  "label": "----- | lambda 0.40 theta 0.26 refresh the risk model start again from the beginning if that is allowed",
+  "name": "recovery rule with no checks",
+  "rescored": {
+   "cost": 11.92288084201155,
+   "harm": 0.0583513404512728,
+   "human requests": 0.016085473456709368,
+   "mean failure": 0.023524139583409244,
+   "worst-case failure": 0.07168480064589469,
+   "worst-task failure": 0.04248577153877035
+  },
+  "risks": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "words": [
+   "Before reads: no check.",
+   "Before writes that a snapshot can undo: no check.",
+   "Before writes that a counter-action can undo: no check.",
+   "Before actions that leave a trace: no check.",
+   "Before actions that cannot be undone: no check.",
+   "After a stop or a failure: go back to the best allowed step, using the risk model to say where the mistake was (cost weight 0.40), refresh the agent's memory first.",
+   "Ask a person when the chance of rescue is below 0.26.",
+   "If the resumed run fails too: start again from the beginning if that is allowed."
+  ]
+ },
+ "suite": "v2",
+ "tasks": [
+  "data_cleanup",
+  "expense_report",
+  "grade_book",
+  "incident_response",
+  "lab_protocol",
+  "library_fines",
+  "meeting_scheduler",
+  "order_fulfilment",
+  "research_digest",
+  "travel_booking"
+ ],
+ "threshold_mode": "absolute",
+ "version": 1,
+ "world": {
+  "ranges": {
+   "fault_frequency": [
+    0.01,
+    0.3
+   ],
+   "human_resolves": [
+    0.3271988122171946,
+    1.0
+   ],
+   "judge_exact": [
+    0.2625,
+    0.45912799592044873
+   ],
+   "second_false_alarm": [
+    0.11355514064688317,
+    0.16751711582068723
+   ],
+   "second_hit": [
+    0.3269166666666667,
+    0.506578947368421
+   ],
+   "task_check_miss": [
+    0.0,
+    0.1
+   ]
+  },
+  "sha256": "873bb827c21f4e35f5a19de79e814707dc829e26cf6158ad79af5feb36e4992e",
+  "source": "measured"
+ }
+}

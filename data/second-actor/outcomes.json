@@ -1,0 +1,10 @@
+{
+  "store": "second.sqlite",
+  "store_sha256": "d12b968a09cb44d27ca354f8184748f094d7f73db7220323f6cd68bcb95e1cbc",
+  "farevo_code_hash": "f4d3bea537d71e78",
+  "rows": 3149,
+  "point_rows": 3068,
+  "root_rows": 81,
+  "failed_runs_with_restarts": 68,
+  "seconds": 1.1
+}
